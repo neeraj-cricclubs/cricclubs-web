@@ -1,0 +1,916 @@
+export const CLUB_LIST_THUNK = "clubsList";
+export const CREATE_MATCH_THUNK = "createMatch";
+export const MATCH_CREATION_DETAILS_THUNK = "matchCreationDetails";
+export const SCHEDULES_THUNK = "schedules";
+export const LOGIN_WITH_MOBILE_NUMBER = "loginWithMobileNumber";
+export const NO_MATCHES_AVAILABLE_TO_SCORE =
+  "There are no matches available to score";
+export const PLEASE_WAIT = "Please Wait";
+export const CANCEL = "Cancel";
+export const OK = "OK";
+export const POST_SCREEN = "Post";
+export const SCORE_SCREEN = "Score";
+export const STREAM_SCREEN = "Stream";
+export const NO_INTERNET_CONNECTION = "No Internet Connectivity";
+export const CAPTAIN = "Captain";
+export const VICE_CAPTAIN = "Vice Captain";
+export const WICKET_KEEPER = "Wicket Keeper";
+export const HOME_TABS = "HomeTabs";
+export const CREATE_MATCH_INFO = "CreateMatchInfo";
+export const CREATE_MATCH_TEAM_SELECTION = "CreateMatchTeamSelection";
+// export const ADD_PLAYERS_FROM_CLUB = 'AddPlayersFromClub';
+export const LOGIN_SCREEN = "Login";
+export const HOME_SCREEN = "Home";
+export const MY_GAMES_SCREEN = "My Games";
+export const MORE_SCREEN = "More";
+export const INTERNATIONAL_SCREEN = "International";
+export const CHAT_SCREEN = "Chat";
+export const MY_MATCHES_SCREEN = "My Matches";
+export const READY_TO_START_SCREEN = "Ready To Start";
+export const OTHER_GAMES_SCREEN = "Other Games";
+export const MY_STREAMS_SCREEN = "My Streams";
+export const READY_TO_STREAM_SCREEN = "Ready To Stream";
+export const OTHER_STREAM_SCREEN = "Other Streams";
+export const CREATE_MATCH = "Create Match";
+export const SERIES = "Series";
+export const MATCH_TYPE = "Match Type";
+export const MATCH_DATE = "Match Date";
+export const MATCH_TIME = "Match Time";
+export const SERIES_TYPE = "Series Type";
+export const SERIES_DATE = "Series Date";
+export const FIXTURE_ID = "Fixture Id";
+export const CONTINUE = "Continue";
+export const CLUB_PLAYERS = "Club Players";
+export const OVERS_PER_INNINGS = "How many overs per innings?";
+export const SELECTED = "Selected";
+export const AUTH = "auth";
+export const USER_NAME_PLACEHOLDER = "Username / Email / Phone number";
+export const PASSWORD = "Password";
+export const PASSWORD_TYPE = "password";
+export const LOGIN = "Login";
+export const SIGN_OUT = "Sign out";
+export const LIVE_SCORING = "Live Scoring";
+export const LIVE_SCORING_SLICE = "liveScoring";
+export const LOADER = "loader";
+export const LOGIN_SLICE = "login";
+export const ASCENDING_BY_NAMES = "Player Names (A-Z)";
+export const DESCENDING_BY_NAMES = "Player Names (Z-A)";
+export const ASCENDING_BY_NUMBERS = "Batting Position (Asc.)";
+export const DESCENDING_BY_NUMBERS = "Batting Position (Desc.)";
+export const LONG_OFF = "Long OFF";
+export const THIRD_MAN = "THIRD MAN";
+export const POINT = "Point";
+export const COVER = "Cover";
+export const WIDE = "Wide";
+export const SQUARE_LEG = "SQUARE LEG";
+export const STRAIGHT = "Straight";
+export const MID_WICKET = "MID WICKET";
+export const Twenty20 = "Twenty20 (16-25 overs)";
+export const ONE_DAY = "One Day (26-50 overs)";
+export const Ten10 = "Ten10 (2-15 overs)";
+export const TEST = "Test";
+export const YOUTH = "Youth";
+export const WOMEN = "Women";
+export const TWO_X_INNINGS = "2X Innings (Beta)";
+export const HUNDRED_BALLS = "100 Ball (Beta)";
+export const SINGLE_ELIMINATION = "Single Elimination";
+export const DOUBLE_ELIMINATION = "Double Elimination";
+export const FINAL = "Final";
+export const SEMI_FINAL = "Semi Final";
+export const QUARTER_FINAL = "Quarter Final";
+export const ELIMINATOR = "Eliminator";
+export const LEAGUE = "League";
+export const PRACTICE = "Practice";
+export const QUALIFIER = "Qualifier";
+export const SUPER_LEAGUE = "Super League";
+export const THIRD_POSITION = "3rd Position";
+export const FIRST_ROUND = "First Round";
+export const SECOND_ROUND = "Second Round";
+export const THIRD_ROUND = "Third Round";
+export const SAVE_LIVE_MATCH_INFO = "saveLiveMatchInfo";
+export const GET_BALLS = "getBalls";
+export const CONTINUE_SCORING = "continueScoring";
+export const TOSS_SCREEN = "Toss";
+export const CHOOSE_DECISION = "Decision  to choose batting or bowling";
+export const TOSS_WON_BY = "Toss Won By";
+export const TOSS_RESULT = "Toss Result";
+export const BATTING = "Batting";
+export const BOWLING = "Bowling";
+export const TAP_N_FLIP = "Tap N Flip!";
+export const SAVE = "SAVE";
+export const ADD_COMMENT = "ADD COMMENT";
+export const COMMENT = "Comment";
+export const ADD_REMOVE_PLAYER_SLICE = "Add Remove Player Slice";
+export const SCORE_CARD = "Scorecard";
+export const EDIT = "Edit";
+export const ACTIONS = "Actions";
+export const SCORING_ACTIONS = "Scoring actions";
+export const EXTRAS = "Extras";
+export const WICKETS = "Wickets";
+export const OFF_THE_BAT = "Off the Bat";
+export const BYE = "Bye";
+export const LEG_BYE = "Leg Bye";
+export const NO_BALL = "No Ball";
+export const CAUGHT_BY = "Caught By";
+export const FIELDER1 = "Fielder 1";
+export const FIELDER2 = "Fielder 2";
+export const SUBSTITUTE_NAME = "Substitute Name:";
+export const CHOOSE_FIELDER = "Choose Fielder";
+export const CHOOSE_FIELDER2 = "Choose Fielder 2";
+export const SELECT_RUNS = "Select Runs";
+export const WIDE_AS_GOOD_BALL = "Wide As Good Ball";
+export const NO_BALL_AS_GOOD_BALL = "No Ball As Good Ball";
+export const ACTIONS_SLICE = "actions";
+export const DISABLE_ON_STRIKE_POPUP = "Disable On Strike Popup";
+export const PLUS_ONE_BALL = "+1 Ball";
+export const ADD_PLAYER = "ADD PLAYER";
+export const SELECT_BOWLER = "Select Bowler";
+export const SELECT_PREV_BOWLER = "Select prevBowler";
+export const SELECT_BATTER = "Select Batter";
+export const SELECT_RUNNER = "Select Runner";
+export const CHOOSE_WICKET_KEEPER = "Choose Wicket Keeper";
+export const SUBSTITUTE = "Substitute";
+export const REPLACE_BATTER = "Replace the Batter";
+export const REPLACE_RUNNER = "Replace the Runner";
+export const REPLACE_BOWLER = "Replace the Bowler";
+export const REPLACE_PREV_BOWLER = "Replace the prev Bowler";
+export const RUNOUT_BATTER = "Runout Batter";
+export const IS_BALL_WIDE = "Is the ball wide?";
+export const OFFENDING_BATTER = "Offending Batter";
+export const CURRENT_OVER = "Current Over";
+export const ALL_OVERS = "All Overs";
+export const ADD_NEW_PLAYER = "Add New Player";
+export const DONE = "Done";
+export const DONE_CAPS = "DONE";
+export const NEED_HELP_WITH_LIVE_SCORING = "Need help with Live Scoring?";
+export const CHAT_NOW = "Chat Now";
+export const WRITE_COMMENT = "Write comment";
+export const COMMENTS = "Comments";
+export const MATCH_LEVEL_COMMENTS = "Match Level Comments";
+export const SELECT_COMMENT = "Select Comment";
+export const START_SECOND_INNINGS = "Start Second Innings";
+export const START_THIRD_INNINGS = "Start Third Innings";
+export const START_FOURTH_INNINGS = "Start Fourth Innings";
+export const END_SCORING_SESSION = "End Scoring Session";
+export const GET_STATS = "getStats";
+export const SAVE_BALLS = "saveBalls";
+export const DELETE_BALLS = "deleteBalls";
+export const YES = "Yes";
+export const BOWLER_OVERS = "Bowler Overs";
+export const BOWLER_BOWLED_MAX_OVERS =
+  "Bowler bowled maximum number of overs, do you still want to continue?";
+export const ON_STRIKE_BATTER = "On Strike Batter";
+export const NO = "No";
+export const REMOVE_NEW_PLAYER = "Remove New Player";
+export const REMOVE_PLAYER_FROM_TEAM = "Are you sure you want to remove";
+export const PITCH_MAP_DIRECTIONS = "Pitch Map";
+export const ADD_PLAYERS = "Add Players";
+export const WAGON_WHEEL_DIRECTIONS = "Wagon Wheel";
+export const DISABLE_PITCH_MAP = "Disable PitchMap";
+export const DISABLE_DIRECTIONS = "Disable Directions";
+export const PARSCORE_CHART = "PARSCORE CHART";
+export const PARSCORE_CHART_HEADER = "ParScore Chart";
+export const END_SCORING = "endScoring";
+export const ERROR = "Error!";
+export const SUCCESS = "Success";
+export const ADD_IMPACT_PLAYER = "Add Impact Player";
+export const REMOVE_PLAYERS = "Remove Players";
+export const ADD_PLAYERS_FROM_CLUB = "Add Players from Club";
+export const REPLACE_WICKET_KEEPER = "Replace Wicket Keeper";
+export const CHANGE_TOSS = "Change Toss";
+export const CHANGE_MAX_OVERS = "Change Max Overs";
+export const CHANGE_TARGET_RUNS = "Change Target Runs";
+export const DELAYED_MATCH = "Delayed Match";
+export const RETIRE_BATTER = "Retire Batter";
+export const RETIRE_BOWLER = "Retire Bowler";
+export const SHORT_OVER = "Short Over";
+export const DRS_THIRD_UMPIRE = "DRS / Third Umpire";
+export const CHANGE_RUNS_FOR_WIDE = "Change Runs for Wide";
+export const CHANGE_RUNS_FOR_NO_BALL = "Change Runs for No Ball";
+export const IGNORE_EXTRAS_AS_GOOD_BALL_FOR_LAST_OVERS =
+  "Ignore extras as good ball for last Overs";
+export const BALLS_PER_OVER = "Balls per Over";
+export const MAXIMUM_BALLS_PER_OVER = "Maximum Balls per Over";
+export const END_MATCH = "End Match";
+export const OVERLAY_CONTROLS = "Overlay Controls";
+export const PLAYER_OF_THE_MATCH = "Player of the match";
+export const RUNS_SCORED = "Runs Scored";
+export const RUNS_GIVEN = "Runs Given";
+export const BALLS_FACED = "Balls Faced";
+export const BALLS_BOWLED = "Balls Bowled";
+export const TOTAL_POINTS = "Total Points";
+export const IMPACT_PLAYER = "Impact Player";
+export const TEAM = "Team";
+export const IMPACT_PLAYER_IN = "Impact Player In";
+export const SUBSTITUTE_OUT_PLAYER = "Substitute Out Player";
+export const UPDATE_REVISED_DL_DETAILS = "updateRevisedDlDetails";
+export const PARSCORE_THUNK = "ParScore";
+export const PARSCORE_SLICE = "ParScoreSlice";
+export const DL_INTERRUPTIONS = "DL Interruptions";
+export const ADD_INTERRUPTION = "ADD INTERRUPTION";
+export const INTERRUPTION_OCCURRED_AT = "Interruption Occurred at";
+export const OVERS_REDUCED = "Overs Reduced";
+export const DELETE = "DELETE";
+export const LOST_OVER_BALLS = "Lost Overs & Balls";
+export const SELECT_LOST_OVERS = "Select Lost Overs";
+export const SELECT_LOST_BALLS = "Select Lost Balls";
+export const DELAY_MATCH = "Delay Match";
+export const IS_THIS_A_DELAYED_MATCH = "Are you sure is this a delayed Match?";
+export const CONFIRM_DELETE = "Confirm Delete";
+export const ARE_YOU_SURE_TO_DELETE_THE_DL = "Are you sure to delete the DL?";
+export const SESSION_EXPIRED = "Session Expired !!!";
+export const PLEASE_LOGIN_TO_CONTINUE = "Please login to continue";
+export const PLEASE_ENTER_COMMENTS = "Please Enter Comments";
+export const CURRENT_BATSMAN_RUNNER_BOWLER_CANNOT_BE_SUBSTITUTED =
+  "Current Batsman, Runner and Bowler cannot be substituted out";
+export const ALERT = "Alert!";
+export const SELECT_INNINGS = "Select Innings";
+export const SELECT_OVER = "Select Over";
+export const ADD_EXTRA_BALL = "ADD EXTRA BALL";
+export const ARE_YOU_SURE_TO_DELETE_THE_BALL =
+  "Are you sure you want to delete the Ball?";
+export const UPDATE_BALLS = "Update Balls";
+export const CHANGES_CANNOT_BE_REVERTED =
+  "Changes cannot be reverted, Are you sure you want to update the Balls?";
+export const DELETE_BALL = "Delete Ball";
+export const ALL_BALLS = "All Balls";
+export const CURRENT_BALL = "Current Ball";
+export const IMPACT_PLAYER_PER_TEAM =
+  "Only one Impact player per Team can be added in a match";
+export const RUNS = "Runs *";
+export const OVERS = "Overs *";
+export const SUPER_OVER = "Super Over";
+export const SELECT_BATTING_TEAM = "Select Batting Team";
+export const NET_INFO = "netInfo";
+export const NO_INTERNET = "noInternet";
+export const LIVE_SCORING_SELECTED_TAB = "liveScoringSelectedTab";
+export const IS_THIS_FOLLOW_ON_MATCH = "Is this Follow On Match";
+export const FOLLOW_ON = "Follow On";
+export const MATCH_STATUS = "Match Status";
+export const STREMING_BALANCE_THUNK = "streamingBalanceThunk";
+export const STREMING_BALANCE_SLICE = "streamingBalanceSlice";
+export const BALANCE = "Balance";
+export const LIVE_STREAMING_BALANCE = "Live Streaming Balance";
+export const ADD_MORE_MATCHES = "Add more matches";
+export const MATCHES = "Matches";
+export const MATCH = "Match";
+export const BUY = "Buy";
+export const PURCHASE = "Purchase";
+export const CONTINUE_TO_PURCHASE = "Continue to purchase";
+export const UNLIMITED_MATCHES = "Unlimited matches (Yearly)";
+export const IS_THIS_BOUNDARY = "Is this Boundary?";
+export const BOUNDARY = "Boundary";
+export const PLEASE_CONTACT = "Please contact";
+export const SELECT_ATTACHMENTS_SOURCE = "Select Attachments Source";
+export const PLEASE_TRY_OTHER_PAYMENT_METHODS =
+  "Something went wrong with Google Play Store payment, please try other payment methods.";
+export const COULD_NOT_FIND_THE_LATEST_PURCHASE =
+  "Couldn't find the latest purchase.";
+export const TRANSACTION_FAILED_CANCELLED = "Transaction Cancelled/Failed";
+export const TRANSACTION_FAILED = "Failed";
+export const LIVE_STREAMING_SCREEN = "Live Streaming";
+export const SPLIT_POINTS = "Split Points";
+export const SELECT_WINNER = "Select Winner";
+export const OUT_METHOD = "Out Method";
+export const OUT_PERSON = "Out Person";
+export const WICKET_TAKER1 = "Wicket Taker1";
+export const WICKET_TAKER2 = "Wicket Taker2";
+export const OUT_BATTER = "Out Batter";
+export const FIELDER = "Fielder";
+export const LEAGUE_SELECTION = "League Selection";
+export const VIEW_MORE = "View more";
+export const VIEW_LESS = "View less";
+export const PICK_FROM_WHERE_YOU_LEFT = "Pick from where you left";
+export const UPCOMING_GAMES = "Upcoming games";
+export const LIVE_GAMES = "Live games";
+export const UPCOMING_STREAMS = "Upcoming Streams";
+export const LIVE_STREAMS = "Live Streams";
+export const LIVE = "Live";
+export const COMMENTARY = "Commentary";
+export const COMPLETED = "Completed";
+export const LAST_SCORED = "Last Scored";
+export const FILTER_BY_SERIES = "Filter by series";
+export const FILTER_BY_DATE = "Filter by date";
+export const FILTERS = "Filters";
+export const FILTER = "Filter";
+export const SOMETHING_WRONG = "Something went wrong, please try again";
+export const CLEAR_FILTERS = "Clear Filters";
+export const SAVE_CAMEL_CASE = "Save";
+export const CONTINUE_FIRST_INNINGS = "Continue First Innings";
+export const CONTINUE_SECOND_INNINGS = "Continue Second Innings";
+export const MATCH_PREVIEW = "Match Preview";
+export const PREVIEW = "Preview";
+export const SCORING_SCREEN = "Scoring";
+export const SELECT_MATCH_OFFICIALS = "Select Match Officials";
+export const SEARCH_UMPIRE_BY = "Search Umpire By";
+export const UMPIRE = "Umpire";
+export const PLAYER = "Player";
+export const UMPIRE1 = "Umpire 1";
+export const UMPIRE2 = "Umpire 2";
+export const PLAYER_SELECTION = "Player Selection";
+export const TAP_TO_FLIP_THE_COIN = "Tap to flip the coin.";
+export const WRITE_HERE = "Write here.....";
+export const PITCH_MAP = "Pitch Map";
+export const SHOTS_MAP = "Shots Map";
+export const DIRECTIONS = "Directions";
+export const ON_STRIKE_POPUP = "On Strike Popup";
+export const CAPTURE_BALL_RUNUP = "Capture Ball Runup";
+export const SELECT_PLAYERS = "Select Players";
+export const BATTING_POSITION = "Batting Position";
+export const FIRST_NAME = "First Name";
+export const LAST_NAME = "Last Name";
+export const JERSEY_NUMBER = "Jersey Number";
+export const EMAIL = "Email";
+export const PHONE_NUMBER = "Phone Number";
+export const DCBID = "DCB ID";
+export const MAX_PLAYERS = "Max Players";
+export const ALREADY_SELECTED_MAX_PLAYERS =
+  "You have already selected maximum players, please remove a player to add new player";
+export const AVAILABLE_FOR_SELECTION = "Available for Selection";
+export const TO_REMOVE_PLAYERS = "To Remove players ";
+export const TO_ADD_PLAYERS = "To add players ";
+export const ACTIVE_PLAYER = "Active player";
+export const CURRENTLY_PLAYING = "Currently Playing";
+export const EDIT_BALLS = "Edit Balls";
+export const FILTER_BY_OVERS = "Filter by overs";
+export const LESS = "Less";
+export const MORE = "More";
+export const SAVED = "Saved";
+export const SELECT_BALL = "Select Ball";
+export const BATTER = "Batter";
+export const RUNNER = "Runner";
+export const BOWLER = "Bowler";
+export const PREV_BOWLER = "Prev Bowler";
+export const RUNS1 = "Runs";
+export const BALL_TYPE = "Ball Type";
+export const ADD_BALL = "Add Ball";
+export const ADD_BALLS_SCREEN = "AddBallsScreen";
+export const BALL_NUMBER = "Ball Number";
+export const SCORING_SCREEN_V1 = "ScoringScreen";
+export const PLAYER_OF_THE_MATCH_V1 = "PlayerOfTheMatch";
+export const TAP_TO_PURCHASE = "Add More Matches / Tap to purchase";
+export const AVAILABLE_PLANS = "Available Plans";
+export const CONFIRM = "Confirm";
+export const SAVE_RECORDING =
+  "Do you want to save the video recording to your device?";
+export const PROCEED_WITH_THE_NINJA_CASTER_MOBILE_STREAM =
+  "Do you want to Proceed with transitioning your streaming from Mobile Streaming to Ninja Caster?";
+export const NINJA_CASTER = "Ninja Caster";
+export const ENTER_THE_NINJA_CASTER_DEVICE_ID =
+  "Enter the Ninja Caster Device ID to link scores with the live stream.";
+export const CLICK_ON_HAMBURGER =
+  "To find the Device ID, click on the hamburger menu on your Ninja Caster device.";
+export const HAVE_NOT_HEARD_ABOUT_NINJA_CASTER =
+  "Haven't heard about Ninja Caster?";
+export const CLICK_HERE = "Click here";
+export const PLEASE_ENTER_DEVICE_ID = "Please enter device id";
+export const STREAMING_BALANCE_IS_ZERO =
+  "Your current streaming balance is zero. Please recharge to continue.";
+export const UPDATE_OVERLAY_CONTROLS = "UpdateOverlay";
+export const OVERLAY_CONTROLS_API_RESPONSE =
+  "Overlay controls updated successfully";
+export const CANNOT_END_MATCH_DUO_TO_UNSAVED_BALLS =
+  "There are some unsaved balls, can not end match. We will try to save the balls to server as soon as you are connected to network. Please try again.";
+export const CANNOT_END_MATCH_DUE_TO_NO_NETWORK =
+  "can not end match. Please try again.";
+export const CANNOT_END_SCORING_SESSION_DUE_TO_NO_NETWORK =
+  "can not end scoring session. Please try again.";
+export const LEAGUES = "Leagues";
+export const SCHEDULE = "Schedule";
+export const TEAMS = "Teams";
+export const GET_MY_MATCHES = "getMyMatches";
+export const MY_MATCHES_SLICE = "myMatchesSlice";
+export const SCORE_CARD_LIVE_SCREEN = "ScoreCardLiveScreen";
+export const OVER = "Over";
+export const LAST_UPDATED = "Last Updated";
+export const RR = "RR";
+export const CRR = "CRR";
+export const PROJECTED_SCORE = "Projected Score";
+export const CURRENT_PARTNERSHIP = "Current Partnership";
+export const SCORE_CARD_SCREEN = "ScoreCardScreen";
+export const INFO = "Info";
+export const SUMMARY = "Summary";
+export const ANALYTICS = "Analytics";
+export const SQUADS = "Squads";
+export const MATCH_DETAILS = `Match Details`;
+export const TOSS = "Toss";
+export const TIMINGS = "Timings";
+export const GROUND_NAME = "Ground Name";
+export const MATCHES_WON_BATTING_FIRST = "Matches won batting first";
+export const MATCHES_WON_BATTING_SECOND = "Matches won batting Second";
+export const AVERAGE_SCORE_BATTING_FIRST = "Average score batting first";
+export const AVERAGE_SCORE_BATTING_SECOND = "Average score batting second";
+export const VENUE_STATS = "Venue Stats";
+export const RECENT_FORM = "Recent Form";
+export const IN_THIS_SERIES = "In this Series";
+export const LATEST_FIRST = "LATEST FIRST";
+export const HEAD_TO_HEAD = "Head to Head";
+export const SCORE_CARD_TITLE = "Score Card";
+export const NEW = "New";
+export const OLD = "Old";
+export const ALL = "All";
+export const BOUNDARIES = "Boundaries";
+export const TOTAL_RUNS = "Total Runs";
+export const YET_TO_BAT = "Yet to bat";
+export const FALL_OF_WICKETS = "Fall of wickets";
+export const SCORE = "Score";
+export const MVP = "MVP";
+export const RRR = "RRR";
+export const RUN_RATE_CHART = "Run Rate Chart";
+export const WORM_CHART = "Worm Chart";
+export const OVER_BY_OVER_CHART = "Over By Over Chart";
+export const TYPES_OF_RUNS_CHART = "Types of Runs Chart";
+export const PATNERSHIP = "Patnership";
+export const GRAPHS_ARE_EMPTY =
+  "Graphs are empty. No data available at the moment.";
+export const SELECT_UMPIRE = "Select Umpire";
+export const NO_INTERRUPTIONS = "No Interruptions";
+export const BOUNDARY_BALL_PERCENTAGE = "Boundary Ball Percentage";
+export const OUT_TYPES_BREAKDOWN = "Out Types Breakdown";
+export const GALLERY = "Gallery";
+export const DETAILS = "Details";
+export const TITLE = "Title";
+export const DESCRIPTION = "Description";
+export const CLOSE = "Close";
+export const BATTER_PERFORMANCE_SCREEN = "Batter Performance Screen";
+export const BATTER_PERFORMANCE = "Batter Performance";
+export const BOWLER_PERFORMANCE = "Bowler Performance";
+export const PLAYER_PERFORMANCE_SCREEN = "Player Performance Screen";
+export const PLAYER_PERFORMANCE = "Player Performance";
+export const POST = "Post";
+export const STREAM = "Stream";
+export const QUICK_LINKS = "Quick Links";
+export const MY_LEAGUES = "My Leagues";
+export const MY_MATCHES = "My Matches";
+export const My_SCHEDULES = "My Schedules";
+export const MY_Teams = "My Teams";
+export const NO_RESULTS_FOUND = "No Results Found";
+export const MY_SCHEDULES_THUNK = "My Schedules Thunk";
+export const MY_SCHEDULES_SLICE = "My Schedules Slice";
+export const UPDATE_PLAYER_AVAILABLE_STATUS_THUNK =
+  "updatePlayerAvailableStatusThunk";
+export const SELECT_AVAILABILITY = "Select Availability";
+export const GET_AVAILABILITY_STATUS_THUNK = "getAvailabilityStatusThunk";
+export const TEAM_MEMBERS_AVAILABILTY_SCREEN = "TeamMembersAvailabiltyScreen";
+export const TEAM_MEMBERS_AVAILABILITY = "Team Members Availabilty";
+export const NO_TEAMS_PRESENT = "No Teams Present";
+export const HOME = "Home";
+export const POINT_TABLE = "Points Table";
+export const PLAYER_STATS = "Player Stats";
+export const ALBUMS = "Albums";
+export const DOCUMENTS = "Documents";
+export const CURRENT_SERIES = "Current Series";
+export const ABOUT = "About";
+export const SERIES_IN_DETAILS = "Series in Details";
+export const SERIES_IN_NUMBERS = "Series in Numbers";
+export const SPONSORS = "Sponsors";
+export const NEWS = "News";
+export const LOGIN_DETAILS = "Login details";
+export const SELECTION_IN_TEAM_AVAILABLIBILTY =
+  "* To update the availability of teammates, tap on a player's card. To enable selection mode, press and hold any player card. Once in selection mode, you can tap on multiple players to select them and finalize the playing list.";
+export const BLOGS = "Blogs";
+export const LEAGUE_POINT_TABLE = "League Point Table";
+export const CREATE_SERIES = "Create Series";
+export const UPDATE_SERIES = "Update Series";
+export const CREATE_ADVANCED_SERIES = "Create Advanced Series";
+export const CREATE_STANDARD_SERIES = "Create Standard Series";
+export const CREATE_TEAM = "Create Team";
+export const RESULTS = "Results";
+export const EACH_ALBUM = "Each album";
+export const BATTING_STATS = "Batting Stats";
+export const BOWLING_STATS = "Bowling Stats";
+export const FIELDING_STATS = "Fielding Stats";
+export const TOP_PERFORMER_OF_THE_SERIES = "Top Performer of Series";
+export const MOST_RUNS = "Most Runs";
+export const MOST_FOURS = "Most Fours";
+export const MOST_SIXES = "Most Sixes";
+export const MOST_50s = "Most 50s";
+export const MOST_100s = "Most 100s";
+export const HIGHEST_SCORE = "Highest Score";
+export const BEST_BATTING_STRIKE_RATE = "Best Batting Strike Rate";
+export const BEST_BATTING_AVERAGE = "Best Batting Average";
+export const MOST_CATCHES = "Most Catches";
+export const BEST_WICKET_KEEPER = "Best Wicket Keeper";
+export const BEST_FIELDER = "Best Fielder";
+export const OVERALL_FIELDING_STATS = "Overall Fielding Stats";
+export const PLAYERS = "Players";
+export const MOST_WICKETS = "Most Wickets";
+export const MOST_DOT_BALLS = "Most Dot Balls";
+export const BEST_BOWLING_AVERAGE = "Best Bowling Average";
+export const BEST_BOWLING_STRIKE_RATE = "Best Bowling Strike Rate";
+export const BEST_BOWLING_ECONOMY_RATE = "Best Bowling Economy Rate";
+export const FOUR_WICKETS_HAUL = "4 Wickets Haul";
+export const FIVE_WICKETS_HAUL = "5 Wickets Haul";
+export const SELECT_SERIES = "Select Series";
+export const SELECT_TEAM = "Select Team";
+export const POWERPLAY = "Powerplay";
+export const USER_PROFILE_ABOUT = "About";
+export const USER_PROFILE_MATCHES = "Matches";
+export const USER_PROFILE_STATISTICE = "Statistics";
+export const USER_PROFILE_ANALYTICS = "Analytics";
+export const USER_PROFILE_GALLERY = "Gallery";
+export const CONNECTIONS = "Connections";
+export const FOLLOWERS = "Followers";
+export const FOLLOW = "Follow";
+export const CONNECT = "Connect";
+export const MY_INFO = "My Info";
+export const PLAYER_ID = "Player Id";
+export const PLAYING_ROLE = "Playing Role";
+export const BATTING_STYLE = "Batting Style";
+export const BOWLING_STYLE = "Bowling Style";
+export const MY_CONNECTIONS = "My Connections";
+export const FOLLOWING = "Following";
+export const PENDING = "Pending";
+export const CONNECTED = "Connected";
+export const CONNECTION_REQUEST = "Connection Request";
+export const WITHDRAW_PENDING_CONNECTION_REQUEST =
+  "Are you sure you want to withdraw your pending connection request?";
+export const THERE_ARE_NOT_ANY_MATCHES_AVAILABLE_FOR_SCORING =
+  "There aren't any matches available for scoring with the";
+export const THERE_ARE_NOT_ANY_MATCHES_AVAILABLE_FOR_STREAMING =
+  "There aren't any matches available for streaming with the";
+export const CHANGE_SCORER = "Change Scorer";
+export const TEAM_DETAILS = "Team Details";
+export const EDIT_TEAM = "Edit Team";
+export const DELETE_TEAM = "Delete Team";
+export const UPDATE_TEAM = "Update Team";
+export const ARE_YOU_SURE_YOU_WANT_TO_DELETE_TEAM =
+  "Are you sure you want to Delete Team?";
+export const ARE_YOU_SURE_YOU_WANT_TO_REMOVE_PLAYER_FROM_TEAM =
+  "Are you sure you want to Remove Player from Team?";
+export const CREATE_TEAM_PLAYERS = "Create Team Players";
+export const ENTER_TEAM_NAME = "Enter Team Name";
+export const INNINGS = "Innings";
+export const YEAR = "Year";
+export const PLAYER_NAME = "Player Name";
+export const ENTER_PLAYER_NAME = "Enter Player Name";
+export const NEW_PLAYERS = "New Players";
+export const EXISTING_PLAYERS = "Existing Players";
+export const PLAYER_DETAILS = "Player Details";
+export const REMOVE_FROM_TEAM = "Remove From Team";
+export const REMOVE_PLAYER = "Remove Player";
+export const SEARCH = "Search";
+export const SEARCH_SCORER = "Search Scorer";
+export const PLEASE_ENTER_MINIMUM_THREE_CHARACTERS =
+  "Please enter minimum 3 characters of search string";
+export const OVERALL = "Overall";
+export const SCORER_CHANGED_FOR_THIS_GAME =
+  "Scorer Changed for this game, Please check and continue scoring.";
+export const SCORER_CHANGED = "Scorer Changed";
+export const MATCH_ID = "Match Id";
+export const WELCOME_BACK = "Welcome Back !";
+export const FORGOT_PASSWORD = "Forgot password?";
+export const SKIP_LOGIN = "Skip Login";
+export const CHANGE_PASSWORD = "Change Password";
+export const VALIDATE_YOUR_IDENTITY =
+  "Please enter your Email or Mobile Number to validate  your identity.";
+export const MOBILE_NUMBER = "Mobile Number";
+export const OR = "OR";
+export const SUBMIT = "Submit";
+export const BACK = "Back";
+export const I_AM_NOT_A_ROBOT = "I'm not a robot";
+export const CONTROL_PANEL = "Control Panel";
+export const CREATE_FIXTURE = "Create Fixture";
+export const APPROVE_PLAYERS = "Approve Players";
+export const PLAYER_PROFILE_CLAIMS = "Player Profile Claims";
+export const CC_PLAYER_ID = "CC Player ID:";
+export const APPROVE = "Approve";
+export const REJECT = "Reject";
+export const NO_DATA_FOUND = "No Data Found";
+export const OOPS = "Oops!!!";
+export const EDIT_PROFILE = "Edit Profile";
+export const DELETE_ACCOUNT = "Delete Account";
+export const OLD_PASSWORD = "Old Password";
+export const NEW_PASSWORD = "New Password";
+export const CONFIRM_NEW_PASSWORD = "Confirm New Password";
+export const PLEASE_CHECK_CONFIRM_PASSWORD = "Please check Confirm Password";
+export const VERIFY_YOUR_EMAIL = "Verify Your Email";
+export const OTP_HAS_BEEN_SENT_TO_EMAIL =
+  "OTP has been send to your email. Please verify.";
+export const OTP_HAS_BEEN_SENT_TO_PHONE =
+  "OTP has been send to your mobile number. Please verify.";
+export const DIDNT_GET_OTP = "Didn't get OTP?";
+export const RESEND = "Resend";
+export const ENTER_NEW_PASSWORD = "Enter New Password";
+export const PLEASE_CLICK_HERE_TO_LOGIN =
+  "Please click here to login and continue";
+export const LOGIN_REQUIRED = "Login Required";
+export const EMAIL_OR_MOBILE_NUMBER_REQUIRED =
+  "Email or Mobile number is required";
+export const ENATER_A_VALID_EMAIL_ADDRESS = "Enter a valid email address";
+export const VERIFY_YOUR_MOBILE_NUMBER = "Verify Your Mobile Number";
+export const PASSWORD_RESET_SUCCESSFUL = "Password Reset Successful";
+export const TEAM_NAME = "Team Name";
+export const TEAM_CODE = "Team Code";
+export const DATE_OF_BIRTH = "Date of Birth";
+export const GENDER = "Gender";
+export const MOBILE = "Mobile";
+export const EDIT_PHONE_NUMBER = "Edit Phone Number";
+export const EDIT_EMAIL = "Edit Email";
+export const SELECT_COUNTRY = "Select Country";
+export const ENTER_YOUR_PHONE_NUMBER = "Enter your phone number";
+export const ENTER_YOUR_EMAIL_ADDRESS = "Enter your email address";
+export const SEND_OTP = "Send OTP";
+export const OTP_VALIDATION = "OTP Validation";
+export const EMAIL_UPDATED_SUCCESSFULLY = "Email updated successfully";
+export const MOBILE_NUMBER_UPDATED_SUCCESSFULLY =
+  "Mobile Number updated successfully";
+export const PROFILE_DETAILS_UPDATED = "Profile Details Updated Successfully";
+export const TEAM_CREATED_SUCCESSFULLY = "Team created successfully";
+export const TEAM_UPDATED_SUCCESSFULLY = "Team Updated successfully";
+export const VIEW_PROFILE = "View Profile";
+export const INTERNATIONAL = "International";
+export const LIVE_STREAMING = "Live Streaming";
+export const LOCAL_STORAGE = "Local Storage";
+export const ASSESSMENTS = "Assessments";
+export const REGISTER_LEAGUE = "Register League";
+export const WHATS_NEW = "What's New?";
+export const SETTINGS = "Settings";
+export const SHARE_THE_APP = "Share the App";
+export const RATE_THE_APP = "Rate the App";
+export const NO_MESSAGES = "No messages";
+export const CONNECTION_LIST = "Connection List";
+export const CREATE_NEW_GROUP = "Create New Group";
+export const ADD_GROUP_MEMBERS = "Add Group Members";
+export const NEW_GROUP = "New Group";
+export const GROUP_NAME = "Group Name";
+export const MEMBERS = "Members";
+export const DELETE_COMPLETE_CONVERSATION = "Delete Complete Conversation?";
+export const DELETE_WARNING_PERMANENT =
+  "All the messages will be permanently deleted.";
+export const DELETE_WARNING_RECIPIENT =
+  "The messages are deleted only from this Mobile and not from the recipient's Mobile.";
+export const MUTE_NOTIFICATIONS_CONFIRMATION =
+  "Are you sure you want to Mute Notifications for this chat?";
+export const LIVE_LOCATION = "Live Location";
+export const VIDEO = "Video";
+export const IMAGE = "Image";
+export const THIS_MESSAGE_WAS_DELETED = "This message was deleted";
+export const YOU_DELETED_THIS_MESSAGE = "You deleted this message";
+export const BLOCK_USER = "Block User";
+export const GROUP_INFORMATION = "Group Information";
+export const MESSAGE = "Message....";
+export const SELECT_ATTACHMENT_SOURCE = "Select Attachment Source";
+export const CAMERA = "Camera";
+export const RECORD_VIDEO = "Record Video";
+export const Create_A_POLL = "Create a poll";
+export const LOCATION = "Location";
+export const SHARE_PHOTOS_AND_VIDEOS = "Share photos and videos";
+export const SHARE_YOUR_FILES = "Share your files";
+export const CREATE_A_POLL_FOR_ANY_QUERY = "Create a poll for any querry";
+export const SHARE_YOUR_LOCATION = "Share your location";
+export const GROUP = "Group";
+export const ADD_MEMBERS = "Add Members";
+export const VIEW_MEMBERS = "View Members";
+export const NOTIFICATION = "Notification";
+export const MEDIA_VISIBILITY = "Media Visibility";
+export const EXIT_GROUP = "Exit Group";
+export const REPORT_GROUP = "Report Group";
+export const GROUP_DESCRIPTION = "Group Description";
+export const CREATED_BY = "Created By";
+export const ADD_GROUP_DESCRIPTION = "Add group description";
+export const MEDIA_LINKS_DOCS = "Media, Link and Docs";
+export const LETS_START_CHATTING = "Let's start chatting!";
+export const START_A_CHAT = "Start a chat";
+export const SETTINGS_SCREEN = "Settings";
+export const CRICCLUBS = "Cricclubs";
+export const CREATE_LEAGUE = "Create League";
+export const USER_MESSAGES_VERIFICATION =
+  "The last few messages shared by this user will be emailed to CricClubs Admin, for Investigative purposes.  Post Investigation, if the user is found at fault, he/she will be made inactive permanently.";
+export const COPY = "Copy";
+export const FORWARD = "Forward";
+export const REPLY = "Reply";
+export const CLEAR_CHAT = "Clear Chat";
+export const MUTE_NOTIFICATION = "Mute Notification";
+export const UNMUTE_NOTIFICATION = "Unmute Notification";
+export const YOU_BLOCKED_THIS_CONNECTION = "You blocked this connection.";
+export const TAP_TO_UNBLOCK = "Tap to unblock.";
+export const UNBLOCK_USER = "Unblock User";
+export const SHARE_WITH = "Share with...";
+export const FRIEND_SUGGESTIONS = "Friend Suggestions";
+export const ADD_POST = "Add Post";
+export const ADD_POLL = "Add Poll";
+export const CREATE_POST = "Create Post";
+export const EDIT_POST = "Edit Post";
+export const CREATE_POLL = "Create Poll";
+export const EDIT_POLL = "Edit Poll";
+export const POST_AUDIENCE = "Post Audience";
+export const CHOOSE_AUDIENCE = "Choose Audience";
+export const SET_AS_DEFAULT_AUDIENCE = "Set as default audience";
+export const SELECT_SHARE_OPTION = "Select share option";
+export const SHARE_USING_CHAT = "Share using Chat";
+export const SHARE_EXTERNALLY = "Share Externally";
+export const DELETE_MATCH = "Delete Match";
+export const ARE_YOU_SURE_TO_DELETE_THE_MATCH =
+  "Are you sure to delete the match?";
+export const PAR_SCORE = "Par Score";
+export const PARSCORE_INFO1 =
+  "DLS Par Score shows the runs the team batting second should have scored by now to be at par with the required target. DLS Par Score is used to determine the winner if the rain stops play. DLS Par Score is automatically calculated after every ball.";
+export const FUN_FACT = "Fun Fact:";
+export const PARSCORE_INFO2 =
+  "Cricclubs has the official DLS par score calculator used by the ICC and National Boards for all international matches.";
+export const TERMS_OF_SERVICES = "Terms of service";
+export const END_USER_LICENSE_AGGREMENT = "End User License Agreement";
+export const LOGOUT = "Logout";
+export const VERSION = "Version";
+export const PRIVACY_POLICY = "Privacy Policy";
+export const DELETE_SCORECARD = "Delete Scorecard";
+export const ADMIN_ACTIONS = "Admin Actions";
+export const MAX_PLAYERS_PER_ROASTER = "Max Players Per Roaster";
+export const YOU_HAVE_ALREADY_SELECTED_MAXIMUM_PLAYERS =
+  "You have already selected maximum players, please remove a player to add new player";
+export const NOTIFICATIONS = "Notifications";
+export const IS_THIS_YOU = "Is this you";
+export const CLAIM_PROFILE = "claim your profile";
+export const PROFILE_CLAIM_APPROVAL =
+  "Your profile claim is waiting for approval";
+export const NO_DOCUMENTS_FOUND = "No Documents Found";
+export const SHARE_AS_A_POST = "Share as a Post";
+export const NO_NOTIFICATIONS_TO_SHOW_AT_THE_MOMENT =
+  "No notifications to show at the  moment";
+export const SOCIAL = "Social";
+export const GENERAL = "General";
+export const POST_DETAILS = "Post Details";
+export const UMPIRES = "Umpires";
+export const FIXTURE_DETAILS = "Fixture Details";
+export const CONNECTION_REQUESTS = "Connection Requests";
+export const RESPOND = "Respond";
+export const CONFIRM_REQUEST = "Confirm Request";
+export const DELETE_REQUEST = "Delete Request";
+export const STRIVE8 = "Strive8";
+export const MATCHES_DATA = "Matches Data";
+export const SHARE = "Share";
+export const YOU_DO_NOT_HAVE_ANY_MATCHES_SCORED_OFFLINE =
+  "You do not have any matches that were scored offline, to be uploaded.";
+export const LOCAL_STORAGE_INFO = "Local Storage Info";
+export const LOCAL_STORAGE_INFO_MODAL_TEXT =
+  "Have difficulty connecting to the internet? Don't worry, continue scoring offline. The local storage feature will record all the scorings and make it available to you over here, to be uploaded later, where you get connected to the internet.";
+export const DELETE_LOCAL_DATA = "Delete Local Data";
+export const OFFLINE_BALLS_MESSAGE =
+  "You have some offline scoring content stored locally. If you wish to make it visible to others as well, click Upload";
+export const NO_FIXTURE_WITH_ID =
+  "No Fixture available with this ID, Fixture might be deleted or re-created with different ID!";
+export const BALLS_UPLOADED = "Score Uploaded";
+export const ALL_BALLS_UPLOADED =
+  "All the offline scoring data has already been uploaded to the server";
+export const MANAGE_NOTIFICATION = "Manage Notification";
+export const ACCOUNT_PREFERENCES = "Account Preferences";
+export const ACCOUNT = "Account";
+export const NOTIFICATION_SETTINGS = "Notification Settings";
+export const PERSONAL_INFORMATION = "Personal Information";
+export const LANGUAGE = "Language";
+export const POST_LIKE_COMMENTS = "Post, Likes and comments";
+export const CONNECTIONS_AND_FOLLOWERS = "Connections and Followers";
+export const MESSAGES = "Messages";
+export const SELECT_LANGUAGE = "Select Language";
+export const DELETE_USER_MESSAGE =
+  "If you wish to delete your account, all the data will be lost and cannot be recovered back. Do you still want to continue?";
+export const PAUSE_ALL = "Pause All";
+export const PUSH_NOTIFICATION = "Push Notification";
+export const SHARE_TEXT =
+  "I’m using CricClubs Live Scoring and Live Streaming app to manage my games. Download the CricClubs app now: ";
+export const PLAYSTORE_TEXT = "Play Store for Android Phone:";
+export const APPSTORE_TEXT = "App Store for iOS Phone:";
+export const THANKS = "Thanks";
+export const SCORER_UPLOADED = "Score Uploaded";
+export const DATA_UPDATED_SUCCESSFULLY = "Data updated successfully";
+export const START = "Start";
+export const RECOMMENDED_FOR_YOU = "Recommended for you";
+export const ASSESSMENT_COMPLETED = "Assessment completed";
+export const CONGRATULATIONS_SUCCESSFULL_COMPLETION =
+  "Congratulations on the successful completion of the test.";
+export const YOUR_SCORES = "Your scores are";
+export const QUESTIONS_RELATED_TO_SCORING_RULES =
+  "Includes questions related to scoring rules for the";
+export const TOTAL_QUESTIONS = "questions in total";
+export const MINS = "mins";
+export const SHOULD_SCORE_ATLEAST = "should score at least";
+export const NEXT = "Next";
+export const YOU_WONT_RECEIVE_PUSH_NOTIFICATIONS =
+  "You won’t receive push notification, but you will be able to see new notification when you open cricclubs.";
+export const FIFTEEN_MINUTES = "15 minutes";
+export const ONE_HOUR = "1 hour";
+export const FOUR_HOURS = "4 hours";
+export const EIGHT_HOURS = "8 hours";
+export const ONE_WEEK = "1 week";
+export const ONE_MONTH = "1 month";
+export const SHOW_VOTING = "Show Voting";
+export const HIDE_VOTING = "Hide Voting";
+export const ENTER_LEAGUE_NAME = "Enter League Name";
+export const SPORT = "Sport";
+export const ENTER_EMAIL = "Enter Email";
+export const ENTER_CITY = "Enter City";
+export const ENTER_STATE = "Enter State";
+export const COUNTRY = "Country";
+export const ENTER_PHONE_NUMBER = "Enter Phone Number";
+export const NO_OF_TEAMS = "No Of Teams";
+export const SUPPORT = "Support";
+
+export const TEXT_INPUT = "textInput";
+export const SELECT_MODAL = "selectModal";
+export const MULTI_SELECT_MODAL = "multiSelectModal";
+export const TEXT_AREA = "textarea";
+export const RADIO = "radio";
+export const CHECKBOX = "checkbox";
+export const SWITCH = "switch";
+export const DATE_PICKER = "datePicker";
+export const TIME_PICKER = "timePicker";
+export const UPLOAD = "upload";
+export const TEXT_EDITOR = "textEditor";
+export const DRAGGER = "dragger";
+export const PILL = "pill";
+export const EMPTY = "empty";
+export const FIELD_ARRAY = "fieldArray";
+export const AUTO_COMPLETE_DROPDOWN = "autoCompleteDropdown";
+export const MULTI_SELECT_DROPDOWN = "multiSelectDropdown";
+
+export const MANAGE_SERIES_SCREEN = "Manage Series Screen";
+export const GUEST = "Guest";
+
+export const UPLOAD_IMAGE = "Upload Image";
+export const UPLOAD_IMAGE_OR_DOC = "Upload Image/ Document";
+
+export const UPLOAD_IMAGE_SIZE_LIMIT = "You can upload image upto 500KB";
+export const UPLOAD_IMAGE_OR_DOC_SIZE_LIMIT =
+  "You can upload image/document upto 500KB";
+export const FINALIZED = "Finalized";
+export const PROFILE_LOCKED1 = "Profile Locked! Players playing in ";
+export const PROFILE_LOCKED2 =
+  "cannot change their name and profile picture. Please contact your league administrator for more information.";
+
+export const DISCONNECT_FRIEND = "DisConnect Friend";
+export const DISCONNECT_CONFIRMATION = "Are you sure want to Disconnect";
+export const DISCONNECT = "Disconnect";
+export const TOTAL = "Total";
+
+export const DCB_CAP_QUESTION1 =
+  "How would you rate the umpire's game management? (preparation, punctuality, captain's talk, working with the other umpire as a team)";
+export const DCB_CAP_QUESTION2 =
+  "How would you rate the umpire's player management? (rapport with the players, communication, dealing with disputes)";
+export const DCB_CAP_QUESTION3 =
+  "How would you rate the umpire's movement and concentration? (correct position for run-outs, maintaining energy levels, enthusiasm and awareness, etc.)";
+export const DCB_CAP_QUESTION4 =
+  "How would you rate the umpire's application of the MCC Laws and DCB playing regulations? (including timings/over reductions in the event of interrupted games)";
+export const DCB_CAP_QUESTION5 =
+  "Would you rate the umpire's on-field decisions? (LBWs, catches, consistency with wides and no-balls)";
+
+export const TOSS_FIELD_REPORT = "Toss and Field Report";
+export const TOSS_REPORT_COMMENTS =
+  "Please fill in your responses in accordance to the guidelines laid out in the DCB-SPO. Please note that this may vary according to the match type";
+export const SPIRIT_OF_CRICKET = "SPIRIT OF CRICKET";
+export const SPIRIT_OF_CRICKET_COMMENTS =
+  "This guideline will help in judging the conduct of the tea and in case, decide about the fair play award";
+export const DCB_QUESTION1 =
+  "Was the Home Team present with <7 players 15m before start?";
+export const DCB_QUESTION2 =
+  "Was the Away Team present with <7 players 15m before start?";
+export const DCB_QUESTION3 =
+  "Was the Home Team present with <7 players at the start of the game?";
+export const DCB_QUESTION4 =
+  "Was the Away Team present with <7 players at the start of the game?";
+export const DCB_QUESTION5 =
+  "Was the Home Team present with <9 players 30m after the game start?";
+export const DCB_QUESTION6 =
+  "Was the Away Team present with <9 players 30m after the game start?";
+export const DCB_QUESTION7 =
+  "Was the Home Team present with <9 players 60m after the game start?";
+export const DCB_QUESTION8 =
+  "Was the Away Team present with <9 players 60m after the game start?";
+export const DCB_QUESTION9 =
+  "Was the pitch correctly marked at start of match?";
+export const DCB_QUESTION10 =
+  "Was the Away Team present with <9 players 60m after the game start?";
+export const DCB_QUESTION11 =
+  "Was the Home Team Behaviour overall satisfactory? ";
+export const DCB_QUESTION12 =
+  "Was the Away Team Behaviour overall satisfactory?";
+export const OVERALL_TEAM_BEHAVIOUR = "OVERALL TEAM BEHAVIOUR SCORE";
+export const PLAYERS_OFFENDED =
+  "Names/clubs of PLAYERS reported for an Offence";
+export const OTHER_OFFENCES = "Other Offences";
+export const OVER_RATINGS = "Over Ratings";
+export const ANY_OTHER_COMMENTS = "ANY OTHER COMMENTS";
+
+export const MINUTES_ELAPSED = "Minutes elapsed (excl. Tea interval)";
+export const MINUTES_LOST =
+  "Minutes lost to weather/light/give reasons, if any";
+export const MINUTES_ALLOWED =
+  "Minutes allowed by Umpires (inc 1min./wkt. taken)";
+export const NET_TIME = "NET TIME";
+export const OVERS_BOWLED_ROUNDED = "Overs bowled (rounded up)";
+export const OVER_RATE_PER_HOUR = "Over Rate per hour B/A*60";
+export const OVER_RATE_OFFENDING_TIME =
+  "If the over rate was less and the innings exceeded the prescribed duration please inform and note the offending team";
+export const RATING = "(Rating: 1.Poor, 5.Average, 10.Best)";
+export const REVIEW_FOR = "Review for";
+export const ON_FIELD_UMPIRE_DECISION = "On Field Umpire Decision";
+export const THIRD_UMPIRE_DECISION = "Third Umpire Decision";
+export const REVIEW = "Review";
+export const SELECT_EXTRA_TYPE = "Select Extra Type";
+export const SELECT_WICKET_TYPE = "Select Wicket Type";
+export const REVIEW_TYPE = "Review Type";
+export const SELECT_REVIEW_TYPE = "Select Review Type";
+export const BOWLER_RUNUP_STARTED = "Bowler Run-Up Started";
+export const BOWLER_RUNUP_STOPPED = "Bowler Run-Up Stopped";
+export const BOWLER_RUNUP_STOPPED_SUCCESSFULLY =
+  "Bowler Run-Up Stopped successfully.";

@@ -1,0 +1,158 @@
+<!-- res/layout/dialog_settings.xml -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <!-- Close Button -->
+    <ImageView
+        android:id="@+id/btn_close"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:contentDescription="Close"
+        android:src="@drawable/ic_close_black" />
+
+    <!-- Settings Title -->
+    <TextView
+        android:id="@+id/tv_settings_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:text="SETTINGS"
+        android:textColor="#000000"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+        <!-- LinearLayout to contain all dialog items within ScrollView -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="25dp">
+
+            <!-- Stream Key Label -->
+            <TextView
+                android:id="@+id/tv_stream_key_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Stream Key"
+                android:textColor="#dd5829"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp" />
+
+            <!-- Styled Stream Key EditText -->
+            <EditText
+                android:id="@+id/et_stream_key"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Stream Key"
+                android:textColor="#000000"
+                android:paddingBottom="18dp"
+                android:textColorHint="#808080"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:textSize="14sp"
+                android:drawableEnd="@drawable/ic_close_black_resized"
+                />
+
+            <!-- Underline for Stream Key EditText -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+ />
+            <!-- Overlay URL Label -->
+            <TextView
+                android:id="@+id/tv_overlay_url_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Overlay URL"
+                android:textColor="#dd5829"
+                android:textSize="14sp"
+                android:layout_marginTop="12dp" />
+
+            <!-- Styled Overlay URL EditText -->
+            <EditText
+                android:id="@+id/et_overlay_url"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Overlay URL"
+                android:paddingBottom="20dp"
+                android:textColor="#000000"
+                android:textColorHint="#808080"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:textSize="14sp"
+                android:drawableEnd="@drawable/ic_close_black_resized"/>
+
+            <!-- Underline for Overlay URL EditText -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+/>
+
+
+            <!-- Other content, like Spinner and Button, goes here -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+
+                <!-- Streaming Resolution Container -->
+                <LinearLayout
+                    android:layout_width="250dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1"
+                    >
+
+                    <!-- Streaming Resolution Label -->
+                    <TextView
+                        android:id="@+id/tv_streaming_resolution_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Streaming Resolution"
+                        android:textColor="#dd5829"
+                        android:textSize="14sp"
+                        android:layout_marginBottom="4dp" />
+
+                    <!-- Streaming Resolution Spinner -->
+                    <Spinner
+                        android:id="@+id/sp_streaming_resolution"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="8dp" />
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#dd5829" />
+                </LinearLayout>
+
+                <!-- Space to push button to the end -->
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1" />
+
+                <!-- Save Changes Button -->
+                <Button
+                    android:id="@+id/btn_save_changes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="#286DAD"
+                    android:text="Save"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:paddingHorizontal="30dp"
+                    android:layout_marginTop="3dp"
+                    android:background="@drawable/edit_text_background"
+                    android:layout_weight="1"
+                    />
+            </LinearLayout>
+
+        </LinearLayout>
+
+</RelativeLayout>

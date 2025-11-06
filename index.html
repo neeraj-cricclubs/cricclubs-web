@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React Native Web</title>
+
+    <script type="module" src="/bundle.js">
+      // Define __DEV__ globally
+      // window.__DEV__ = true; // Set to false for production
+    </script>
+
+    <!-- ✅ Embed this CSS -->
+    <style>
+      /* Ensure full height for layout */
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+
+      /* Optional: Prevent scrollbars if using ScrollView */
+      body {
+        overflow: hidden;
+      }
+
+      /* Ensure root div fills screen and uses flex layout */
+      #root {
+        display: flex;
+        flex: 1;
+        height: 100%;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

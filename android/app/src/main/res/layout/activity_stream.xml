@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/activity_stream"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.streamaxia.android.CameraPreview
+        android:id="@+id/mCameraView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:keepScreenOn="true"
+        app:imageRendering="true" />
+
+    <ImageButton
+        android:id="@+id/exit"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/border"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="7dp"
+        android:src="@drawable/ic_close"
+        android:textAlignment="center" />
+
+    <ImageButton
+        android:id="@+id/selectImgBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="55dp"
+        android:background="@color/transparent"
+        android:padding="7dp"
+        android:src="@drawable/circle"
+        android:textAlignment="center"
+        android:textSize="15sp"
+        android:visibility="invisible"
+        tools:visibility="gone" />
+
+
+    <Chronometer
+        android:id="@+id/mChronometer"
+        android:layout_width="70dp"
+        android:layout_height="30dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/border_radius"
+        android:padding="5dp"
+        android:src="@drawable/ic_settings"
+        android:textAlignment="center"
+        android:textColor="@android:color/white"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/refreshMeter"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="80dp"
+        android:layout_marginTop="10dp"
+        android:background="#50000000"
+        android:padding="10dp"
+        android:text="N/A"
+        android:textAlignment="center"
+        android:textColor="@android:color/white"
+        android:textSize="15sp"
+        android:visibility="gone" />
+
+
+    <include
+        android:id="@+id/rightPanelInclude"
+        layout="@layout/stream_right_panel" />
+
+
+</RelativeLayout>

@@ -1,0 +1,5 @@
+{
+  "name": "cricclubs",
+  "displayName": "cricclubs",
+  "plugins": ["expo-font"]
+}

@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "cc_v_clr_tag.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

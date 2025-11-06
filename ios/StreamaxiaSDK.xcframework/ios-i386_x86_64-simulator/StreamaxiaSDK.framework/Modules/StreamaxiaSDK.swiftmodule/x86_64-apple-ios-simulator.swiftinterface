@@ -1,0 +1,1342 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 5.4.2 (swiftlang-1205.0.28.2 clang-1205.0.19.57)
+// swift-module-flags: -target x86_64-apple-ios9.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -module-name StreamaxiaSDK
+import AVFoundation
+import Foundation
+import Metal
+import MetalKit
+import MetalPerformanceShaders
+import QuartzCore
+@_exported import StreamaxiaSDK
+import Swift
+import UIKit
+import VideoToolbox
+import WebKit
+public class PinchDistortion : StreamaxiaSDK.BasicOperation {
+  public var radius: Swift.Float {
+    get
+    set(value)
+  }
+  public var scale: Swift.Float {
+    get
+    set(value)
+  }
+  public var center: StreamaxiaSDK.Position {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public typealias PlatformImageType = UIKit.UIImage
+public enum PictureFileFormat {
+  case png
+  case jpeg
+  public static func == (a: StreamaxiaSDK.PictureFileFormat, b: StreamaxiaSDK.PictureFileFormat) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public class PictureOutput : StreamaxiaSDK.ImageConsumer {
+  public var encodedImageAvailableCallback: ((Foundation.Data) -> ())?
+  public var encodedImageFormat: StreamaxiaSDK.PictureFileFormat
+  public var imageAvailableCallback: ((StreamaxiaSDK.PlatformImageType) -> ())?
+  public var onlyCaptureNextFrame: Swift.Bool
+  public var keepImageAroundForSynchronousCapture: Swift.Bool
+  final public let sources: StreamaxiaSDK.SourceContainer
+  final public let maximumInputs: Swift.UInt
+  public init()
+  @objc deinit
+  public func saveNextFrameToURL(_ url: Foundation.URL, format: StreamaxiaSDK.PictureFileFormat)
+  public func newTextureAvailable(_ texture: StreamaxiaSDK.Texture, fromSourceIndex: Swift.UInt)
+}
+extension ImageSource {
+  public func saveNextFrameToURL(_ url: Foundation.URL, format: StreamaxiaSDK.PictureFileFormat)
+}
+extension UIImage {
+  public func filterWithOperation<T>(_ operation: T) -> StreamaxiaSDK.PlatformImageType where T : StreamaxiaSDK.ImageProcessingOperation
+  public func filterWithPipeline(_ pipeline: (StreamaxiaSDK.PictureInput, StreamaxiaSDK.PictureOutput) -> ()) -> StreamaxiaSDK.PlatformImageType
+}
+public class MultiplyBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public var colorConversionMatrix601Default: StreamaxiaSDK.Matrix3x3
+public var colorConversionMatrix601FullRangeDefault: StreamaxiaSDK.Matrix3x3
+public var colorConversionMatrix709Default: StreamaxiaSDK.Matrix3x3
+public func convertYUVToRGB(pipelineState: Metal.MTLRenderPipelineState, lookupTable: [Swift.String : (Swift.Int, Metal.MTLDataType)], luminanceTexture: StreamaxiaSDK.Texture, chrominanceTexture: StreamaxiaSDK.Texture, secondChrominanceTexture: StreamaxiaSDK.Texture? = nil, resultTexture: StreamaxiaSDK.Texture, colorConversionMatrix: StreamaxiaSDK.Matrix3x3)
+public class MedianFilter : StreamaxiaSDK.TextureSamplingOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ExposureAdjustment : StreamaxiaSDK.BasicOperation {
+  public var exposure: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ChromaKeying : StreamaxiaSDK.BasicOperation {
+  public var thresholdSensitivity: Swift.Float {
+    get
+    set(value)
+  }
+  public var smoothing: Swift.Float {
+    get
+    set(value)
+  }
+  public var colorToReplace: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public var standardImageVertices: [Swift.Float]
+extension MTLCommandBuffer {
+  public func renderQuad(pipelineState: Metal.MTLRenderPipelineState, uniformSettings: StreamaxiaSDK.ShaderUniformSettings? = nil, inputTextures: [Swift.UInt : StreamaxiaSDK.Texture], useNormalizedTextureCoordinates: Swift.Bool = true, imageVertices: [Swift.Float] = standardImageVertices, outputTexture: StreamaxiaSDK.Texture, outputOrientation: StreamaxiaSDK.ImageOrientation = .portrait)
+}
+public func generateRenderPipelineState(device: StreamaxiaSDK.MetalRenderingDevice, vertexFunctionName: Swift.String, fragmentFunctionName: Swift.String, operationName: Swift.String) -> (Metal.MTLRenderPipelineState, [Swift.String : (Swift.Int, Metal.MTLDataType)])
+public class SaturationBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class Convolution3x3 : StreamaxiaSDK.TextureSamplingOperation {
+  public var convolutionKernel: StreamaxiaSDK.Matrix3x3 {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+extension Matrix3x3 {
+  public func toMPSFloatArray() -> [Swift.Float]
+}
+public class Solarize : StreamaxiaSDK.BasicOperation {
+  public var threshold: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class LevelsAdjustment : StreamaxiaSDK.BasicOperation {
+  public var minimum: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public var middle: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public var maximum: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public var minOutput: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public var maxOutput: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class SmoothToonFilter : StreamaxiaSDK.OperationGroup {
+  public var blurRadiusInPixels: Swift.Float {
+    get
+    set(value)
+  }
+  public var threshold: Swift.Float {
+    get
+    set(value)
+  }
+  public var quantizationLevels: Swift.Float {
+    get
+    set(value)
+  }
+  override public init()
+  @objc deinit
+}
+public class NormalBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class PolarPixellate : StreamaxiaSDK.BasicOperation {
+  public var pixelSize: StreamaxiaSDK.Size {
+    get
+    set(value)
+  }
+  public var center: StreamaxiaSDK.Position {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ScreenBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class HighlightsAndShadows : StreamaxiaSDK.BasicOperation {
+  public var shadows: Swift.Float {
+    get
+    set(value)
+  }
+  public var highlights: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class HighPassFilter : StreamaxiaSDK.OperationGroup {
+  public var strength: Swift.Float {
+    get
+    set(value)
+  }
+  override public init()
+  @objc deinit
+}
+public class DarkenBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class MissEtikateFilter : StreamaxiaSDK.LookupFilter {
+  override public init()
+  @objc deinit
+}
+public class HighlightAndShadowTint : StreamaxiaSDK.BasicOperation {
+  public var shadowTintIntensity: Swift.Float {
+    get
+    set(value)
+  }
+  public var highlightTintIntensity: Swift.Float {
+    get
+    set(value)
+  }
+  public var shadowTintColor: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public var highlightTintColor: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class SolidColorGenerator : StreamaxiaSDK.ImageGenerator {
+  public func renderColor(_ color: StreamaxiaSDK.Color)
+  override public init(size: StreamaxiaSDK.Size)
+  @objc deinit
+}
+public class SubtractBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class SaturationAdjustment : StreamaxiaSDK.BasicOperation {
+  public var saturation: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class LowPassFilter : StreamaxiaSDK.OperationGroup {
+  public var strength: Swift.Float {
+    get
+    set(value)
+  }
+  override public init()
+  @objc deinit
+}
+public class ColorDodgeBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class AlphaBlend : StreamaxiaSDK.BasicOperation {
+  public var mix: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ThresholdSobelEdgeDetection : StreamaxiaSDK.TextureSamplingOperation {
+  public var edgeStrength: Swift.Float {
+    get
+    set(value)
+  }
+  public var threshold: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+open class OperationGroup : StreamaxiaSDK.ImageProcessingOperation {
+  public var sources: StreamaxiaSDK.SourceContainer {
+    get
+  }
+  public var targets: StreamaxiaSDK.TargetContainer {
+    get
+  }
+  final public let maximumInputs: Swift.UInt
+  public init()
+  public func newTextureAvailable(_ texture: StreamaxiaSDK.Texture, fromSourceIndex: Swift.UInt)
+  public func configureGroup(_ configurationOperation: (StreamaxiaSDK.ImageRelay, StreamaxiaSDK.ImageRelay) -> ())
+  public func transmitPreviousImage(to target: StreamaxiaSDK.ImageConsumer, atIndex: Swift.UInt)
+  @objc deinit
+}
+public class Crosshatch : StreamaxiaSDK.BasicOperation {
+  public var crossHatchSpacing: Swift.Float {
+    get
+    set(value)
+  }
+  public var lineWidth: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class Vibrance : StreamaxiaSDK.BasicOperation {
+  public var vibrance: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public struct TimestampFlags : Swift.OptionSet {
+  public let rawValue: Swift.UInt32
+  public init(rawValue: Swift.UInt32)
+  public static var valid: StreamaxiaSDK.TimestampFlags
+  public static var hasBeenRounded: StreamaxiaSDK.TimestampFlags
+  public static var positiveInfinity: StreamaxiaSDK.TimestampFlags
+  public static var negativeInfinity: StreamaxiaSDK.TimestampFlags
+  public static var indefinite: StreamaxiaSDK.TimestampFlags
+  public typealias ArrayLiteralElement = StreamaxiaSDK.TimestampFlags
+  public typealias Element = StreamaxiaSDK.TimestampFlags
+  public typealias RawValue = Swift.UInt32
+}
+public struct Timestamp : Swift.Comparable {
+  public init(value: Swift.Int64, timescale: Swift.Int32, flags: StreamaxiaSDK.TimestampFlags, epoch: Swift.Int64)
+  public static var zero: StreamaxiaSDK.Timestamp
+}
+public func == (x: StreamaxiaSDK.Timestamp, y: StreamaxiaSDK.Timestamp) -> Swift.Bool
+public func < (x: StreamaxiaSDK.Timestamp, y: StreamaxiaSDK.Timestamp) -> Swift.Bool
+public class MotionBlur : StreamaxiaSDK.BasicOperation {
+  public var blurSize: Swift.Float
+  public var blurAngle: Swift.Float
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class RGBAdjustment : StreamaxiaSDK.BasicOperation {
+  public var red: Swift.Float {
+    get
+    set(value)
+  }
+  public var blue: Swift.Float {
+    get
+    set(value)
+  }
+  public var green: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class HueBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class LightenBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class FalseColor : StreamaxiaSDK.BasicOperation {
+  public var firstColor: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public var secondColor: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class ImageBuffer : StreamaxiaSDK.ImageProcessingOperation {
+  public var bufferSize: Swift.UInt
+  public var activatePassthroughOnNextFrame: Swift.Bool
+  final public let maximumInputs: Swift.UInt
+  final public let targets: StreamaxiaSDK.TargetContainer
+  final public let sources: StreamaxiaSDK.SourceContainer
+  public func newTextureAvailable(_ texture: StreamaxiaSDK.Texture, fromSourceIndex: Swift.UInt)
+  public func transmitPreviousImage(to target: StreamaxiaSDK.ImageConsumer, atIndex: Swift.UInt)
+  @objc deinit
+}
+public protocol ImageSource {
+  var targets: StreamaxiaSDK.TargetContainer { get }
+  func transmitPreviousImage(to target: StreamaxiaSDK.ImageConsumer, atIndex: Swift.UInt)
+}
+public protocol ImageConsumer : AnyObject {
+  var maximumInputs: Swift.UInt { get }
+  var sources: StreamaxiaSDK.SourceContainer { get }
+  func newTextureAvailable(_ texture: StreamaxiaSDK.Texture, fromSourceIndex: Swift.UInt)
+}
+public protocol ImageProcessingOperation : StreamaxiaSDK.ImageConsumer, StreamaxiaSDK.ImageSource {
+}
+infix operator --> : AdditionPrecedence
+@discardableResult
+public func --> <T>(source: StreamaxiaSDK.ImageSource, destination: T) -> T where T : StreamaxiaSDK.ImageConsumer
+extension ImageSource {
+  public func addTarget(_ target: StreamaxiaSDK.ImageConsumer, atTargetIndex: Swift.UInt? = nil)
+  public func removeAllTargets()
+  public func updateTargetsWithTexture(_ texture: StreamaxiaSDK.Texture)
+}
+extension ImageConsumer {
+  public func addSource(_ source: StreamaxiaSDK.ImageSource) -> Swift.UInt?
+  public func setSource(_ source: StreamaxiaSDK.ImageSource, atIndex: Swift.UInt)
+  public func removeSourceAtIndex(_ index: Swift.UInt)
+}
+public class TargetContainer : Swift.Sequence {
+  public init()
+  public func append(_ target: StreamaxiaSDK.ImageConsumer, indexAtTarget: Swift.UInt)
+  public func makeIterator() -> Swift.AnyIterator<(StreamaxiaSDK.ImageConsumer, Swift.UInt)>
+  public func removeAll()
+  public typealias Element = (StreamaxiaSDK.ImageConsumer, Swift.UInt)
+  public typealias Iterator = Swift.AnyIterator<(StreamaxiaSDK.ImageConsumer, Swift.UInt)>
+  @objc deinit
+}
+public class SourceContainer {
+  public init()
+  public func append(_ source: StreamaxiaSDK.ImageSource, maximumInputs: Swift.UInt) -> Swift.UInt?
+  public func insert(_ source: StreamaxiaSDK.ImageSource, atIndex: Swift.UInt, maximumInputs: Swift.UInt) -> Swift.UInt
+  public func removeAtIndex(_ index: Swift.UInt)
+  @objc deinit
+}
+public class ImageRelay : StreamaxiaSDK.ImageProcessingOperation {
+  public var newImageCallback: ((StreamaxiaSDK.Texture) -> ())?
+  final public let sources: StreamaxiaSDK.SourceContainer
+  final public let targets: StreamaxiaSDK.TargetContainer
+  final public let maximumInputs: Swift.UInt
+  public var preventRelay: Swift.Bool
+  public init()
+  public func transmitPreviousImage(to target: StreamaxiaSDK.ImageConsumer, atIndex: Swift.UInt)
+  public func newTextureAvailable(_ texture: StreamaxiaSDK.Texture, fromSourceIndex: Swift.UInt)
+  public func relayTextureOnward(_ texture: StreamaxiaSDK.Texture)
+  @objc deinit
+}
+public class GammaAdjustment : StreamaxiaSDK.BasicOperation {
+  public var gamma: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class BoxBlur : StreamaxiaSDK.BasicOperation {
+  public var blurRadiusInPixels: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class EmbossFilter : StreamaxiaSDK.Convolution3x3 {
+  public var intensity: Swift.Float {
+    get
+    set(value)
+  }
+  override public init()
+  @objc deinit
+}
+public class HueAdjustment : StreamaxiaSDK.BasicOperation {
+  public var hue: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers public class RenderView : MetalKit.MTKView, StreamaxiaSDK.ImageConsumer {
+  final public let sources: StreamaxiaSDK.SourceContainer
+  final public let maximumInputs: Swift.UInt
+  @objc override dynamic public init(frame frameRect: CoreGraphics.CGRect, device: Metal.MTLDevice?)
+  @objc required dynamic public init(coder: Foundation.NSCoder)
+  public func newTextureAvailable(_ texture: StreamaxiaSDK.Texture, fromSourceIndex: Swift.UInt)
+  @objc override dynamic public func draw(_ rect: CoreGraphics.CGRect)
+  @objc deinit
+}
+public class DivideBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public struct Position {
+  public let x: Swift.Float
+  public let y: Swift.Float
+  public let z: Swift.Float?
+  public init(_ x: Swift.Float, _ y: Swift.Float, _ z: Swift.Float? = nil)
+  public static var center: StreamaxiaSDK.Position
+  public static var zero: StreamaxiaSDK.Position
+}
+public struct Position2D {
+  public let x: Swift.Float
+  public let y: Swift.Float
+  public init(_ x: Swift.Float, _ y: Swift.Float)
+  public static var center: StreamaxiaSDK.Position
+  public static var zero: StreamaxiaSDK.Position
+}
+public class KuwaharaFilter : StreamaxiaSDK.BasicOperation {
+  public var radius: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class BrightnessAdjustment : StreamaxiaSDK.BasicOperation {
+  public var brightness: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class SketchFilter : StreamaxiaSDK.TextureSamplingOperation {
+  public var edgeStrength: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class LuminanceThreshold : StreamaxiaSDK.BasicOperation {
+  public var threshold: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class AmatorkaFilter : StreamaxiaSDK.LookupFilter {
+  override public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class SepiaToneFilter : StreamaxiaSDK.ColorMatrixFilter {
+  override public init()
+  @objc deinit
+}
+public class Pixellate : StreamaxiaSDK.BasicOperation {
+  public var fractionalWidthOfAPixel: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class SwirlDistortion : StreamaxiaSDK.BasicOperation {
+  public var radius: Swift.Float {
+    get
+    set(value)
+  }
+  public var angle: Swift.Float {
+    get
+    set(value)
+  }
+  public var center: StreamaxiaSDK.Position {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public enum TextureTimingStyle {
+  case stillImage
+  case videoFrame(timestamp: StreamaxiaSDK.Timestamp)
+  public var timestamp: StreamaxiaSDK.Timestamp? {
+    get
+  }
+}
+public class Texture {
+  public var timingStyle: StreamaxiaSDK.TextureTimingStyle
+  public var orientation: StreamaxiaSDK.ImageOrientation
+  public var flipHorizontally: Swift.Bool
+  final public let texture: Metal.MTLTexture
+  public init(orientation: StreamaxiaSDK.ImageOrientation, texture: Metal.MTLTexture, timingStyle: StreamaxiaSDK.TextureTimingStyle = .stillImage)
+  public init(device: Metal.MTLDevice, orientation: StreamaxiaSDK.ImageOrientation, pixelFormat: Metal.MTLPixelFormat = .bgra8Unorm, width: Swift.Int, height: Swift.Int, mipmapped: Swift.Bool = false, timingStyle: StreamaxiaSDK.TextureTimingStyle = .stillImage)
+  @objc deinit
+}
+public class SobelEdgeDetection : StreamaxiaSDK.TextureSamplingOperation {
+  public var edgeStrength: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ChromaKeyBlend : StreamaxiaSDK.BasicOperation {
+  public var thresholdSensitivity: Swift.Float {
+    get
+    set(value)
+  }
+  public var smoothing: Swift.Float {
+    get
+    set(value)
+  }
+  public var colorToReplace: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class SphereRefraction : StreamaxiaSDK.BasicOperation {
+  public var radius: Swift.Float {
+    get
+    set(value)
+  }
+  public var refractiveIndex: Swift.Float {
+    get
+    set(value)
+  }
+  public var center: StreamaxiaSDK.Position {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class GlassSphereRefraction : StreamaxiaSDK.BasicOperation {
+  public var radius: Swift.Float {
+    get
+    set(value)
+  }
+  public var refractiveIndex: Swift.Float {
+    get
+    set(value)
+  }
+  public var center: StreamaxiaSDK.Position {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ImageGenerator : StreamaxiaSDK.ImageSource {
+  public var size: StreamaxiaSDK.Size
+  final public let targets: StreamaxiaSDK.TargetContainer
+  public init(size: StreamaxiaSDK.Size)
+  public func transmitPreviousImage(to target: StreamaxiaSDK.ImageConsumer, atIndex: Swift.UInt)
+  @objc deinit
+}
+public class ToonFilter : StreamaxiaSDK.TextureSamplingOperation {
+  public var threshold: Swift.Float {
+    get
+    set(value)
+  }
+  public var quantizationLevels: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public protocol CameraDelegate {
+  func didCaptureBuffer(_ sampleBuffer: CoreMedia.CMSampleBuffer)
+}
+public enum PhysicalCameraLocation {
+  case backFacing
+  case frontFacing
+  public static func == (a: StreamaxiaSDK.PhysicalCameraLocation, b: StreamaxiaSDK.PhysicalCameraLocation) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct CameraError : Swift.Error {
+}
+@objc public class Camera : ObjectiveC.NSObject, StreamaxiaSDK.ImageSource, AVFoundation.AVCaptureVideoDataOutputSampleBufferDelegate {
+  public var location: StreamaxiaSDK.PhysicalCameraLocation {
+    get
+    set(value)
+  }
+  public var runBenchmark: Swift.Bool
+  public var logFPS: Swift.Bool
+  final public let targets: StreamaxiaSDK.TargetContainer
+  public var delegate: StreamaxiaSDK.CameraDelegate?
+  final public let captureSession: AVFoundation.AVCaptureSession
+  public var orientation: StreamaxiaSDK.ImageOrientation?
+  final public let inputCamera: AVFoundation.AVCaptureDevice!
+  public init(sessionPreset: AVFoundation.AVCaptureSession.Preset, cameraDevice: AVFoundation.AVCaptureDevice? = nil, location: StreamaxiaSDK.PhysicalCameraLocation = .backFacing, orientation: StreamaxiaSDK.ImageOrientation? = nil, captureAsYUV: Swift.Bool = true) throws
+  @objc deinit
+  @objc public func captureOutput(_ output: AVFoundation.AVCaptureOutput, didOutput sampleBuffer: CoreMedia.CMSampleBuffer, from connection: AVFoundation.AVCaptureConnection)
+  public func startCapture()
+  public func stopCapture()
+  public func transmitPreviousImage(to target: StreamaxiaSDK.ImageConsumer, atIndex: Swift.UInt)
+  @objc override dynamic public init()
+}
+public class PolkaDot : StreamaxiaSDK.BasicOperation {
+  public var dotScaling: Swift.Float {
+    get
+    set(value)
+  }
+  public var fractionalWidthOfAPixel: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class AdaptiveThreshold : StreamaxiaSDK.OperationGroup {
+  public var blurRadiusInPixels: Swift.Float {
+    get
+    set(value)
+  }
+  override public init()
+  @objc deinit
+}
+public class Vignette : StreamaxiaSDK.BasicOperation {
+  public var center: StreamaxiaSDK.Position {
+    get
+    set(value)
+  }
+  public var color: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public var start: Swift.Float {
+    get
+    set(value)
+  }
+  public var end: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class Sharpen : StreamaxiaSDK.BasicOperation {
+  public var sharpness: Swift.Float {
+    get
+    set(value)
+  }
+  public var overriddenTexelSize: StreamaxiaSDK.Size?
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ShaderUniformSettings {
+  public var colorUniformsUseAlpha: Swift.Bool
+  public init(uniformLookupTable: [Swift.String : (Swift.Int, Metal.MTLDataType)])
+  public var usesAspectRatio: Swift.Bool {
+    get
+  }
+  public subscript(key: Swift.String) -> Swift.Float {
+    get
+    set(newValue)
+  }
+  public subscript(key: Swift.String) -> StreamaxiaSDK.Color {
+    get
+    set(newValue)
+  }
+  public subscript(key: Swift.String) -> StreamaxiaSDK.Position {
+    get
+    set(newValue)
+  }
+  public subscript(key: Swift.String) -> StreamaxiaSDK.Size {
+    get
+    set(newValue)
+  }
+  public subscript(key: Swift.String) -> StreamaxiaSDK.Matrix3x3 {
+    get
+    set(newValue)
+  }
+  public subscript(key: Swift.String) -> StreamaxiaSDK.Matrix4x4 {
+    get
+    set(newValue)
+  }
+  public func restoreShaderSettings(renderEncoder: Metal.MTLRenderCommandEncoder)
+  @objc deinit
+}
+public protocol UniformConvertible {
+  func toFloatArray() -> [Swift.Float]
+}
+extension Float : StreamaxiaSDK.UniformConvertible {
+  public func toFloatArray() -> [Swift.Float]
+}
+extension Double : StreamaxiaSDK.UniformConvertible {
+  public func toFloatArray() -> [Swift.Float]
+}
+extension Position : StreamaxiaSDK.UniformConvertible {
+  public func toFloatArray() -> [Swift.Float]
+}
+extension Matrix3x3 : StreamaxiaSDK.UniformConvertible {
+  public func toFloatArray() -> [Swift.Float]
+}
+extension Matrix4x4 : StreamaxiaSDK.UniformConvertible {
+  public func toFloatArray() -> [Swift.Float]
+}
+extension Size : StreamaxiaSDK.UniformConvertible {
+  public func toFloatArray() -> [Swift.Float]
+}
+public class ColorBurnBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class DissolveBlend : StreamaxiaSDK.BasicOperation {
+  public var mix: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class PrewittEdgeDetection : StreamaxiaSDK.TextureSamplingOperation {
+  public var edgeStrength: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public protocol AudioEncodingTarget {
+  func activateAudioTrack()
+  func processAudioBuffer(_ sampleBuffer: CoreMedia.CMSampleBuffer)
+}
+public class MovieOutput : StreamaxiaSDK.ImageConsumer, StreamaxiaSDK.AudioEncodingTarget {
+  final public let sources: StreamaxiaSDK.SourceContainer
+  final public let maximumInputs: Swift.UInt
+  public init(URL: Foundation.URL, size: StreamaxiaSDK.Size, fileType: AVFoundation.AVFileType = AVFileType.mov, liveVideo: Swift.Bool = false, settings: [Swift.String : Swift.AnyObject]? = nil) throws
+  public func startRecording(transform: CoreGraphics.CGAffineTransform? = nil)
+  public func finishRecording(_ completionCallback: (() -> Swift.Void)? = nil)
+  public func newTextureAvailable(_ texture: StreamaxiaSDK.Texture, fromSourceIndex: Swift.UInt)
+  public func activateAudioTrack()
+  public func processAudioBuffer(_ sampleBuffer: CoreMedia.CMSampleBuffer)
+  @objc deinit
+}
+public enum ImageOrientation {
+  case portrait
+  case portraitUpsideDown
+  case landscapeLeft
+  case landscapeRight
+  public static func == (a: StreamaxiaSDK.ImageOrientation, b: StreamaxiaSDK.ImageOrientation) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum Rotation {
+  case noRotation
+  case rotateCounterclockwise
+  case rotateClockwise
+  case rotate180
+  case flipHorizontally
+  case flipVertically
+  case rotateClockwiseAndFlipVertically
+  case rotateClockwiseAndFlipHorizontally
+  public static func == (a: StreamaxiaSDK.Rotation, b: StreamaxiaSDK.Rotation) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct Size {
+  public let width: Swift.Float
+  public let height: Swift.Float
+  public init(width: Swift.Float, height: Swift.Float)
+}
+public class ColorBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class LocalBinaryPattern : StreamaxiaSDK.TextureSamplingOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ColorLocalBinaryPattern : StreamaxiaSDK.TextureSamplingOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class iOSBlur : StreamaxiaSDK.OperationGroup {
+  public var blurRadiusInPixels: Swift.Float {
+    get
+    set(value)
+  }
+  public var saturation: Swift.Float {
+    get
+    set(value)
+  }
+  public var rangeReductionFactor: Swift.Float {
+    get
+    set(value)
+  }
+  override public init()
+  @objc deinit
+}
+public class OverlayBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ContrastAdjustment : StreamaxiaSDK.BasicOperation {
+  public var contrast: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ColorInversion : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public func defaultVertexFunctionNameForInputs(_ inputCount: Swift.UInt) -> Swift.String
+open class BasicOperation : StreamaxiaSDK.ImageProcessingOperation {
+  final public let maximumInputs: Swift.UInt
+  final public let targets: StreamaxiaSDK.TargetContainer
+  final public let sources: StreamaxiaSDK.SourceContainer
+  public var activatePassthroughOnNextFrame: Swift.Bool
+  public var uniformSettings: StreamaxiaSDK.ShaderUniformSettings
+  public var useMetalPerformanceShaders: Swift.Bool {
+    get
+    set(value)
+  }
+  public init(vertexFunctionName: Swift.String? = nil, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = 1, operationName: Swift.String = #file)
+  public func transmitPreviousImage(to target: StreamaxiaSDK.ImageConsumer, atIndex: Swift.UInt)
+  public func newTextureAvailable(_ texture: StreamaxiaSDK.Texture, fromSourceIndex: Swift.UInt)
+  @objc deinit
+}
+public class LuminanceRangeReduction : StreamaxiaSDK.BasicOperation {
+  public var rangeReductionFactor: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class MovieInput : StreamaxiaSDK.ImageSource {
+  final public let targets: StreamaxiaSDK.TargetContainer
+  public var runBenchmark: Swift.Bool
+  public init(asset: AVFoundation.AVAsset, playAtActualSpeed: Swift.Bool = false, loop: Swift.Bool = false) throws
+  public convenience init(url: Foundation.URL, playAtActualSpeed: Swift.Bool = false, loop: Swift.Bool = false) throws
+  public func start()
+  public func cancel()
+  public func transmitPreviousImage(to target: StreamaxiaSDK.ImageConsumer, atIndex: Swift.UInt)
+  @objc deinit
+}
+extension Timestamp {
+  public init(_ time: CoreMedia.CMTime)
+  public var asCMTime: CoreMedia.CMTime {
+    get
+  }
+}
+public class LookupFilter : StreamaxiaSDK.BasicOperation {
+  public var intensity: Swift.Float {
+    get
+    set(value)
+  }
+  public var lookupImage: StreamaxiaSDK.PictureInput? {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class HardLightBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class TiltShift : StreamaxiaSDK.OperationGroup {
+  public var blurRadiusInPixels: Swift.Float {
+    get
+    set(value)
+  }
+  public var topFocusLevel: Swift.Float {
+    get
+    set(value)
+  }
+  public var bottomFocusLevel: Swift.Float {
+    get
+    set(value)
+  }
+  public var focusFallOffRate: Swift.Float {
+    get
+    set(value)
+  }
+  override public init()
+  @objc deinit
+}
+public class LinearBurnBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class SoftLightBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class StretchDistortion : StreamaxiaSDK.BasicOperation {
+  public var center: StreamaxiaSDK.Position {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class LuminosityBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class OpacityAdjustment : StreamaxiaSDK.BasicOperation {
+  public var opacity: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class Halftone : StreamaxiaSDK.BasicOperation {
+  public var fractionalWidthOfAPixel: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class ColourFASTFeatureDetection : StreamaxiaSDK.OperationGroup {
+  public var blurRadiusInPixels: Swift.Float {
+    get
+    set(value)
+  }
+  override public init()
+  @objc deinit
+}
+public class DifferenceBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ZoomBlur : StreamaxiaSDK.BasicOperation {
+  public var blurSize: Swift.Float {
+    get
+    set(value)
+  }
+  public var blurCenter: StreamaxiaSDK.Position {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class KuwaharaRadius3Filter : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class Haze : StreamaxiaSDK.BasicOperation {
+  public var distance: Swift.Float {
+    get
+    set(value)
+  }
+  public var slope: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers open class TextureSamplingOperation : StreamaxiaSDK.BasicOperation {
+  override public init(vertexFunctionName: Swift.String? = "nearbyTexelSampling", fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = 1, operationName: Swift.String = #file)
+  @objc deinit
+}
+public struct Matrix4x4 {
+  public let m11: Swift.Float, m12: Swift.Float, m13: Swift.Float, m14: Swift.Float
+  public let m21: Swift.Float, m22: Swift.Float, m23: Swift.Float, m24: Swift.Float
+  public let m31: Swift.Float, m32: Swift.Float, m33: Swift.Float, m34: Swift.Float
+  public let m41: Swift.Float, m42: Swift.Float, m43: Swift.Float, m44: Swift.Float
+  public init(rowMajorValues: [Swift.Float])
+  public static var identity: StreamaxiaSDK.Matrix4x4
+}
+public struct Matrix3x3 {
+  public let m11: Swift.Float, m12: Swift.Float, m13: Swift.Float
+  public let m21: Swift.Float, m22: Swift.Float, m23: Swift.Float
+  public let m31: Swift.Float, m32: Swift.Float, m33: Swift.Float
+  public init(rowMajorValues: [Swift.Float])
+  public static var identity: StreamaxiaSDK.Matrix3x3
+  public static var centerOnly: StreamaxiaSDK.Matrix3x3
+}
+extension Matrix4x4 {
+  public init(_ transform3D: QuartzCore.CATransform3D)
+  public init(_ transform: CoreGraphics.CGAffineTransform)
+}
+public class GaussianBlur : StreamaxiaSDK.BasicOperation {
+  public var blurRadiusInPixels: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class CGAColorspaceFilter : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class Luminance : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class BulgeDistortion : StreamaxiaSDK.BasicOperation {
+  public var radius: Swift.Float {
+    get
+    set(value)
+  }
+  public var scale: Swift.Float {
+    get
+    set(value)
+  }
+  public var center: StreamaxiaSDK.Position {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class MonochromeFilter : StreamaxiaSDK.BasicOperation {
+  public var intensity: Swift.Float {
+    get
+    set(value)
+  }
+  public var color: StreamaxiaSDK.Color {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public var sharedMetalRenderingDevice: StreamaxiaSDK.MetalRenderingDevice
+@_hasMissingDesignatedInitializers public class MetalRenderingDevice {
+  final public let device: Metal.MTLDevice
+  final public let commandQueue: Metal.MTLCommandQueue
+  final public let shaderLibrary: Metal.MTLLibrary
+  final public let metalPerformanceShadersAreSupported: Swift.Bool
+  @objc deinit
+}
+public struct Color {
+  public let redComponent: Swift.Float
+  public let greenComponent: Swift.Float
+  public let blueComponent: Swift.Float
+  public let alphaComponent: Swift.Float
+  public init(red: Swift.Float, green: Swift.Float, blue: Swift.Float, alpha: Swift.Float = 1.0)
+  public static var black: StreamaxiaSDK.Color
+  public static var white: StreamaxiaSDK.Color
+  public static var red: StreamaxiaSDK.Color
+  public static var green: StreamaxiaSDK.Color
+  public static var blue: StreamaxiaSDK.Color
+  public static var transparent: StreamaxiaSDK.Color
+}
+open class PictureInput : StreamaxiaSDK.ImageSource {
+  final public let targets: StreamaxiaSDK.TargetContainer
+  open var internalTexture: StreamaxiaSDK.Texture?
+  open var hasProcessedImage: Swift.Bool
+  open var internalImage: CoreGraphics.CGImage?
+  public init(image: CoreGraphics.CGImage, smoothlyScaleOutput: Swift.Bool = false, orientation: StreamaxiaSDK.ImageOrientation = .portrait)
+  public convenience init(image: UIKit.UIImage, smoothlyScaleOutput: Swift.Bool = false, orientation: StreamaxiaSDK.ImageOrientation = .portrait)
+  public convenience init(imageName: Swift.String, smoothlyScaleOutput: Swift.Bool = false, orientation: StreamaxiaSDK.ImageOrientation = .portrait)
+  public func processImage(synchronously: Swift.Bool = false)
+  public func transmitPreviousImage(to target: StreamaxiaSDK.ImageConsumer, atIndex: Swift.UInt)
+  @objc deinit
+}
+public class SourceOverBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class SoftElegance : StreamaxiaSDK.OperationGroup {
+  override public init()
+  @objc deinit
+}
+extension UIImage {
+  public convenience init?(pixelBuffer: CoreVideo.CVPixelBuffer)
+}
+@_inheritsConvenienceInitializers @objc public class AXOverlayCapture : ObjectiveC.NSObject {
+  @objc public var previewContainer: UIKit.UIView!
+  @objc public var viewRenderInterval: Swift.Double
+  @objc public var overlayUrl: Swift.String {
+    @objc get
+    @objc set(value)
+  }
+  @objc public var overlayResolution: CoreGraphics.CGSize {
+    @objc get
+    @objc set(value)
+  }
+  @objc public var onFrameReady: ((CoreMedia.CMSampleBuffer, AVFoundation.AVCaptureOutput?, AVFoundation.AVCaptureConnection?) -> ())?
+  @objc public func setup(captureSession: AVFoundation.AVCaptureSession)
+  @objc public func startViewUpdate()
+  @objc public func stopViewUpdate()
+  @objc public func updateVideoOutput(videoOutput: AVFoundation.AVCaptureVideoDataOutput)
+  @objc public func updateOrientation(orientation: AVFoundation.AVCaptureVideoOrientation)
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc public class SessionlessCamera : ObjectiveC.NSObject, StreamaxiaSDK.ImageSource, AVFoundation.AVCaptureVideoDataOutputSampleBufferDelegate {
+  public var location: StreamaxiaSDK.PhysicalCameraLocation {
+    get
+    set(value)
+  }
+  public var runBenchmark: Swift.Bool
+  public var logFPS: Swift.Bool
+  final public let targets: StreamaxiaSDK.TargetContainer
+  public var delegate: StreamaxiaSDK.CameraDelegate?
+  final public let captureSession: AVFoundation.AVCaptureSession
+  public var orientation: StreamaxiaSDK.ImageOrientation?
+  public init(captureSession: AVFoundation.AVCaptureSession, location: StreamaxiaSDK.PhysicalCameraLocation = .backFacing, orientation: StreamaxiaSDK.ImageOrientation? = nil, captureAsYUV: Swift.Bool = true)
+  public func configureVideo(videoOutput: AVFoundation.AVCaptureVideoDataOutput)
+  @objc deinit
+  @objc public func captureOutput(_ output: AVFoundation.AVCaptureOutput, didOutput sampleBuffer: CoreMedia.CMSampleBuffer, from connection: AVFoundation.AVCaptureConnection)
+  public func startCapture()
+  public func stopCapture()
+  public func transmitPreviousImage(to target: StreamaxiaSDK.ImageConsumer, atIndex: Swift.UInt)
+  @objc override dynamic public init()
+}
+public class AddBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ExclusionBlend : StreamaxiaSDK.BasicOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers public class MutablePictureInput : StreamaxiaSDK.PictureInput {
+  override public init(image: CoreGraphics.CGImage, smoothlyScaleOutput: Swift.Bool = super, orientation: StreamaxiaSDK.ImageOrientation = super)
+  @objc deinit
+}
+public class BufferOutput : StreamaxiaSDK.ImageConsumer, StreamaxiaSDK.AudioEncodingTarget {
+  final public let sources: StreamaxiaSDK.SourceContainer
+  final public let maximumInputs: Swift.UInt
+  public init(size: StreamaxiaSDK.Size) throws
+  public func updateSize(size: StreamaxiaSDK.Size)
+  public func startRecording(transform: CoreGraphics.CGAffineTransform? = nil)
+  public func finishRecording(_ completionCallback: (() -> Swift.Void)? = nil)
+  public func newTextureAvailable(_ texture: StreamaxiaSDK.Texture, fromSourceIndex: Swift.UInt)
+  public func activateAudioTrack()
+  public func processAudioBuffer(_ sampleBuffer: CoreMedia.CMSampleBuffer)
+  @objc deinit
+}
+public class ColorMatrixFilter : StreamaxiaSDK.BasicOperation {
+  public var intensity: Swift.Float {
+    get
+    set(value)
+  }
+  public var colorMatrix: StreamaxiaSDK.Matrix4x4 {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class Posterize : StreamaxiaSDK.BasicOperation {
+  public var colorLevels: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class ThresholdSketchFilter : StreamaxiaSDK.TextureSamplingOperation {
+  public var edgeStrength: Swift.Float {
+    get
+    set(value)
+  }
+  public var threshold: Swift.Float {
+    get
+    set(value)
+  }
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}
+public class Laplacian : StreamaxiaSDK.TextureSamplingOperation {
+  public init()
+  override public init(vertexFunctionName: Swift.String? = super, fragmentFunctionName: Swift.String, numberOfInputs: Swift.UInt = super, operationName: Swift.String = #file)
+  @objc deinit
+}

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_alignParentEnd="true"
+    android:fitsSystemWindows="true">
+
+    <ImageButton
+        android:id="@+id/expandIcon"
+        android:layout_width="25dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical|start"
+        android:background="@drawable/expand_icon_bg"
+        android:scaleType="centerInside"
+        android:src="@drawable/baseline_arrow_left"
+        app:layout_anchor="@id/rightPanel"
+        app:layout_anchorGravity="left|center_vertical"
+        app:tint="#000000" />
+
+    <RelativeLayout
+        android:id="@+id/rightPanel"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="end"
+        android:background="#60000000"
+        android:minWidth="130dp"
+        app:layout_anchorGravity="end"
+        app:layout_behavior="com.google.android.material.sidesheet.SideSheetBehavior"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <View
+            android:id="@+id/visibilityDot"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:layout_toStartOf="@id/stateTextView"
+            android:layout_marginEnd="-25dp"
+            android:background="@drawable/dot_red"
+            android:visibility="visible"
+            android:layout_marginTop="22dp"
+            />
+
+        <!-- Status Text -->
+        <TextView
+            android:id="@+id/stateTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="20dp"
+            android:text="Disconnected"
+            android:textAllCaps="true"
+            android:textColor="@android:color/white"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            tools:text="Connected" />
+
+        <ImageButton
+            android:id="@+id/start_stop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:background="@drawable/bg_circle"
+            android:padding="12dp"
+            android:src="@drawable/ic_play_new" />
+
+        <ImageButton
+            android:id="@+id/btn_setting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/start_stop"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_circle"
+            android:padding="8dp"
+            android:src="@drawable/icon_settings" />
+
+        <ImageButton
+            android:id="@+id/btn_mute"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/start_stop"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_circle"
+            android:padding="8dp"
+            android:src="@drawable/ic_mic" />
+
+
+        <LinearLayout
+            android:id="@+id/zoom_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/btn_mute"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:minWidth="130dp">
+
+            <ImageButton
+                android:id="@+id/btn_zoomOut"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="30dp"
+                android:background="@drawable/bg_circle"
+                android:padding="4dp"
+                android:src="@drawable/ic_zoomout" />
+
+            <ImageButton
+                android:id="@+id/btn_zoomIn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_circle"
+                android:padding="4dp"
+                android:src="@drawable/ic_add" />
+
+        </LinearLayout>
+
+        <!-- Added LinearLayout for btn_open_rec_path and btn_youtube with spacing between -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/zoom_layout"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="15dp"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btn_youtube"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="15dp"
+                android:background="@color/transparent"
+                android:padding="0dp"
+                android:src="@drawable/ic_youtube" />
+
+            <ImageButton
+                android:id="@+id/btn_open_rec_path"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:padding="0dp"
+                android:src="@drawable/folder_icon"
+                android:background="@color/transparent"
+                />
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,11 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <size
+                android:width="15dp"
+                android:height="15dp" />
+            <solid android:color="@android:color/transparent" /> <!-- Use transparent if you just want a size -->
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_close_black" /> <!-- Your original icon -->
+</layer-list>

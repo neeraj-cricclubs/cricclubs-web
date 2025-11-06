@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">cricclubs</string>
+    <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">AIzaSyDdNGZJp1yh6jGk6byMwrrkFDY8hQOw-jU</string>
+</resources>

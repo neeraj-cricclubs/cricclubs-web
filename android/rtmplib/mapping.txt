@@ -1,0 +1,2595 @@
+# compiler: R8
+# compiler_version: 8.2.42
+# common_typos_disable
+# {"id":"com.android.tools.r8.mapping","version":"2.2"}
+# pg_map_id: 98f1173
+# pg_map_hash: SHA-256 98f1173a08585b5d565c9f5d2376fef293cfa70c2c5cb6ee8aa96f33f7172864
+com.seu.magicfilter.base.gpuimage.GPUImageFilter -> a.a:
+# {"id":"sourceFile","fileName":"GPUImageFilter.java"}
+    boolean mIsInitialized -> a
+    android.content.Context mContext -> b
+    com.seu.magicfilter.utils.MagicFilterType mType -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    java.util.LinkedList mRunOnDraw -> d
+    int mVertexShaderId -> e
+    int mFragmentShaderId -> f
+    int mGLProgId -> g
+    int mGLPositionIndex -> h
+    int mGLInputImageTextureIndex -> i
+    int mGLTextureCoordinateIndex -> j
+    int mGLTextureTransformIndex -> k
+    int mInputWidth -> l
+    int mInputHeight -> m
+    int mOutputWidth -> n
+    int mOutputHeight -> o
+    java.nio.FloatBuffer mGLCubeBuffer -> p
+    java.nio.FloatBuffer mGLTextureBuffer -> q
+    int[] mGLCubeId -> r
+    int[] mGLTextureCoordinateId -> s
+    float[] mGLTextureTransformMatrix -> t
+    int[] mGLFboId -> u
+    int[] mGLFboTexId -> v
+    java.nio.IntBuffer mGLFboBuffer -> w
+    void <init>(com.seu.magicfilter.utils.MagicFilterType,int,int) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lb/a;II)V"}
+    1:1:void destroyFboTexture():0:0 -> a
+    2:2:void init(android.content.Context):0:0 -> a
+    3:3:void initFboTexture(int,int):0:0 -> a
+    4:4:int onDrawFrame(int):0:0 -> a
+    5:5:void runOnDraw(java.lang.Runnable):0:0 -> a
+    6:6:void setFloat(int,float):0:0 -> a
+    7:7:void setTextureTransformMatrix(float[]):0:0 -> a
+    1:1:android.content.Context getContext():0:0 -> b
+    2:2:void onDisplaySizeChanged(int,int):0:0 -> b
+    1:1:java.nio.IntBuffer getGLFboBuffer():0:0 -> c
+    2:2:void onInputSizeChanged(int,int):0:0 -> c
+    int getProgram() -> d
+    void initVbo() -> e
+    void loadSamplerShader() -> f
+    void onDrawArraysAfter() -> g
+    void onDrawArraysPre() -> h
+    void onInit() -> i
+    void onInitialized() -> j
+    void runPendingOnDrawTasks() -> k
+com.seu.magicfilter.base.gpuimage.GPUImageFilter$2 -> a.a$a:
+# {"id":"sourceFile","fileName":"GPUImageFilter.java"}
+    int val$location -> a
+    float val$floatValue -> b
+    com.seu.magicfilter.base.gpuimage.GPUImageFilter this$0 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"La/a;"}
+    void <init>(com.seu.magicfilter.base.gpuimage.GPUImageFilter,int,float) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(La/a;IF)V"}
+    void run() -> run
+com.seu.magicfilter.utils.MagicFilterType -> b.a:
+# {"id":"sourceFile","fileName":"MagicFilterType.java"}
+    com.seu.magicfilter.utils.MagicFilterType EARLYBIRD -> A
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType FREUD -> B
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType HEFE -> C
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType HUDSON -> D
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType INKWELL -> E
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType KEVIN -> F
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType LOCKUP -> G
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType LOMO -> H
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType N1977 -> I
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType NASHVILLE -> J
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType PIXAR -> K
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType RISE -> L
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType SIERRA -> M
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType SUTRO -> N
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType TOASTER2 -> O
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType VALENCIA -> P
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType WALDEN -> Q
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType XPROII -> R
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType CONTRAST -> S
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType BRIGHTNESS -> T
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType EXPOSURE -> U
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType HUE -> V
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType SATURATION -> W
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType SHARPEN -> X
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType IMAGE_ADJUST -> Y
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType[] $VALUES -> Z
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType NONE -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType FAIRYTALE -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType SUNRISE -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType SUNSET -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType WHITECAT -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType BLACKCAT -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType SKINWHITEN -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType BEAUTY -> h
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType HEALTHY -> i
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType SWEETS -> j
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType ROMANCE -> k
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType SAKURA -> l
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType WARM -> m
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType ANTIQUE -> n
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType NOSTALGIA -> o
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType CALM -> p
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType LATTE -> q
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType TENDER -> r
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType COOL -> s
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType EMERALD -> t
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType EVERGREEN -> u
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType CRAYON -> v
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType SKETCH -> w
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType AMARO -> x
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType BRANNAN -> y
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType BROOKLYN -> z
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lb/a;"}
+    void <clinit>() -> <clinit>
+    void <init>(java.lang.String,int) -> <init>
+    com.seu.magicfilter.utils.MagicFilterType[] $values() -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType valueOf(java.lang.String) -> valueOf
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;)Lb/a;"}
+    com.seu.magicfilter.utils.MagicFilterType[] values() -> values
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lb/a;"}
+com.seu.magicfilter.utils.OpenGLUtils -> b.b:
+# {"id":"sourceFile","fileName":"OpenGLUtils.java"}
+    1:1:int getExternalOESTextureID():0:0 -> a
+    2:2:int loadProgram(java.lang.String,java.lang.String):0:0 -> a
+    3:3:int loadShader(java.lang.String,int):0:0 -> a
+    4:4:int loadTexture(android.graphics.Bitmap,int):0:0 -> a
+    5:5:int loadTexture(android.graphics.Bitmap,int,boolean):0:0 -> a
+    6:6:java.lang.String readShaderFromRawResource(android.content.Context,int):0:0 -> a
+com.streamaxia.android.Allocator -> c.a:
+# {"id":"sourceFile","fileName":"Allocator.java"}
+    int individualAllocationSize -> a
+    com.streamaxia.android.Allocator$Allocation[] singleAllocationReleaseHolder -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Lc/a$a;"}
+    int allocatedCount -> c
+    int availableCount -> d
+    com.streamaxia.android.Allocator$Allocation[] availableAllocations -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Lc/a$a;"}
+    1:1:void <init>(int):0:0 -> <init>
+    2:2:void <init>(int,int):0:0 -> <init>
+    1:1:com.streamaxia.android.Allocator$Allocation allocate():0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lc/a$a;"}
+    2:2:void release(com.streamaxia.android.Allocator$Allocation):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/a$a;)V"}
+    3:3:void release(com.streamaxia.android.Allocator$Allocation[]):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"([Lc/a$a;)V"}
+com.streamaxia.android.Allocator$Allocation -> c.a$a:
+# {"id":"sourceFile","fileName":"Allocator.java"}
+    byte[] data -> a
+    int size -> b
+    com.streamaxia.android.Allocator this$0 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/a;"}
+    void <init>(com.streamaxia.android.Allocator,int) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/a;I)V"}
+    1:1:void appendOffset(int):0:0 -> a
+    2:2:byte[] array():0:0 -> a
+    3:3:void put(byte):0:0 -> a
+    4:4:void put(byte,int):0:0 -> a
+    void clear() -> b
+    int size() -> c
+com.streamaxia.android.ApplicationState -> c.b:
+# {"id":"sourceFile","fileName":"ApplicationState.java"}
+    java.lang.String streamingState() -> a
+    java.lang.String recordingState() -> b
+    java.lang.String getOrientation() -> d
+com.streamaxia.android.BlendFilter -> c.c:
+# {"id":"sourceFile","fileName":"BlendFilter.java"}
+    int overlayTextureId -> A
+    int mOverlayTextureCoordinateAttribute -> B
+    java.nio.ByteBuffer mOverlayCoordinatesBuffer -> C
+    int mOverlayTransformIndex -> D
+    float[] mOverlayTransformMatrix -> E
+    boolean imageRendering -> F
+    float[] TEXTURE_NO_ROTATION -> G
+    float[] TEXTURE_ROTATED_90 -> H
+    float[] TEXTURE_ROTATED_180 -> I
+    float[] TEXTURE_ROTATED_270 -> J
+    int inputTextureHandle -> x
+    int inputTextureUniformLocation -> y
+    int mGLStrengthLocation -> z
+    void <clinit>() -> <clinit>
+    void <init>(int,boolean) -> <init>
+    1:1:float flip(float):0:0 -> a
+    2:2:float[] getRotation(com.streamaxia.android.BlendFilter$Rotation,boolean,boolean):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/c$c;ZZ)[F"}
+    1:1:void setOverlayTransformMatrix(float[]):0:0 -> b
+    2:2:void setT(int):0:0 -> b
+    void onDrawArraysAfter() -> g
+    void onDrawArraysPre() -> h
+    void onInit() -> i
+    void onInitialized() -> j
+com.streamaxia.android.BlendFilter$1 -> c.c$a:
+# {"id":"sourceFile","fileName":"BlendFilter.java"}
+    com.streamaxia.android.BlendFilter this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/c;"}
+    void <init>(com.streamaxia.android.BlendFilter) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/c;)V"}
+    void run() -> run
+com.streamaxia.android.BlendFilter$2 -> c.c$b:
+# {"id":"sourceFile","fileName":"BlendFilter.java"}
+    int[] $SwitchMap$com$streamaxia$android$BlendFilter$Rotation -> a
+    void <clinit>() -> <clinit>
+com.streamaxia.android.BlendFilter$Rotation -> c.c$c:
+# {"id":"sourceFile","fileName":"BlendFilter.java"}
+    com.streamaxia.android.BlendFilter$Rotation NORMAL -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/c$c;"}
+    com.streamaxia.android.BlendFilter$Rotation ROTATION_90 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/c$c;"}
+    com.streamaxia.android.BlendFilter$Rotation ROTATION_180 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/c$c;"}
+    com.streamaxia.android.BlendFilter$Rotation ROTATION_270 -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/c$c;"}
+    com.streamaxia.android.BlendFilter$Rotation[] $VALUES -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Lc/c$c;"}
+    void <clinit>() -> <clinit>
+    void <init>(java.lang.String,int) -> <init>
+    com.streamaxia.android.BlendFilter$Rotation[] $values() -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lc/c$c;"}
+    com.streamaxia.android.BlendFilter$Rotation valueOf(java.lang.String) -> valueOf
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;)Lc/c$c;"}
+    com.streamaxia.android.BlendFilter$Rotation[] values() -> values
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lc/c$c;"}
+com.streamaxia.android.CameraPreview -> com.streamaxia.android.CameraPreview:
+# {"id":"sourceFile","fileName":"CameraPreview.java"}
+    com.streamaxia.android.CameraView mCameraView -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/a;"}
+    com.streamaxia.android.GLWebView mWebView -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/e;"}
+    com.streamaxia.android.OverlayWebInterface overlayWebInterface -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/g;"}
+    int width -> d
+    int height -> e
+    int scale -> f
+    com.streamaxia.android.utils.Size overlayResolution -> g
+    java.lang.String overlayURL -> h
+    com.streamaxia.android.utils.ScalingMode scalingMode -> i
+    1:1:void addWebView(android.content.Context):0:0 -> a
+    2:2:void setCameraMargins(int,int,int,int):0:0 -> a
+    3:3:void setCameraPreviewOrientation(int,int,int):0:0 -> a
+    void setCameraPreviewOrientationInternal(int,int,int) -> b
+    void setAppState(com.streamaxia.android.ApplicationState) -> setAppState
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/b;)V"}
+com.streamaxia.android.CameraPreview$1 -> com.streamaxia.android.CameraPreview$a:
+# {"id":"sourceFile","fileName":"CameraPreview.java"}
+    com.streamaxia.android.CameraPreview this$0 -> a
+com.streamaxia.android.CameraPreview$2 -> com.streamaxia.android.CameraPreview$b:
+# {"id":"sourceFile","fileName":"CameraPreview.java"}
+    com.streamaxia.android.CameraPreview this$0 -> a
+com.streamaxia.android.CameraPreview$3 -> com.streamaxia.android.CameraPreview$c:
+# {"id":"sourceFile","fileName":"CameraPreview.java"}
+    com.streamaxia.android.CameraPreview this$0 -> a
+com.streamaxia.android.CameraPreview$4 -> com.streamaxia.android.CameraPreview$d:
+# {"id":"sourceFile","fileName":"CameraPreview.java"}
+    com.streamaxia.android.CameraPreview this$0 -> a
+com.streamaxia.android.CameraPreview$CameraPreviewListener -> com.streamaxia.android.CameraPreview$CameraPreviewListener:
+# {"id":"sourceFile","fileName":"CameraPreview.java"}
+com.streamaxia.android.CameraPreview$SnapshotCallback -> com.streamaxia.android.CameraPreview$SnapshotCallback:
+# {"id":"sourceFile","fileName":"CameraPreview.java"}
+com.streamaxia.android.CameraSettingFailedException -> com.streamaxia.android.CameraSettingFailedException:
+# {"id":"sourceFile","fileName":"CameraSettingFailedException.java"}
+com.streamaxia.android.CameraView -> com.streamaxia.android.a:
+# {"id":"sourceFile","fileName":"CameraView.java"}
+    android.view.Surface mSurface -> A
+    android.graphics.SurfaceTexture viewSurfaceTexture -> B
+    int mViewTextureId -> C
+    com.streamaxia.android.utils.Orientation orientationHelper -> D
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lh/a;"}
+    com.streamaxia.android.CameraPreview$SnapshotCallback snapshotCallback -> E
+    java.lang.String imageOverlayURL -> F
+    android.graphics.Bitmap imageOverlay -> G
+    android.os.HandlerThread imageOverlayHandlerThred -> H
+    android.os.Handler imageOverlayHandler -> I
+    int mImageOverlayTextureId -> J
+    boolean imageUpdateStarted -> K
+    boolean imageRenderingEnabled -> L
+    boolean needsImageOvelayTextureReload -> M
+    int imageOverlayRefreshRate -> N
+    com.streamaxia.android.CameraPreview$CameraPreviewListener mCameraPreviewListener -> O
+    com.streamaxia.android.BlendFilter magicFilter -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/c;"}
+    android.graphics.SurfaceTexture surfaceTexture -> b
+    int mOESTextureId -> c
+    int mSurfaceWidth -> d
+    int mSurfaceHeight -> e
+    int mPreviewWidth -> f
+    int mPreviewHeight -> g
+    boolean mIsEncoding -> h
+    boolean mIsTorchOn -> i
+    float mInputAspectRatio -> j
+    float mOutputAspectRatio -> k
+    float[] mProjectionMatrix -> l
+    float[] mSurfaceMatrix -> m
+    float[] mViewMatrix -> n
+    float[] mTransformMatrix -> o
+    int framerate -> p
+    android.hardware.Camera mCamera -> q
+    java.nio.ByteBuffer mGLPreviewBuffer -> r
+    int mCamId -> s
+    int mPreviewRotation -> t
+    int mPreviewOrientation -> u
+    java.lang.Thread worker -> v
+    java.lang.Object writeLock -> w
+    java.util.concurrent.ConcurrentLinkedQueue mGLIntBufferCache -> x
+    com.streamaxia.android.CameraView$PreviewCallback mPrevCb -> y
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/a$g;"}
+    android.graphics.Canvas mSurfaceCanvas -> z
+    1:1:int[] adaptFpsRange(int,java.util.List):0:0 -> a
+    2:2:android.hardware.Camera$Size adaptPreviewResolution(android.hardware.Camera$Size):0:0 -> a
+    3:3:android.graphics.Bitmap dataToBitmap(byte[],android.hardware.Camera):0:0 -> a
+    4:4:void disableEncoding():0:0 -> a
+    5:5:android.graphics.Bitmap getBitmapFromURL(java.lang.String):0:0 -> a
+    6:6:int[] setPreviewResolution(int,int):0:0 -> a
+    7:7:void takeSnapshot(com.streamaxia.android.CameraPreview$SnapshotCallback):0:0 -> a
+    void enableEncoding() -> b
+    android.graphics.Canvas onDrawViewBegin() -> c
+    void onDrawViewEnd() -> d
+    android.hardware.Camera openCamera() -> e
+    boolean startCamera() -> f
+    void startImageOverlayUpdate() -> g
+    boolean startTorch() -> h
+    void stopCamera() -> i
+    void stopImageOverlayUpdate() -> j
+    void stopTorch() -> k
+    void updateImageOverlay() -> l
+com.streamaxia.android.CameraView$1 -> com.streamaxia.android.a$a:
+# {"id":"sourceFile","fileName":"CameraView.java"}
+    com.streamaxia.android.CameraView this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/a;"}
+com.streamaxia.android.CameraView$2 -> com.streamaxia.android.a$b:
+# {"id":"sourceFile","fileName":"CameraView.java"}
+    com.streamaxia.android.CameraView this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/a;"}
+com.streamaxia.android.CameraView$3 -> com.streamaxia.android.a$c:
+# {"id":"sourceFile","fileName":"CameraView.java"}
+    com.streamaxia.android.CameraView this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/a;"}
+com.streamaxia.android.CameraView$6 -> com.streamaxia.android.a$d:
+# {"id":"sourceFile","fileName":"CameraView.java"}
+    com.streamaxia.android.CameraView this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/a;"}
+com.streamaxia.android.CameraView$7 -> com.streamaxia.android.a$e:
+# {"id":"sourceFile","fileName":"CameraView.java"}
+    com.streamaxia.android.CameraView this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/a;"}
+com.streamaxia.android.CameraView$8 -> com.streamaxia.android.a$f:
+# {"id":"sourceFile","fileName":"CameraView.java"}
+    com.streamaxia.android.CameraView this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/a;"}
+com.streamaxia.android.CameraView$PreviewCallback -> com.streamaxia.android.a$g:
+# {"id":"sourceFile","fileName":"CameraView.java"}
+    void onCameraOpened() -> a
+    void onGetRgbaFrame(byte[],int,int) -> a
+com.streamaxia.android.Encoder -> com.streamaxia.android.Encoder:
+# {"id":"sourceFile","fileName":"Encoder.java"}
+    byte[] audioConfig -> A
+    boolean audioSoftEncode -> B
+    long currentTs -> C
+    int framerate -> D
+    int keyframeInterval -> E
+    boolean externalSource -> F
+    boolean sendMeta -> G
+    java.lang.String x264Preset -> H
+    int vPrevWidth -> I
+    int vPrevHeight -> J
+    int vPortraitWidth -> K
+    int vPortraitHeight -> L
+    int vLandscapeWidth -> M
+    int vLandscapeHeight -> N
+    int vOutWidth -> O
+    int vOutHeight -> P
+    int vBitrate -> Q
+    int aChannelConfig -> R
+    int mOrientation -> a
+    int mCameraId -> b
+    android.content.Context mContext -> c
+    com.streamaxia.android.FlvMuxer flvMuxer -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d;"}
+    com.streamaxia.android.Mp4Muxer mp4Muxer -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    android.media.MediaCodecInfo vmci -> f
+    android.media.MediaCodec vencoder -> g
+    android.media.MediaCodec aencoder -> h
+    android.media.MediaCodec$BufferInfo vebi -> i
+    android.media.MediaCodec$BufferInfo aebi -> j
+    com.streamaxia.android.handlers.EncoderHandler mHandler -> k
+    boolean networkWeakTriggered -> l
+    boolean mCameraFaceFront -> m
+    boolean useSoftEncoder -> n
+    boolean canSoftEncode -> o
+    long mPresentTimeUs -> p
+    int mVideoColorFormat -> q
+    int videoFlvTrack -> r
+    int videoMp4Track -> s
+    int audioFlvTrack -> t
+    int audioMp4Track -> u
+    boolean inBufferReady -> v
+    boolean outBufferReady -> w
+    boolean isEncoding -> x
+    com.streamaxia.android.Encoder$RTMPPublisherState publisherState -> y
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/Encoder$a;"}
+    com.streamaxia.android.utils.Orientation orientationHelper -> z
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lh/a;"}
+    1:1:boolean canHardEncode():0:0 -> a
+    2:2:android.media.MediaCodecInfo chooseAudioEncoder(java.lang.String):0:0 -> a
+    3:3:byte[] hwLandscapeYuvFrame(byte[]):0:0 -> a
+    4:4:byte[] hwRgbaFrame(byte[],int,int):0:0 -> a
+    5:5:void onEncodedAacFrame(java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo):0:0 -> a
+    6:6:void onGetPcmFrame(byte[],int,android.media.AudioTimestamp):0:0 -> a
+    7:7:void onProcessedYuvFrame(byte[],long):0:0 -> a
+    8:8:void seVideoBitrate(int):0:0 -> a
+    9:9:void setAudioSoftEncode(boolean):0:0 -> a
+    10:10:void setFlvMuxer(com.streamaxia.android.FlvMuxer):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d;)V"}
+    11:11:void setLandscapeResolution(int,int):0:0 -> a
+    12:12:void setMp4Muxer(com.streamaxia.android.Mp4Muxer):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f;)V"}
+    13:13:void setPublisherState(com.streamaxia.android.Encoder$RTMPPublisherState):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lcom/streamaxia/android/Encoder$a;)V"}
+    14:14:java.util.List supportedEncodingResolutions(java.util.List,int):0:0 -> a
+    1:1:boolean canSoftEncode():0:0 -> b
+    2:2:android.media.MediaCodecInfo chooseVideoEncoder(java.lang.String):0:0 -> b
+    3:3:byte[] hwPortraitYuvFrame(byte[]):0:0 -> b
+    4:4:void onEncodedAnnexbFrame(java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo):0:0 -> b
+    5:5:void onGetRgbaFrame(byte[],int,int):0:0 -> b
+    6:6:void setCameraBackFace(int):0:0 -> b
+    7:7:void setExternalSource(boolean):0:0 -> b
+    8:8:void setPortraitResolution(int,int):0:0 -> b
+    9:9:void swLandscapeYuvFrame(byte[],long):0:0 -> b
+    1:1:android.media.AudioRecord chooseAudioRecord():0:0 -> c
+    2:2:java.util.List getAllAudioEncoders(java.lang.String):0:0 -> c
+    3:3:void onGetYuvFrame(byte[]):0:0 -> c
+    4:4:void setCameraFrontFace(int):0:0 -> c
+    5:5:void setPreviewResolution(int,int):0:0 -> c
+    6:6:void swPortraitYuvFrame(byte[],long):0:0 -> c
+    1:1:int chooseVideoEncoder():0:0 -> d
+    2:2:void setFramerate(int):0:0 -> d
+    3:3:android.media.MediaFormat videoFormat(int,int):0:0 -> d
+    1:1:int getFramerate():0:0 -> e
+    2:2:void setKeyframeInterval(int):0:0 -> e
+    1:1:int getKeyframeInterval():0:0 -> f
+    2:2:void setScreenOrientation(int):0:0 -> f
+    1:1:int getOutputHeight():0:0 -> g
+    2:2:void setVideoColorFormat(int):0:0 -> g
+    int getOutputWidth() -> h
+    int getPcmBufferSize() -> i
+    android.media.MediaCodec getVideoEncoder() -> j
+    boolean isAudioSoftEncode() -> k
+    boolean isEnabled() -> l
+    boolean isEncoding() -> m
+    boolean isPixel() -> n
+    boolean start() -> o
+    void stop() -> p
+    void switchToHardEncoder() -> q
+    void switchToSoftEncoder() -> r
+com.streamaxia.android.Encoder$RTMPPublisherState -> com.streamaxia.android.Encoder$a:
+# {"id":"sourceFile","fileName":"Encoder.java"}
+    boolean isPublishing() -> c
+com.streamaxia.android.FlvMuxer -> c.d:
+# {"id":"sourceFile","fileName":"FlvMuxer.java"}
+    boolean connected -> a
+    com.streamaxia.android.rtmp.PublishEventHandler publisher -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ld/b;"}
+    com.streamaxia.android.rtmp.io.RtmpConnection$RtmpInternalListener mInternalListener -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lf/c$c;"}
+    com.streamaxia.android.handlers.RtmpHandler mHandler -> d
+    java.lang.Thread worker -> e
+    java.lang.Object txFrameLock -> f
+    com.streamaxia.android.FlvMuxer$SrsFlv flv -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$d;"}
+    boolean needToFindKeyFrame -> h
+    com.streamaxia.android.FlvMuxer$SrsFlvFrame videoSequenceHeader -> i
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$e;"}
+    com.streamaxia.android.FlvMuxer$SrsFlvFrame audioSequenceHeader -> j
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$e;"}
+    com.streamaxia.android.Allocator mVideoAllocator -> k
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/a;"}
+    com.streamaxia.android.Allocator mAudioAllocator -> l
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/a;"}
+    java.util.concurrent.ConcurrentLinkedQueue frameCache -> m
+    void <init>(com.streamaxia.android.handlers.RtmpHandler,com.streamaxia.android.rtmp.io.RtmpConnection$RtmpInternalListener) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lcom/streamaxia/android/handlers/RtmpHandler;Lf/c$c;)V"}
+    1:1:int addTrack(android.media.MediaFormat):0:0 -> a
+    2:2:boolean connect(java.lang.String):0:0 -> a
+    3:3:void disconnect():0:0 -> a
+    4:4:void sendFlvTag(com.streamaxia.android.FlvMuxer$SrsFlvFrame):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d$e;)V"}
+    5:5:void setVideoResolution(int,int):0:0 -> a
+    6:6:void writeSampleData(int,java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo):0:0 -> a
+    1:1:double getCurrentBitrate():0:0 -> b
+    2:2:void start(java.lang.String):0:0 -> b
+    java.util.concurrent.atomic.AtomicInteger getVideoFrameCacheNumber() -> c
+    void stop() -> d
+com.streamaxia.android.FlvMuxer$1 -> c.d$a:
+# {"id":"sourceFile","fileName":"FlvMuxer.java"}
+    java.lang.String val$rtmpUrl -> a
+    com.streamaxia.android.FlvMuxer this$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d;"}
+    void <init>(com.streamaxia.android.FlvMuxer,java.lang.String) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d;Ljava/lang/String;)V"}
+    void run() -> run
+com.streamaxia.android.FlvMuxer$2 -> c.d$b:
+# {"id":"sourceFile","fileName":"FlvMuxer.java"}
+    com.streamaxia.android.FlvMuxer this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d;"}
+    void <init>(com.streamaxia.android.FlvMuxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d;)V"}
+    void run() -> run
+com.streamaxia.android.FlvMuxer$SrsAnnexbSearch -> c.d$c:
+# {"id":"sourceFile","fileName":"FlvMuxer.java"}
+    int nb_start_code -> a
+    boolean match -> b
+    com.streamaxia.android.FlvMuxer this$0 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d;"}
+    void <init>(com.streamaxia.android.FlvMuxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d;)V"}
+com.streamaxia.android.FlvMuxer$SrsFlv -> c.d$d:
+# {"id":"sourceFile","fileName":"FlvMuxer.java"}
+    android.media.MediaFormat videoTrack -> a
+    android.media.MediaFormat audioTrack -> b
+    int achannel -> c
+    int asample_rate -> d
+    com.streamaxia.android.FlvMuxer$SrsRawH264Stream avc -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$g;"}
+    java.util.ArrayList ipbs -> f
+    com.streamaxia.android.Allocator$Allocation audio_tag -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/a$a;"}
+    com.streamaxia.android.Allocator$Allocation video_tag -> h
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/a$a;"}
+    java.nio.ByteBuffer h264_sps -> i
+    boolean h264_sps_changed -> j
+    java.nio.ByteBuffer h264_pps -> k
+    boolean h264_pps_changed -> l
+    boolean h264_sps_pps_sent -> m
+    boolean aac_specific_config_got -> n
+    com.streamaxia.android.FlvMuxer this$0 -> o
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d;"}
+    void <init>(com.streamaxia.android.FlvMuxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d;)V"}
+    1:1:void flvFrameCacheAdd(com.streamaxia.android.FlvMuxer$SrsFlvFrame):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d$e;)V"}
+    2:2:void reset():0:0 -> a
+    3:3:void rtmp_write_packet(int,int,int,int,com.streamaxia.android.Allocator$Allocation):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(IIIILc/a$a;)V"}
+    4:4:void setAudioTrack(android.media.MediaFormat):0:0 -> a
+    5:5:void writeAudioSample(java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo):0:0 -> a
+    6:6:void write_adts_header(byte[],int):0:0 -> a
+    7:7:void write_h264_ipb_frame(java.util.ArrayList,int,int,int):0:0 -> a
+    8:8:void write_h264_sps_pps(int,int):0:0 -> a
+    1:1:void setVideoTrack(android.media.MediaFormat):0:0 -> b
+    2:2:void writeVideoSample(java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo):0:0 -> b
+com.streamaxia.android.FlvMuxer$SrsFlvFrame -> c.d$e:
+# {"id":"sourceFile","fileName":"FlvMuxer.java"}
+    com.streamaxia.android.Allocator$Allocation flvTag -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/a$a;"}
+    int avc_aac_type -> b
+    int frame_type -> c
+    int type -> d
+    int dts -> e
+    com.streamaxia.android.FlvMuxer this$0 -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d;"}
+    void <init>(com.streamaxia.android.FlvMuxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d;)V"}
+    boolean is_audio() -> a
+    boolean is_keyframe() -> b
+    boolean is_sequenceHeader() -> c
+    boolean is_video() -> d
+com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes -> c.d$f:
+# {"id":"sourceFile","fileName":"FlvMuxer.java"}
+    java.nio.ByteBuffer data -> a
+    int size -> b
+    com.streamaxia.android.FlvMuxer this$0 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d;"}
+    void <init>(com.streamaxia.android.FlvMuxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d;)V"}
+com.streamaxia.android.FlvMuxer$SrsRawH264Stream -> c.d$g:
+# {"id":"sourceFile","fileName":"FlvMuxer.java"}
+    com.streamaxia.android.FlvMuxer$SrsUtils utils -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$h;"}
+    com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes nalu_header -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$f;"}
+    com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes seq_hdr -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$f;"}
+    com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes sps_hdr -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$f;"}
+    com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes sps_bb -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$f;"}
+    com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes pps_hdr -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$f;"}
+    com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes pps_bb -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$f;"}
+    com.streamaxia.android.FlvMuxer this$0 -> h
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d;"}
+    void <init>(com.streamaxia.android.FlvMuxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d;)V"}
+    1:1:com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes annexb_demux(java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/nio/ByteBuffer;Landroid/media/MediaCodec$BufferInfo;)Lc/d$f;"}
+    2:2:boolean is_pps(com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d$f;)Z"}
+    3:3:com.streamaxia.android.Allocator$Allocation mux_avc2flv(java.util.ArrayList,int,int,int,int):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/util/ArrayList;IIII)Lc/a$a;"}
+    4:4:void mux_sequence_header(java.nio.ByteBuffer,java.nio.ByteBuffer,int,int,java.util.ArrayList):0:0 -> a
+    boolean is_sps(com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes) -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d$f;)Z"}
+    com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes mux_nalu_header(com.streamaxia.android.FlvMuxer$SrsFlvFrameBytes) -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d$f;)Lc/d$f;"}
+com.streamaxia.android.FlvMuxer$SrsUtils -> c.d$h:
+# {"id":"sourceFile","fileName":"FlvMuxer.java"}
+    com.streamaxia.android.FlvMuxer$SrsAnnexbSearch as -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d$c;"}
+    com.streamaxia.android.FlvMuxer this$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d;"}
+    void <init>(com.streamaxia.android.FlvMuxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/d;)V"}
+    com.streamaxia.android.FlvMuxer$SrsAnnexbSearch avc_startswith_annexb(java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo) -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/nio/ByteBuffer;Landroid/media/MediaCodec$BufferInfo;)Lc/d$c;"}
+com.streamaxia.android.GLWebView -> c.e:
+# {"id":"sourceFile","fileName":"GLWebView.java"}
+    com.streamaxia.android.CameraView mViewToGLRenderer -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/a;"}
+    void <init>(android.content.Context) -> <init>
+    void draw(android.graphics.Canvas) -> draw
+    void setViewToGLRenderer(com.streamaxia.android.CameraView) -> setViewToGLRenderer
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lcom/streamaxia/android/a;)V"}
+com.streamaxia.android.Mp4Muxer -> c.f:
+# {"id":"sourceFile","fileName":"Mp4Muxer.java"}
+    java.io.File mRecFile -> a
+    com.streamaxia.android.handlers.RecordHandler mHandler -> b
+    android.media.MediaFormat videoFormat -> c
+    android.media.MediaFormat audioFormat -> d
+    com.streamaxia.android.Mp4Muxer$SrsRawH264Stream avc -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f$h;"}
+    com.streamaxia.android.Mp4Muxer$Mp4Movie mp4Movie -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f$c;"}
+    boolean aacSpecConfig -> g
+    java.nio.ByteBuffer h264_sps -> h
+    java.nio.ByteBuffer h264_pps -> i
+    java.util.ArrayList spsList -> j
+    java.util.ArrayList ppsList -> k
+    java.lang.Thread worker -> l
+    boolean bRecording -> m
+    boolean bPaused -> n
+    boolean needToFindKeyFrame -> o
+    java.lang.Object writeLock -> p
+    java.util.concurrent.ConcurrentLinkedQueue frameCache -> q
+    com.streamaxia.android.Mp4Muxer$InterleaveChunkMdat mdat -> r
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f$b;"}
+    java.io.FileOutputStream fos -> s
+    java.nio.channels.FileChannel fc -> t
+    long recFileSize -> u
+    long mdatOffset -> v
+    long flushBytes -> w
+    java.util.HashMap track2SampleSizes -> x
+    java.util.Map samplingFrequencyIndexMap -> y
+    void <clinit>() -> <clinit>
+    void <init>(com.streamaxia.android.handlers.RecordHandler) -> <init>
+    1:1:int addTrack(android.media.MediaFormat):0:0 -> a
+    2:2:void addVideoTrackIfNeeded():0:0 -> a
+    3:3:void createMovie(java.io.File):0:0 -> a
+    4:4:libs.coremedia.iso.boxes.MovieBox createMovieBox(com.streamaxia.android.Mp4Muxer$Mp4Movie):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$c;)Llibs/coremedia/iso/boxes/MovieBox;"}
+    5:5:libs.coremedia.iso.boxes.Box createStbl(com.streamaxia.android.Mp4Muxer$Track):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$i;)Llibs/coremedia/iso/boxes/Box;"}
+    6:6:void createStco(com.streamaxia.android.Mp4Muxer$Track,libs.coremedia.iso.boxes.SampleTableBox):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$i;Llibs/coremedia/iso/boxes/SampleTableBox;)V"}
+    7:7:libs.coremedia.iso.boxes.TrackBox createTrackBox(com.streamaxia.android.Mp4Muxer$Track,com.streamaxia.android.Mp4Muxer$Mp4Movie):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$i;Lc/f$c;)Llibs/coremedia/iso/boxes/TrackBox;"}
+    8:8:void setbPaused(boolean):0:0 -> a
+    9:9:void writeAudioSample(java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo):0:0 -> a
+    10:10:void writeFrameByte(int,java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo,boolean):0:0 -> a
+    11:11:void writeSampleData(int,java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo):0:0 -> a
+    12:12:void writeSampleData(java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo,boolean):0:0 -> a
+    1:1:libs.coremedia.iso.boxes.FileTypeBox createFileTypeBox():0:0 -> b
+    2:2:void createStsc(com.streamaxia.android.Mp4Muxer$Track,libs.coremedia.iso.boxes.SampleTableBox):0:0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$i;Llibs/coremedia/iso/boxes/SampleTableBox;)V"}
+    3:3:long getTimescale(com.streamaxia.android.Mp4Muxer$Mp4Movie):0:0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$c;)J"}
+    4:4:boolean record(java.io.File):0:0 -> b
+    5:5:void setbRecording(boolean):0:0 -> b
+    6:6:void writeVideoSample(java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo):0:0 -> b
+    1:1:void createStsd(com.streamaxia.android.Mp4Muxer$Track,libs.coremedia.iso.boxes.SampleTableBox):0:0 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$i;Llibs/coremedia/iso/boxes/SampleTableBox;)V"}
+    2:2:void finishMovie():0:0 -> c
+    1:1:void createStss(com.streamaxia.android.Mp4Muxer$Track,libs.coremedia.iso.boxes.SampleTableBox):0:0 -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$i;Llibs/coremedia/iso/boxes/SampleTableBox;)V"}
+    2:2:long getDuration():0:0 -> d
+    1:1:void createStsz(com.streamaxia.android.Mp4Muxer$Track,libs.coremedia.iso.boxes.SampleTableBox):0:0 -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$i;Llibs/coremedia/iso/boxes/SampleTableBox;)V"}
+    2:2:void pause():0:0 -> e
+    1:1:void createStts(com.streamaxia.android.Mp4Muxer$Track,libs.coremedia.iso.boxes.SampleTableBox):0:0 -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$i;Llibs/coremedia/iso/boxes/SampleTableBox;)V"}
+    2:2:java.lang.String recordingState():0:0 -> f
+    void resume() -> g
+    void stop() -> h
+com.streamaxia.android.Mp4Muxer$1 -> c.f$a:
+# {"id":"sourceFile","fileName":"Mp4Muxer.java"}
+    com.streamaxia.android.Mp4Muxer this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    void <init>(com.streamaxia.android.Mp4Muxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f;)V"}
+    void run() -> run
+com.streamaxia.android.Mp4Muxer$InterleaveChunkMdat -> c.f$b:
+# {"id":"sourceFile","fileName":"Mp4Muxer.java"}
+    boolean first -> a
+    libs.coremedia.iso.boxes.ContainerBox parent -> b
+    java.nio.ByteBuffer header -> c
+    long contentSize -> d
+    com.streamaxia.android.Mp4Muxer this$0 -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    void <init>(com.streamaxia.android.Mp4Muxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f;)V"}
+    1:1:int getHeaderSize():0:0 -> a
+    2:2:boolean isSmallBox(long):0:0 -> a
+    void setContentSize(long) -> b
+    void getBox(java.nio.channels.WritableByteChannel) -> getBox
+    libs.coremedia.iso.boxes.ContainerBox getParent() -> getParent
+    long getSize() -> getSize
+    java.lang.String getType() -> getType
+    void parse(java.nio.channels.ReadableByteChannel,java.nio.ByteBuffer,long,libs.coremedia.iso.BoxParser) -> parse
+    void setParent(libs.coremedia.iso.boxes.ContainerBox) -> setParent
+com.streamaxia.android.Mp4Muxer$Mp4Movie -> c.f$c:
+# {"id":"sourceFile","fileName":"Mp4Muxer.java"}
+    libs.googlecode.mp4parser.util.Matrix matrix -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lp/d;"}
+    java.util.HashMap tracks -> b
+    com.streamaxia.android.Mp4Muxer this$0 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    void <init>(com.streamaxia.android.Mp4Muxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f;)V"}
+    1:1:void addSample(int,long,android.media.MediaCodec$BufferInfo):0:0 -> a
+    2:2:void addTrack(android.media.MediaFormat,boolean):0:0 -> a
+    3:3:libs.googlecode.mp4parser.util.Matrix getMatrix():0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lp/d;"}
+    java.util.HashMap getTracks() -> b
+com.streamaxia.android.Mp4Muxer$Sample -> c.f$d:
+# {"id":"sourceFile","fileName":"Mp4Muxer.java"}
+    long offset -> a
+    long size -> b
+    com.streamaxia.android.Mp4Muxer this$0 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    void <init>(com.streamaxia.android.Mp4Muxer,long,long) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f;JJ)V"}
+    long getOffset() -> a
+    long getSize() -> b
+com.streamaxia.android.Mp4Muxer$SrsAnnexbSearch -> c.f$e:
+# {"id":"sourceFile","fileName":"Mp4Muxer.java"}
+    int nb_start_code -> a
+    boolean match -> b
+    com.streamaxia.android.Mp4Muxer this$0 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    void <init>(com.streamaxia.android.Mp4Muxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f;)V"}
+com.streamaxia.android.Mp4Muxer$SrsEsFrame -> c.f$f:
+# {"id":"sourceFile","fileName":"Mp4Muxer.java"}
+    java.nio.ByteBuffer bb -> a
+    android.media.MediaCodec$BufferInfo bi -> b
+    int track -> c
+    boolean isKeyFrame -> d
+    com.streamaxia.android.Mp4Muxer this$0 -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    void <init>(com.streamaxia.android.Mp4Muxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f;)V"}
+    boolean is_audio() -> a
+com.streamaxia.android.Mp4Muxer$SrsEsFrameBytes -> c.f$g:
+# {"id":"sourceFile","fileName":"Mp4Muxer.java"}
+    java.nio.ByteBuffer data -> a
+    int size -> b
+    com.streamaxia.android.Mp4Muxer this$0 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    void <init>(com.streamaxia.android.Mp4Muxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f;)V"}
+com.streamaxia.android.Mp4Muxer$SrsRawH264Stream -> c.f$h:
+# {"id":"sourceFile","fileName":"Mp4Muxer.java"}
+    com.streamaxia.android.Mp4Muxer this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    void <init>(com.streamaxia.android.Mp4Muxer) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f;)V"}
+    1:1:com.streamaxia.android.Mp4Muxer$SrsEsFrameBytes annexb_demux(java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/nio/ByteBuffer;Landroid/media/MediaCodec$BufferInfo;)Lc/f$g;"}
+    2:2:boolean is_pps(com.streamaxia.android.Mp4Muxer$SrsEsFrameBytes):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$g;)Z"}
+    1:1:boolean is_sps(com.streamaxia.android.Mp4Muxer$SrsEsFrameBytes):0:0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f$g;)Z"}
+    2:2:com.streamaxia.android.Mp4Muxer$SrsAnnexbSearch srs_avc_startswith_annexb(java.nio.ByteBuffer,android.media.MediaCodec$BufferInfo):0:0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/nio/ByteBuffer;Landroid/media/MediaCodec$BufferInfo;)Lc/f$e;"}
+com.streamaxia.android.Mp4Muxer$Track -> c.f$i:
+# {"id":"sourceFile","fileName":"Mp4Muxer.java"}
+    int trackId -> a
+    java.util.ArrayList samples -> b
+    long duration -> c
+    java.lang.String handler -> d
+    libs.coremedia.iso.boxes.AbstractMediaHeaderBox headerBox -> e
+    libs.coremedia.iso.boxes.SampleDescriptionBox sampleDescriptionBox -> f
+    java.util.LinkedList syncSamples -> g
+    int timeScale -> h
+    java.util.Date creationTime -> i
+    int height -> j
+    int width -> k
+    float volume -> l
+    java.util.ArrayList sampleDurations -> m
+    boolean isAudio -> n
+    long lastPresentationTimeUs -> o
+    boolean first -> p
+    com.streamaxia.android.Mp4Muxer this$0 -> q
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    void <init>(com.streamaxia.android.Mp4Muxer,int,android.media.MediaFormat,boolean) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/f;ILandroid/media/MediaFormat;Z)V"}
+    1:1:void addSample(long,android.media.MediaCodec$BufferInfo):0:0 -> a
+    2:2:java.util.Date getCreationTime():0:0 -> a
+    long getDuration() -> b
+    java.lang.String getHandler() -> c
+    int getHeight() -> d
+    libs.coremedia.iso.boxes.AbstractMediaHeaderBox getMediaHeaderBox() -> e
+    libs.coremedia.iso.boxes.SampleDescriptionBox getSampleDescriptionBox() -> f
+    java.util.ArrayList getSampleDurations() -> g
+    java.util.ArrayList getSamples() -> h
+    long[] getSyncSamples() -> i
+    int getTimeScale() -> j
+    int getTrackId() -> k
+    float getVolume() -> l
+    int getWidth() -> m
+    boolean isAudio() -> n
+com.streamaxia.android.OverlayWebInterface -> c.g:
+# {"id":"sourceFile","fileName":"OverlayWebInterface.java"}
+    android.webkit.WebView webView -> a
+    com.streamaxia.android.ApplicationState appState -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/b;"}
+    int asyncId -> c
+    boolean broadcastsEvents -> d
+    com.streamaxia.android.OverlayWebInterface instance -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/g;"}
+    void <clinit>() -> <clinit>
+    1:1:void <init>():0:0 -> <init>
+    2:2:void <init>(android.webkit.WebView):0:0 -> <init>
+    int AppCallFuncAsync(java.lang.String) -> AppCallFuncAsync
+    int AppGetPropertyAsync(java.lang.String) -> AppGetPropertyAsync
+    int AppSubscribeEvents() -> AppSubscribeEvents
+    1:1:void callJavascript(java.lang.String):0:0 -> a
+    2:2:com.streamaxia.android.OverlayWebInterface getInstance():0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lc/g;"}
+    3:3:void respondWithOrientation(int):0:0 -> a
+    4:4:void setAppState(com.streamaxia.android.ApplicationState):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/b;)V"}
+    1:1:void onOrientationChange(java.lang.String):0:0 -> b
+    2:2:void respondWithRecordingState(int):0:0 -> b
+    1:1:void onRecordingStateChanged(java.lang.String):0:0 -> c
+    2:2:void respondWithStreamingState(int):0:0 -> c
+    void onStreamingStateChanged(java.lang.String) -> d
+com.streamaxia.android.OverlayWebInterface$1 -> c.g$a:
+# {"id":"sourceFile","fileName":"OverlayWebInterface.java"}
+    int val$asyncId -> a
+    com.streamaxia.android.OverlayWebInterface this$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/g;"}
+    void <init>(com.streamaxia.android.OverlayWebInterface,int) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/g;I)V"}
+    void run() -> run
+com.streamaxia.android.OverlayWebInterface$1$1 -> c.g$a$a:
+# {"id":"sourceFile","fileName":"OverlayWebInterface.java"}
+    com.streamaxia.android.OverlayWebInterface$1 this$1 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/g$a;"}
+    void <init>(com.streamaxia.android.OverlayWebInterface$1) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/g$a;)V"}
+    void run() -> run
+com.streamaxia.android.OverlayWebInterface$2 -> c.g$b:
+# {"id":"sourceFile","fileName":"OverlayWebInterface.java"}
+    int val$asyncId -> a
+    com.streamaxia.android.OverlayWebInterface this$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/g;"}
+    void <init>(com.streamaxia.android.OverlayWebInterface,int) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/g;I)V"}
+    void run() -> run
+com.streamaxia.android.OverlayWebInterface$2$1 -> c.g$b$a:
+# {"id":"sourceFile","fileName":"OverlayWebInterface.java"}
+    com.streamaxia.android.OverlayWebInterface$2 this$1 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/g$b;"}
+    void <init>(com.streamaxia.android.OverlayWebInterface$2) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/g$b;)V"}
+    void run() -> run
+com.streamaxia.android.OverlayWebInterface$3 -> c.g$c:
+# {"id":"sourceFile","fileName":"OverlayWebInterface.java"}
+    int val$asyncId -> a
+    com.streamaxia.android.OverlayWebInterface this$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/g;"}
+    void <init>(com.streamaxia.android.OverlayWebInterface,int) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/g;I)V"}
+    void run() -> run
+com.streamaxia.android.OverlayWebInterface$3$1 -> c.g$c$a:
+# {"id":"sourceFile","fileName":"OverlayWebInterface.java"}
+    com.streamaxia.android.OverlayWebInterface$3 this$1 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/g$c;"}
+    void <init>(com.streamaxia.android.OverlayWebInterface$3) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/g$c;)V"}
+    void run() -> run
+com.streamaxia.android.OverlayWebInterface$4 -> c.g$d:
+# {"id":"sourceFile","fileName":"OverlayWebInterface.java"}
+    java.lang.String val$state -> a
+    com.streamaxia.android.OverlayWebInterface this$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/g;"}
+    void <init>(com.streamaxia.android.OverlayWebInterface,java.lang.String) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/g;Ljava/lang/String;)V"}
+    void run() -> run
+com.streamaxia.android.OverlayWebInterface$5 -> c.g$e:
+# {"id":"sourceFile","fileName":"OverlayWebInterface.java"}
+    java.lang.String val$state -> a
+    com.streamaxia.android.OverlayWebInterface this$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/g;"}
+    void <init>(com.streamaxia.android.OverlayWebInterface,java.lang.String) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/g;Ljava/lang/String;)V"}
+    void run() -> run
+com.streamaxia.android.OverlayWebInterface$6 -> c.g$f:
+# {"id":"sourceFile","fileName":"OverlayWebInterface.java"}
+    java.lang.String val$orientation -> a
+    com.streamaxia.android.OverlayWebInterface this$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/g;"}
+    void <init>(com.streamaxia.android.OverlayWebInterface,java.lang.String) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lc/g;Ljava/lang/String;)V"}
+    void run() -> run
+com.streamaxia.android.RTMPPublisher -> com.streamaxia.android.b:
+# {"id":"sourceFile","fileName":"RTMPPublisher.java"}
+    android.media.AudioRecord mic -> a
+    boolean aloop -> b
+    java.lang.Thread aworker -> c
+    android.content.Context mContext -> d
+    com.streamaxia.android.CameraView mCameraView -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/a;"}
+    com.streamaxia.android.CameraPreview mCameraPreview -> f
+    boolean sendAudioOnly -> g
+    int videoFrameCount -> h
+    long lastTimeMillis -> i
+    double mSamplingFps -> j
+    int mPreviousOrientation -> k
+    com.streamaxia.android.FlvMuxer mFlvMuxer -> l
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d;"}
+    com.streamaxia.android.Mp4Muxer mMp4Muxer -> m
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    com.streamaxia.android.Encoder mEncoder -> n
+    boolean isPublishing -> o
+    boolean isRecording -> p
+    boolean sendVideoOnly -> q
+    libs.license.License mLicense -> r
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lq/b;"}
+    com.streamaxia.android.TimeHandler timeNotifier -> s
+    boolean timerStarted -> t
+    int timerInterval -> u
+    long timerStartTime -> v
+    android.os.Handler timerHandler -> w
+    java.lang.Runnable timerAction -> x
+    void stopPublish() -> A
+    void stopRecord() -> B
+    void stopTimer() -> C
+    void switchCamera() -> D
+    void swithToHardEncoder() -> E
+    void swithToSoftEncoder() -> F
+    1:1:boolean checkPackageName(android.content.Context,libs.license.License):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroid/content/Context;Lq/b;)Z"}
+    2:2:java.util.List getSupportedPictureSizes(int):0:0 -> a
+    3:3:void onIOException(java.io.IOException):0:0 -> a
+    4:4:void onSocketException(java.net.SocketException):0:0 -> a
+    5:5:boolean setAudioSoftEncode(boolean):0:0 -> a
+    6:6:void setEncoderHandler(com.streamaxia.android.handlers.EncoderHandler):0:0 -> a
+    7:7:com.streamaxia.android.SettingsResponse$VideoResolutionChangeResponse setOutputResolution(int,int,int):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(III)Lc/h;"}
+    8:8:void setRecordEventHandler(com.streamaxia.android.handlers.RecordHandler):0:0 -> a
+    9:9:void setRtmpHandler(com.streamaxia.android.handlers.RtmpHandler):0:0 -> a
+    10:10:void setTimeHandler(com.streamaxia.android.TimeHandler):0:0 -> a
+    11:11:void startPublish(java.lang.String):0:0 -> a
+    12:12:java.lang.String streamingState():0:0 -> a
+    13:13:void updatePublishTimer(long):0:0 -> a
+    1:1:java.lang.String recordingState():0:0 -> b
+    2:2:void setCameraId(int):0:0 -> b
+    3:3:void setPublishing(boolean):0:0 -> b
+    4:4:boolean startRecord(java.lang.String):0:0 -> b
+    5:5:void updateRecordTimer(long):0:0 -> b
+    1:1:boolean isPublishing():0:0 -> c
+    2:2:boolean setFramerate(int):0:0 -> c
+    1:1:java.lang.String getOrientation():0:0 -> d
+    2:2:void setKeyframeInterval(int):0:0 -> d
+    1:1:boolean checkAccess():0:0 -> e
+    2:2:void setScreenOrientation(int):0:0 -> e
+    1:1:libs.license.License checkIfLicenseExists():0:0 -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lq/b;"}
+    2:2:void setVideoBitrate(int):0:0 -> f
+    double getCurrentBitrate() -> g
+    int getFramerate() -> h
+    int getKeyframeInterval() -> i
+    com.streamaxia.android.utils.Size getPreviewResolution() -> j
+    boolean isAudioSoftEncode() -> k
+    boolean isLicenseExpired() -> l
+    boolean isMute() -> m
+    boolean isSupportExpired() -> n
+    void pauseRecord() -> o
+    void requestKeyFrame() -> p
+    void resumeRecord() -> q
+    void sendVideoOnly() -> r
+    void setCallbackPreview() -> s
+    void setPreviewResolution() -> t
+    void startAudio() -> u
+    void startEncode() -> v
+    void startTimer() -> w
+    void stopAudio() -> x
+    void stopEncode() -> y
+    void stopOnMainThread() -> z
+com.streamaxia.android.RTMPPublisher$1 -> com.streamaxia.android.b$a:
+# {"id":"sourceFile","fileName":"RTMPPublisher.java"}
+    com.streamaxia.android.RTMPPublisher this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/b;"}
+com.streamaxia.android.RTMPPublisher$2 -> com.streamaxia.android.b$b:
+# {"id":"sourceFile","fileName":"RTMPPublisher.java"}
+    com.streamaxia.android.RTMPPublisher this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/b;"}
+    1:1:void onCameraOpened():0:0 -> a
+    2:2:void onGetRgbaFrame(byte[],int,int):0:0 -> a
+com.streamaxia.android.RTMPPublisher$3 -> com.streamaxia.android.b$c:
+# {"id":"sourceFile","fileName":"RTMPPublisher.java"}
+    com.streamaxia.android.RTMPPublisher this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/b;"}
+com.streamaxia.android.RTMPPublisher$4 -> com.streamaxia.android.b$d:
+# {"id":"sourceFile","fileName":"RTMPPublisher.java"}
+    com.streamaxia.android.RTMPPublisher this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/b;"}
+com.streamaxia.android.SettingsResponse$VideoResolutionChangeResponse -> c.h:
+# {"id":"sourceFile","fileName":"SettingsResponse.java"}
+    com.streamaxia.android.SettingsResponse$VideoResolutionChangeResponse SUCCESS -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/h;"}
+    com.streamaxia.android.SettingsResponse$VideoResolutionChangeResponse FAIL_STREAMING_ON -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/h;"}
+    com.streamaxia.android.SettingsResponse$VideoResolutionChangeResponse[] $VALUES -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Lc/h;"}
+    void <clinit>() -> <clinit>
+    void <init>(java.lang.String,int) -> <init>
+    com.streamaxia.android.SettingsResponse$VideoResolutionChangeResponse[] $values() -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lc/h;"}
+    com.streamaxia.android.SettingsResponse$VideoResolutionChangeResponse valueOf(java.lang.String) -> valueOf
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;)Lc/h;"}
+    com.streamaxia.android.SettingsResponse$VideoResolutionChangeResponse[] values() -> values
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lc/h;"}
+com.streamaxia.android.StreamaxiaPublisher -> com.streamaxia.android.StreamaxiaPublisher:
+# {"id":"sourceFile","fileName":"StreamaxiaPublisher.java"}
+    com.streamaxia.android.RTMPPublisher mRTMPPublisher -> mRTMPPublisher
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/b;"}
+com.streamaxia.android.TimeHandler -> com.streamaxia.android.TimeHandler:
+# {"id":"sourceFile","fileName":"TimeHandler.java"}
+com.streamaxia.android.TimeHandler$TimeListener -> com.streamaxia.android.TimeHandler$TimeListener:
+# {"id":"sourceFile","fileName":"TimeHandler.java"}
+com.streamaxia.android.handlers.EncoderHandler -> com.streamaxia.android.handlers.EncoderHandler:
+# {"id":"sourceFile","fileName":"EncoderHandler.java"}
+com.streamaxia.android.handlers.EncoderHandler$EncodeListener -> com.streamaxia.android.handlers.EncoderHandler$EncodeListener:
+# {"id":"sourceFile","fileName":"EncoderHandler.java"}
+com.streamaxia.android.handlers.RecordHandler -> com.streamaxia.android.handlers.RecordHandler:
+# {"id":"sourceFile","fileName":"RecordHandler.java"}
+com.streamaxia.android.handlers.RecordHandler$RecordListener -> com.streamaxia.android.handlers.RecordHandler$RecordListener:
+# {"id":"sourceFile","fileName":"RecordHandler.java"}
+com.streamaxia.android.handlers.RtmpHandler -> com.streamaxia.android.handlers.RtmpHandler:
+# {"id":"sourceFile","fileName":"RtmpHandler.java"}
+com.streamaxia.android.handlers.RtmpHandler$RtmpListener -> com.streamaxia.android.handlers.RtmpHandler$RtmpListener:
+# {"id":"sourceFile","fileName":"RtmpHandler.java"}
+com.streamaxia.android.rtmp.Crypto -> d.a:
+# {"id":"sourceFile","fileName":"Crypto.java"}
+    javax.crypto.Mac hmacSHA256 -> a
+    void <init>() -> <init>
+    byte[] calculateHmacSHA256(byte[],byte[],int) -> a
+com.streamaxia.android.rtmp.PublishEventHandler -> d.b:
+# {"id":"sourceFile","fileName":"PublishEventHandler.java"}
+    com.streamaxia.android.rtmp.io.RtmpConnection rtmpConnection -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lf/c;"}
+    void <init>(com.streamaxia.android.handlers.RtmpHandler,com.streamaxia.android.rtmp.io.RtmpConnection$RtmpInternalListener) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lcom/streamaxia/android/handlers/RtmpHandler;Lf/c$c;)V"}
+    1:1:void closeStream():0:0 -> a
+    2:2:boolean connect(java.lang.String):0:0 -> a
+    3:3:void publishAudioData(byte[],int,int):0:0 -> a
+    4:4:void setVideoResolution(int,int):0:0 -> a
+    1:1:java.util.concurrent.atomic.AtomicInteger getVideoFrameCacheNumber():0:0 -> b
+    2:2:boolean publish(java.lang.String):0:0 -> b
+    3:3:void publishVideoData(byte[],int,int):0:0 -> b
+    void shutdown() -> c
+com.streamaxia.android.rtmp.Util -> d.c:
+# {"id":"sourceFile","fileName":"Util.java"}
+    1:1:void readBytesUntilFull(java.io.InputStream,byte[]):0:0 -> a
+    2:2:double readDouble(java.io.InputStream):0:0 -> a
+    3:3:java.lang.String toHexString(byte):0:0 -> a
+    4:4:java.lang.String toHexString(byte[]):0:0 -> a
+    5:5:byte[] unsignedInt32ToByteArray(int):0:0 -> a
+    6:6:void writeDouble(java.io.OutputStream,double):0:0 -> a
+    7:7:void writeUnsignedInt16(java.io.OutputStream,int):0:0 -> a
+    1:1:int readUnsignedInt16(java.io.InputStream):0:0 -> b
+    2:2:int toUnsignedInt32LittleEndian(byte[]):0:0 -> b
+    3:3:void writeUnsignedInt24(java.io.OutputStream,int):0:0 -> b
+    1:1:int readUnsignedInt24(java.io.InputStream):0:0 -> c
+    2:2:void writeUnsignedInt32(java.io.OutputStream,int):0:0 -> c
+    1:1:int readUnsignedInt32(java.io.InputStream):0:0 -> d
+    2:2:void writeUnsignedInt32LittleEndian(java.io.OutputStream,int):0:0 -> d
+com.streamaxia.android.rtmp.amf.AmfArray -> e.a:
+# {"id":"sourceFile","fileName":"AmfArray.java"}
+    java.util.List items -> a
+    int size -> b
+    void <init>() -> <init>
+    1:1:void readFrom(java.io.InputStream):0:0 -> a
+    2:2:void writeTo(java.io.OutputStream):0:0 -> a
+    int getSize() -> getSize
+com.streamaxia.android.rtmp.amf.AmfBoolean -> e.b:
+# {"id":"sourceFile","fileName":"AmfBoolean.java"}
+    boolean value -> a
+    void <init>() -> <init>
+    1:1:void <init>(boolean):0:0 -> <init>
+    1:1:void readFrom(java.io.InputStream):0:0 -> a
+    2:2:void writeTo(java.io.OutputStream):0:0 -> a
+    int getSize() -> getSize
+com.streamaxia.android.rtmp.amf.AmfData -> e.c:
+# {"id":"sourceFile","fileName":"AmfData.java"}
+    void readFrom(java.io.InputStream) -> a
+    void writeTo(java.io.OutputStream) -> a
+    int getSize() -> getSize
+com.streamaxia.android.rtmp.amf.AmfDecoder -> e.d:
+# {"id":"sourceFile","fileName":"AmfDecoder.java"}
+    com.streamaxia.android.rtmp.amf.AmfData readFrom(java.io.InputStream) -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/io/InputStream;)Le/c;"}
+com.streamaxia.android.rtmp.amf.AmfDecoder$1 -> e.d$a:
+# {"id":"sourceFile","fileName":"AmfDecoder.java"}
+    int[] $SwitchMap$com$streamaxia$android$rtmp$amf$AmfType -> a
+    void <clinit>() -> <clinit>
+com.streamaxia.android.rtmp.amf.AmfMap -> e.e:
+# {"id":"sourceFile","fileName":"AmfMap.java"}
+    void <init>() -> <init>
+    1:1:void readFrom(java.io.InputStream):0:0 -> a
+    2:2:void writeTo(java.io.OutputStream):0:0 -> a
+    int getSize() -> getSize
+com.streamaxia.android.rtmp.amf.AmfNull -> e.f:
+# {"id":"sourceFile","fileName":"AmfNull.java"}
+    void <init>() -> <init>
+    1:1:void readFrom(java.io.InputStream):0:0 -> a
+    2:2:void writeTo(java.io.OutputStream):0:0 -> a
+    void writeNullTo(java.io.OutputStream) -> b
+    int getSize() -> getSize
+com.streamaxia.android.rtmp.amf.AmfNumber -> e.g:
+# {"id":"sourceFile","fileName":"AmfNumber.java"}
+    double value -> a
+    void <init>() -> <init>
+    1:1:void <init>(double):0:0 -> <init>
+    1:1:double getValue():0:0 -> a
+    2:2:void readFrom(java.io.InputStream):0:0 -> a
+    3:3:void writeNumberTo(java.io.OutputStream,double):0:0 -> a
+    4:4:void writeTo(java.io.OutputStream):0:0 -> a
+    double readNumberFrom(java.io.InputStream) -> b
+    int getSize() -> getSize
+com.streamaxia.android.rtmp.amf.AmfObject -> e.h:
+# {"id":"sourceFile","fileName":"AmfObject.java"}
+    java.util.Map properties -> a
+    int size -> b
+    byte[] OBJECT_END_MARKER -> c
+    void <clinit>() -> <clinit>
+    void <init>() -> <init>
+    1:1:com.streamaxia.android.rtmp.amf.AmfData getProperty(java.lang.String):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;)Le/c;"}
+    2:2:void readFrom(java.io.InputStream):0:0 -> a
+    3:3:void setProperty(java.lang.String,int):0:0 -> a
+    4:4:void setProperty(java.lang.String,java.lang.String):0:0 -> a
+    5:5:void setProperty(java.lang.String,boolean):0:0 -> a
+    6:6:void writeTo(java.io.OutputStream):0:0 -> a
+    int getSize() -> getSize
+com.streamaxia.android.rtmp.amf.AmfString -> e.i:
+# {"id":"sourceFile","fileName":"AmfString.java"}
+    java.lang.String value -> a
+    boolean key -> b
+    int size -> c
+    1:1:void <init>():0:0 -> <init>
+    2:2:void <init>(java.lang.String):0:0 -> <init>
+    3:3:void <init>(java.lang.String,boolean):0:0 -> <init>
+    1:1:java.lang.String getValue():0:0 -> a
+    2:2:void readFrom(java.io.InputStream):0:0 -> a
+    3:3:java.lang.String readStringFrom(java.io.InputStream,boolean):0:0 -> a
+    4:4:int sizeOf(java.lang.String,boolean):0:0 -> a
+    5:5:void writeStringTo(java.io.OutputStream,java.lang.String,boolean):0:0 -> a
+    6:6:void writeTo(java.io.OutputStream):0:0 -> a
+    boolean isKey() -> b
+    int getSize() -> getSize
+com.streamaxia.android.rtmp.amf.AmfType -> e.j:
+# {"id":"sourceFile","fileName":"AmfType.java"}
+    byte value -> a
+    com.streamaxia.android.rtmp.amf.AmfType NUMBER -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Le/j;"}
+    com.streamaxia.android.rtmp.amf.AmfType BOOLEAN -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Le/j;"}
+    com.streamaxia.android.rtmp.amf.AmfType STRING -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Le/j;"}
+    com.streamaxia.android.rtmp.amf.AmfType OBJECT -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Le/j;"}
+    com.streamaxia.android.rtmp.amf.AmfType NULL -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Le/j;"}
+    com.streamaxia.android.rtmp.amf.AmfType UNDEFINED -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Le/j;"}
+    com.streamaxia.android.rtmp.amf.AmfType MAP -> h
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Le/j;"}
+    com.streamaxia.android.rtmp.amf.AmfType ARRAY -> i
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Le/j;"}
+    java.util.Map quickLookupMap -> j
+    com.streamaxia.android.rtmp.amf.AmfType[] $VALUES -> k
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Le/j;"}
+    void <clinit>() -> <clinit>
+    void <init>(java.lang.String,int,int) -> <init>
+    1:1:com.streamaxia.android.rtmp.amf.AmfType[] $values():0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Le/j;"}
+    2:2:com.streamaxia.android.rtmp.amf.AmfType valueOf(byte):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(B)Le/j;"}
+    byte getValue() -> b
+    com.streamaxia.android.rtmp.amf.AmfType valueOf(java.lang.String) -> valueOf
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;)Le/j;"}
+    com.streamaxia.android.rtmp.amf.AmfType[] values() -> values
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Le/j;"}
+com.streamaxia.android.rtmp.amf.AmfUndefined -> e.k:
+# {"id":"sourceFile","fileName":"AmfUndefined.java"}
+    void <init>() -> <init>
+    1:1:void readFrom(java.io.InputStream):0:0 -> a
+    2:2:void writeTo(java.io.OutputStream):0:0 -> a
+    int getSize() -> getSize
+com.streamaxia.android.rtmp.io.ChunkStreamInfo -> f.a:
+# {"id":"sourceFile","fileName":"ChunkStreamInfo.java"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader prevHeaderRx -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader prevHeaderTx -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h;"}
+    long realLastTimestamp -> c
+    java.io.ByteArrayOutputStream baos -> d
+    long sessionBeginTimestamp -> e
+    void <init>() -> <init>
+    1:1:boolean canReusePrevHeaderTx(com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h$c;)Z"}
+    2:2:void clearStoredChunks():0:0 -> a
+    3:3:void setPrevHeaderRx(com.streamaxia.android.rtmp.packets.RtmpHeader):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    4:4:boolean storePacketChunk(java.io.InputStream,int):0:0 -> a
+    1:1:com.streamaxia.android.rtmp.packets.RtmpHeader getPrevHeaderTx():0:0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lg/h;"}
+    2:2:void setPrevHeaderTx(com.streamaxia.android.rtmp.packets.RtmpHeader):0:0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    java.io.ByteArrayInputStream getStoredPacketInputStream() -> c
+    long markAbsoluteTimestampTx() -> d
+    long markDeltaTimestampTx() -> e
+    void markSessionTimestampTx() -> f
+    com.streamaxia.android.rtmp.packets.RtmpHeader prevHeaderRx() -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lg/h;"}
+com.streamaxia.android.rtmp.io.RtmpAuthentication -> f.b:
+# {"id":"sourceFile","fileName":"RtmpAuthentication.java"}
+    java.lang.String user -> a
+    java.lang.String password -> b
+    java.lang.String host -> c
+    int port -> d
+    java.lang.String appName -> e
+    java.lang.String tcUrl -> f
+    java.lang.String TAG -> g
+    void <clinit>() -> <clinit>
+    void <init>(java.lang.String,java.lang.String,java.lang.String,int,java.lang.String,java.lang.String) -> <init>
+    1:1:java.lang.String calculateMD5(java.lang.String):0:0 -> a
+    2:2:void formatUrl(java.util.HashMap):0:0 -> a
+    3:3:java.lang.String getAppName():0:0 -> a
+    1:1:void checkError(java.lang.String):0:0 -> b
+    2:2:java.lang.String getTcUrl():0:0 -> b
+    void initAdobeAuth(java.lang.String) -> c
+com.streamaxia.android.rtmp.io.RtmpConnection -> f.c:
+# {"id":"sourceFile","fileName":"RtmpConnection.java"}
+    int currentStreamId -> A
+    int transactionIdCounter -> B
+    com.streamaxia.android.rtmp.amf.AmfString serverIpAddr -> C
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Le/i;"}
+    com.streamaxia.android.rtmp.amf.AmfNumber serverPid -> D
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Le/g;"}
+    com.streamaxia.android.rtmp.amf.AmfNumber serverId -> E
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Le/g;"}
+    int videoWidth -> F
+    int videoHeight -> G
+    int videoFrameCount -> H
+    int videoDataLength -> I
+    int audioFrameCount -> J
+    int audioDataLength -> K
+    long videoLastTimeMillis -> L
+    long audioLastTimeMillis -> M
+    boolean reconnecting -> N
+    boolean authoriseTrigerred -> O
+    boolean isSecure -> P
+    double lastVideoBitrate -> Q
+    double lastAudioBitrate -> R
+    java.util.regex.Pattern rtmpWithUserAndPassPattern -> S
+    java.util.regex.Pattern rtmpsWithUserAndPassPattern -> T
+    java.util.regex.Pattern simpleRtmpUrlPattern -> U
+    java.util.regex.Pattern simpleRtmpsUrlPattern -> V
+    com.streamaxia.android.handlers.RtmpHandler mHandler -> a
+    com.streamaxia.android.rtmp.io.RtmpConnection$RtmpInternalListener mInternalListener -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lf/c$c;"}
+    java.lang.String user -> c
+    java.lang.String password -> d
+    java.lang.String host -> e
+    int port -> f
+    java.lang.String appName -> g
+    java.lang.String streamName -> h
+    java.lang.String publishType -> i
+    java.lang.String swfUrl -> j
+    java.lang.String tcUrl -> k
+    java.lang.String pageUrl -> l
+    java.net.Socket socket -> m
+    java.lang.String srsServerInfo -> n
+    java.lang.String socketExceptionCause -> o
+    com.streamaxia.android.rtmp.io.RtmpSessionInfo rtmpSessionInfo -> p
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lf/e;"}
+    com.streamaxia.android.rtmp.io.RtmpDecoder rtmpDecoder -> q
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lf/d;"}
+    java.io.BufferedInputStream inputStream -> r
+    java.io.BufferedOutputStream outputStream -> s
+    java.lang.Thread rxPacketHandler -> t
+    boolean connected -> u
+    boolean publishPermitted -> v
+    java.lang.Object connectingLock -> w
+    java.lang.Object publishLock -> x
+    java.lang.Object errorLock -> y
+    java.util.concurrent.atomic.AtomicInteger videoFrameCacheNumber -> z
+    void <clinit>() -> <clinit>
+    void <init>(com.streamaxia.android.handlers.RtmpHandler,com.streamaxia.android.rtmp.io.RtmpConnection$RtmpInternalListener) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lcom/streamaxia/android/handlers/RtmpHandler;Lf/c$c;)V"}
+    1:1:void calcAudioBitrate(int):0:0 -> a
+    2:2:void closeStream():0:0 -> a
+    3:3:boolean connect(java.lang.String):0:0 -> a
+    4:4:void handleRxInvoke(com.streamaxia.android.rtmp.packets.Command):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/d;)V"}
+    5:5:void handshake(java.io.InputStream,java.io.OutputStream):0:0 -> a
+    6:6:void publishAudioData(byte[],int,int):0:0 -> a
+    7:7:void sendRtmpPacket(com.streamaxia.android.rtmp.packets.RtmpPacket):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/i;)V"}
+    8:8:void setVideoResolution(int,int):0:0 -> a
+    1:1:void calcVideoFpsAndBitrate(int):0:0 -> b
+    2:2:boolean createStream():0:0 -> b
+    3:3:java.lang.String onSrsServerInfo(com.streamaxia.android.rtmp.packets.Command):0:0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/d;)Ljava/lang/String;"}
+    4:4:boolean publish(java.lang.String):0:0 -> b
+    5:5:void publishVideoData(byte[],int,int):0:0 -> b
+    1:1:void fmlePublish():0:0 -> c
+    2:2:java.lang.String removeUserAndPassFomUrl(java.lang.String):0:0 -> c
+    1:1:java.util.concurrent.atomic.AtomicInteger getVideoFrameCacheNumber():0:0 -> d
+    2:2:void setConnectionSessionInfo(java.lang.String):0:0 -> d
+    void handleRxPacketLoop() -> e
+    void onMetaData() -> f
+    void reconnect() -> g
+    void reset() -> h
+    boolean rtmpConnect() -> i
+    void secureShutdown() -> j
+    void shutdown() -> k
+com.streamaxia.android.rtmp.io.RtmpConnection$1 -> f.c$a:
+# {"id":"sourceFile","fileName":"RtmpConnection.java"}
+    com.streamaxia.android.rtmp.io.RtmpConnection this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lf/c;"}
+    void <init>(com.streamaxia.android.rtmp.io.RtmpConnection) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lf/c;)V"}
+    void run() -> run
+com.streamaxia.android.rtmp.io.RtmpConnection$2 -> f.c$b:
+# {"id":"sourceFile","fileName":"RtmpConnection.java"}
+    int[] $SwitchMap$com$streamaxia$android$rtmp$packets$UserControl$Type -> a
+    int[] $SwitchMap$com$streamaxia$android$rtmp$packets$RtmpHeader$MessageType -> b
+    void <clinit>() -> <clinit>
+com.streamaxia.android.rtmp.io.RtmpConnection$RtmpInternalListener -> f.c$c:
+# {"id":"sourceFile","fileName":"RtmpConnection.java"}
+    void onIOException(java.io.IOException) -> a
+    void onSocketException(java.net.SocketException) -> a
+com.streamaxia.android.rtmp.io.RtmpDecoder -> f.d:
+# {"id":"sourceFile","fileName":"RtmpDecoder.java"}
+    com.streamaxia.android.rtmp.io.RtmpSessionInfo rtmpSessionInfo -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lf/e;"}
+    void <init>(com.streamaxia.android.rtmp.io.RtmpSessionInfo) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lf/e;)V"}
+    com.streamaxia.android.rtmp.packets.RtmpPacket readPacket(java.io.InputStream) -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/io/InputStream;)Lg/i;"}
+com.streamaxia.android.rtmp.io.RtmpDecoder$1 -> f.d$a:
+# {"id":"sourceFile","fileName":"RtmpDecoder.java"}
+    int[] $SwitchMap$com$streamaxia$android$rtmp$packets$RtmpHeader$MessageType -> a
+    void <clinit>() -> <clinit>
+com.streamaxia.android.rtmp.io.RtmpSessionInfo -> f.e:
+# {"id":"sourceFile","fileName":"RtmpSessionInfo.java"}
+    int acknowledgementWindowSize -> a
+    int totalBytesRead -> b
+    int rxChunkSize -> c
+    int txChunkSize -> d
+    java.util.Map chunkChannels -> e
+    java.util.Map invokedMethods -> f
+    void <init>() -> <init>
+    1:1:java.lang.String addInvokedCommand(int,java.lang.String):0:0 -> a
+    2:2:int getAcknowledgementWindowSize():0:0 -> a
+    3:3:com.streamaxia.android.rtmp.io.ChunkStreamInfo getChunkStreamInfo(int):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(I)Lf/a;"}
+    1:1:int getRxChunkSize():0:0 -> b
+    2:2:void setAcknowledgmentWindowSize(int):0:0 -> b
+    1:1:int getTxChunkSize():0:0 -> c
+    2:2:void setRxChunkSize(int):0:0 -> c
+    java.lang.String takeInvokedCommand(int) -> d
+com.streamaxia.android.rtmp.io.TLSSocketFactory -> f.f:
+# {"id":"sourceFile","fileName":"TLSSocketFactory.java"}
+    javax.net.ssl.SSLSocketFactory delegate -> a
+    void <init>() -> <init>
+    java.net.Socket enableTLSOnSocket(java.net.Socket) -> a
+    1:1:java.net.Socket createSocket(java.lang.String,int):0:0 -> createSocket
+    2:2:java.net.Socket createSocket(java.lang.String,int,java.net.InetAddress,int):0:0 -> createSocket
+    3:3:java.net.Socket createSocket(java.net.InetAddress,int):0:0 -> createSocket
+    4:4:java.net.Socket createSocket(java.net.InetAddress,int,java.net.InetAddress,int):0:0 -> createSocket
+    5:5:java.net.Socket createSocket(java.net.Socket,java.lang.String,int,boolean):0:0 -> createSocket
+    java.lang.String[] getDefaultCipherSuites() -> getDefaultCipherSuites
+    java.lang.String[] getSupportedCipherSuites() -> getSupportedCipherSuites
+com.streamaxia.android.rtmp.packets.Abort -> g.a:
+# {"id":"sourceFile","fileName":"Abort.java"}
+    int chunkStreamId -> b
+    void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    1:1:byte[] array():0:0 -> a
+    2:2:void readBody(java.io.InputStream):0:0 -> a
+    3:3:void writeBody(java.io.OutputStream):0:0 -> a
+    int size() -> c
+    int getChunkStreamId() -> d
+com.streamaxia.android.rtmp.packets.Acknowledgement -> g.b:
+# {"id":"sourceFile","fileName":"Acknowledgement.java"}
+    int sequenceNumber -> b
+    void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    1:1:byte[] array():0:0 -> a
+    2:2:void readBody(java.io.InputStream):0:0 -> a
+    3:3:void writeBody(java.io.OutputStream):0:0 -> a
+    int size() -> c
+    java.lang.String toString() -> toString
+com.streamaxia.android.rtmp.packets.Audio -> g.c:
+# {"id":"sourceFile","fileName":"Audio.java"}
+    1:1:void <init>():0:0 -> <init>
+    2:2:void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    java.lang.String toString() -> toString
+com.streamaxia.android.rtmp.packets.Command -> g.d:
+# {"id":"sourceFile","fileName":"Command.java"}
+    java.lang.String commandName -> c
+    int transactionId -> d
+    1:1:void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    2:2:void <init>(java.lang.String,int):0:0 -> <init>
+    3:3:void <init>(java.lang.String,int,com.streamaxia.android.rtmp.io.ChunkStreamInfo):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;ILf/a;)V"}
+    1:1:byte[] array():0:0 -> a
+    2:2:void readBody(java.io.InputStream):0:0 -> a
+    3:3:void writeBody(java.io.OutputStream):0:0 -> a
+    int size() -> c
+    java.lang.String getCommandName() -> e
+    int getTransactionId() -> f
+    java.lang.String toString() -> toString
+com.streamaxia.android.rtmp.packets.ContentData -> g.e:
+# {"id":"sourceFile","fileName":"ContentData.java"}
+    byte[] data -> b
+    int size -> c
+    void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    1:1:byte[] array():0:0 -> a
+    2:2:void readBody(java.io.InputStream):0:0 -> a
+    3:3:void setData(byte[],int):0:0 -> a
+    4:4:void writeBody(java.io.OutputStream):0:0 -> a
+    int size() -> c
+com.streamaxia.android.rtmp.packets.Data -> g.f:
+# {"id":"sourceFile","fileName":"Data.java"}
+    java.lang.String type -> c
+    1:1:void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    2:2:void <init>(java.lang.String):0:0 -> <init>
+    1:1:byte[] array():0:0 -> a
+    2:2:void readBody(java.io.InputStream):0:0 -> a
+    3:3:void writeBody(java.io.OutputStream):0:0 -> a
+    int size() -> c
+com.streamaxia.android.rtmp.packets.Handshake -> g.g:
+# {"id":"sourceFile","fileName":"Handshake.java"}
+    byte[] s1 -> a
+    byte[] GENUINE_FP_KEY -> b
+    void <clinit>() -> <clinit>
+    void <init>() -> <init>
+    1:1:int htonl(int):0:0 -> a
+    2:2:void readS0(java.io.InputStream):0:0 -> a
+    3:3:void writeC0(java.io.OutputStream):0:0 -> a
+    1:1:void readS1(java.io.InputStream):0:0 -> b
+    2:2:void writeC1(java.io.OutputStream):0:0 -> b
+    1:1:void readS2(java.io.InputStream):0:0 -> c
+    2:2:void writeC2(java.io.OutputStream):0:0 -> c
+com.streamaxia.android.rtmp.packets.RtmpHeader -> g.h:
+# {"id":"sourceFile","fileName":"RtmpHeader.java"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType chunkType -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$b;"}
+    int chunkStreamId -> b
+    int absoluteTimestamp -> c
+    int timestampDelta -> d
+    int packetLength -> e
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType messageType -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    int messageStreamId -> g
+    int extendedTimestamp -> h
+    1:1:void <init>():0:0 -> <init>
+    2:2:void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType,int,com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h$b;ILg/h$c;)V"}
+    1:1:int getAbsoluteTimestamp():0:0 -> a
+    2:2:void parseBasicHeader(byte):0:0 -> a
+    3:3:com.streamaxia.android.rtmp.packets.RtmpHeader readHeader(java.io.InputStream,com.streamaxia.android.rtmp.io.RtmpSessionInfo):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/io/InputStream;Lf/e;)Lg/h;"}
+    4:4:void setAbsoluteTimestamp(int):0:0 -> a
+    5:5:void writeTo(java.io.OutputStream,com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType,com.streamaxia.android.rtmp.io.ChunkStreamInfo):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/io/OutputStream;Lg/h$b;Lf/a;)V"}
+    1:1:int getChunkStreamId():0:0 -> b
+    2:2:void readHeaderImpl(java.io.InputStream,com.streamaxia.android.rtmp.io.RtmpSessionInfo):0:0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/io/InputStream;Lf/e;)V"}
+    3:3:void setChunkStreamId(int):0:0 -> b
+    1:1:com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType getMessageType():0:0 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lg/h$c;"}
+    2:2:void setMessageStreamId(int):0:0 -> c
+    1:1:int getPacketLength():0:0 -> d
+    2:2:void setPacketLength(int):0:0 -> d
+com.streamaxia.android.rtmp.packets.RtmpHeader$1 -> g.h$a:
+# {"id":"sourceFile","fileName":"RtmpHeader.java"}
+    int[] $SwitchMap$com$streamaxia$android$rtmp$packets$RtmpHeader$ChunkType -> a
+    void <clinit>() -> <clinit>
+com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType -> g.h$b:
+# {"id":"sourceFile","fileName":"RtmpHeader.java"}
+    byte value -> a
+    com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType TYPE_0_FULL -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$b;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType TYPE_1_RELATIVE_LARGE -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$b;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType TYPE_2_RELATIVE_TIMESTAMP_ONLY -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$b;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType TYPE_3_RELATIVE_SINGLE_BYTE -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$b;"}
+    java.util.Map quickLookupMap -> f
+    com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType[] $VALUES -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Lg/h$b;"}
+    void <clinit>() -> <clinit>
+    void <init>(java.lang.String,int,int) -> <init>
+    1:1:com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType[] $values():0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lg/h$b;"}
+    2:2:com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType valueOf(byte):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(B)Lg/h$b;"}
+    byte getValue() -> b
+    com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType valueOf(java.lang.String) -> valueOf
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;)Lg/h$b;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$ChunkType[] values() -> values
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lg/h$b;"}
+com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType -> g.h$c:
+# {"id":"sourceFile","fileName":"RtmpHeader.java"}
+    byte value -> a
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType SET_CHUNK_SIZE -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType ABORT -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType ACKNOWLEDGEMENT -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType USER_CONTROL_MESSAGE -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType WINDOW_ACKNOWLEDGEMENT_SIZE -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType SET_PEER_BANDWIDTH -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType AUDIO -> h
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType VIDEO -> i
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType DATA_AMF3 -> j
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType SHARED_OBJECT_AMF3 -> k
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType COMMAND_AMF3 -> l
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType DATA_AMF0 -> m
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType COMMAND_AMF0 -> n
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType SHARED_OBJECT_AMF0 -> o
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType AGGREGATE_MESSAGE -> p
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h$c;"}
+    java.util.Map quickLookupMap -> q
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType[] $VALUES -> r
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Lg/h$c;"}
+    void <clinit>() -> <clinit>
+    void <init>(java.lang.String,int,int) -> <init>
+    1:1:com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType[] $values():0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lg/h$c;"}
+    2:2:com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType valueOf(byte):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(B)Lg/h$c;"}
+    byte getValue() -> b
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType valueOf(java.lang.String) -> valueOf
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;)Lg/h$c;"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader$MessageType[] values() -> values
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lg/h$c;"}
+com.streamaxia.android.rtmp.packets.RtmpPacket -> g.i:
+# {"id":"sourceFile","fileName":"RtmpPacket.java"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader header -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/h;"}
+    void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    byte[] array() -> a
+    void readBody(java.io.InputStream) -> a
+    void writeBody(java.io.OutputStream) -> a
+    1:1:void writeTo(java.io.OutputStream,int,com.streamaxia.android.rtmp.io.ChunkStreamInfo):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/io/OutputStream;ILf/a;)V"}
+    com.streamaxia.android.rtmp.packets.RtmpHeader getHeader() -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lg/h;"}
+    int size() -> c
+com.streamaxia.android.rtmp.packets.SetChunkSize -> g.j:
+# {"id":"sourceFile","fileName":"SetChunkSize.java"}
+    int chunkSize -> b
+    void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    1:1:byte[] array():0:0 -> a
+    2:2:void readBody(java.io.InputStream):0:0 -> a
+    3:3:void writeBody(java.io.OutputStream):0:0 -> a
+    int size() -> c
+    int getChunkSize() -> d
+com.streamaxia.android.rtmp.packets.SetPeerBandwidth -> g.k:
+# {"id":"sourceFile","fileName":"SetPeerBandwidth.java"}
+    int acknowledgementWindowSize -> b
+    com.streamaxia.android.rtmp.packets.SetPeerBandwidth$LimitType limitType -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/k$a;"}
+    void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    1:1:byte[] array():0:0 -> a
+    2:2:void readBody(java.io.InputStream):0:0 -> a
+    3:3:void writeBody(java.io.OutputStream):0:0 -> a
+    int size() -> c
+    int getAcknowledgementWindowSize() -> d
+    java.lang.String toString() -> toString
+com.streamaxia.android.rtmp.packets.SetPeerBandwidth$LimitType -> g.k$a:
+# {"id":"sourceFile","fileName":"SetPeerBandwidth.java"}
+    int intValue -> a
+    com.streamaxia.android.rtmp.packets.SetPeerBandwidth$LimitType HARD -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/k$a;"}
+    com.streamaxia.android.rtmp.packets.SetPeerBandwidth$LimitType SOFT -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/k$a;"}
+    com.streamaxia.android.rtmp.packets.SetPeerBandwidth$LimitType DYNAMIC -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/k$a;"}
+    java.util.Map quickLookupMap -> e
+    com.streamaxia.android.rtmp.packets.SetPeerBandwidth$LimitType[] $VALUES -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Lg/k$a;"}
+    void <clinit>() -> <clinit>
+    void <init>(java.lang.String,int,int) -> <init>
+    1:1:com.streamaxia.android.rtmp.packets.SetPeerBandwidth$LimitType[] $values():0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lg/k$a;"}
+    2:2:com.streamaxia.android.rtmp.packets.SetPeerBandwidth$LimitType valueOf(int):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(I)Lg/k$a;"}
+    int getIntValue() -> b
+    com.streamaxia.android.rtmp.packets.SetPeerBandwidth$LimitType valueOf(java.lang.String) -> valueOf
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;)Lg/k$a;"}
+    com.streamaxia.android.rtmp.packets.SetPeerBandwidth$LimitType[] values() -> values
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lg/k$a;"}
+com.streamaxia.android.rtmp.packets.UserControl -> g.l:
+# {"id":"sourceFile","fileName":"UserControl.java"}
+    com.streamaxia.android.rtmp.packets.UserControl$Type type -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/l$a;"}
+    int[] eventData -> c
+    boolean $assertionsDisabled -> d
+    void <clinit>() -> <clinit>
+    1:1:void <init>(com.streamaxia.android.rtmp.io.ChunkStreamInfo):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lf/a;)V"}
+    2:2:void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    3:3:void <init>(com.streamaxia.android.rtmp.packets.UserControl$Type,com.streamaxia.android.rtmp.io.ChunkStreamInfo):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/l$a;Lf/a;)V"}
+    4:4:void <init>(com.streamaxia.android.rtmp.packets.UserControl,com.streamaxia.android.rtmp.io.ChunkStreamInfo):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/l;Lf/a;)V"}
+    1:1:byte[] array():0:0 -> a
+    2:2:void readBody(java.io.InputStream):0:0 -> a
+    3:3:void setEventData(int):0:0 -> a
+    4:4:void setEventData(int,int):0:0 -> a
+    5:5:void writeBody(java.io.OutputStream):0:0 -> a
+    int size() -> c
+    int getFirstEventData() -> d
+    com.streamaxia.android.rtmp.packets.UserControl$Type getType() -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lg/l$a;"}
+    java.lang.String toString() -> toString
+com.streamaxia.android.rtmp.packets.UserControl$Type -> g.l$a:
+# {"id":"sourceFile","fileName":"UserControl.java"}
+    int intValue -> a
+    com.streamaxia.android.rtmp.packets.UserControl$Type STREAM_BEGIN -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/l$a;"}
+    com.streamaxia.android.rtmp.packets.UserControl$Type STREAM_EOF -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/l$a;"}
+    com.streamaxia.android.rtmp.packets.UserControl$Type STREAM_DRY -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/l$a;"}
+    com.streamaxia.android.rtmp.packets.UserControl$Type SET_BUFFER_LENGTH -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/l$a;"}
+    com.streamaxia.android.rtmp.packets.UserControl$Type STREAM_IS_RECORDED -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/l$a;"}
+    com.streamaxia.android.rtmp.packets.UserControl$Type PING_REQUEST -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/l$a;"}
+    com.streamaxia.android.rtmp.packets.UserControl$Type PONG_REPLY -> h
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/l$a;"}
+    com.streamaxia.android.rtmp.packets.UserControl$Type BUFFER_EMPTY -> i
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/l$a;"}
+    com.streamaxia.android.rtmp.packets.UserControl$Type BUFFER_READY -> j
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lg/l$a;"}
+    java.util.Map quickLookupMap -> k
+    com.streamaxia.android.rtmp.packets.UserControl$Type[] $VALUES -> l
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Lg/l$a;"}
+    void <clinit>() -> <clinit>
+    void <init>(java.lang.String,int,int) -> <init>
+    1:1:com.streamaxia.android.rtmp.packets.UserControl$Type[] $values():0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lg/l$a;"}
+    2:2:com.streamaxia.android.rtmp.packets.UserControl$Type valueOf(int):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(I)Lg/l$a;"}
+    int getIntValue() -> b
+    com.streamaxia.android.rtmp.packets.UserControl$Type valueOf(java.lang.String) -> valueOf
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;)Lg/l$a;"}
+    com.streamaxia.android.rtmp.packets.UserControl$Type[] values() -> values
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lg/l$a;"}
+com.streamaxia.android.rtmp.packets.VariableBodyRtmpPacket -> g.m:
+# {"id":"sourceFile","fileName":"VariableBodyRtmpPacket.java"}
+    java.util.List data -> b
+    void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader) -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    1:1:void addData(com.streamaxia.android.rtmp.amf.AmfData):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Le/c;)V"}
+    2:2:void addData(java.lang.String):0:0 -> a
+    3:3:void readVariableData(java.io.InputStream,int):0:0 -> a
+    void writeVariableData(java.io.OutputStream) -> b
+    java.util.List getData() -> d
+com.streamaxia.android.rtmp.packets.Video -> g.n:
+# {"id":"sourceFile","fileName":"Video.java"}
+    1:1:void <init>():0:0 -> <init>
+    2:2:void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    java.lang.String toString() -> toString
+com.streamaxia.android.rtmp.packets.WindowAckSize -> g.o:
+# {"id":"sourceFile","fileName":"WindowAckSize.java"}
+    int acknowledgementWindowSize -> b
+    1:1:void <init>(int,com.streamaxia.android.rtmp.io.ChunkStreamInfo):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(ILf/a;)V"}
+    2:2:void <init>(com.streamaxia.android.rtmp.packets.RtmpHeader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lg/h;)V"}
+    1:1:byte[] array():0:0 -> a
+    2:2:void readBody(java.io.InputStream):0:0 -> a
+    3:3:void writeBody(java.io.OutputStream):0:0 -> a
+    int size() -> c
+    int getAcknowledgementWindowSize() -> d
+    java.lang.String toString() -> toString
+com.streamaxia.android.streamer.RTMPStreamer -> com.streamaxia.android.streamer.a:
+# {"id":"sourceFile","fileName":"RTMPStreamer.java"}
+    android.content.Context mContext -> a
+    com.streamaxia.android.FlvMuxer mFlvMuxer -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/d;"}
+    com.streamaxia.android.Mp4Muxer mMp4Muxer -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lc/f;"}
+    com.streamaxia.android.Encoder mEncoder -> d
+    boolean isPublishing -> e
+    libs.license.License mLicense -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lq/b;"}
+    1:1:libs.license.License checkIfLicenseExists():0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lq/b;"}
+    2:2:boolean checkPackageName(android.content.Context,libs.license.License):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroid/content/Context;Lq/b;)Z"}
+    3:3:java.util.List getSupportedPictureSizes(com.streamaxia.android.utils.Size):0:0 -> a
+    4:4:void onIOException(java.io.IOException):0:0 -> a
+    5:5:void onSocketException(java.net.SocketException):0:0 -> a
+    6:6:void sendAudioFrames(byte[],int,android.media.AudioTimestamp):0:0 -> a
+    7:7:void sendVideoFrames(byte[]):0:0 -> a
+    8:8:boolean setAudioSoftEncode(boolean):0:0 -> a
+    9:9:void setColorFormat(int):0:0 -> a
+    10:10:void setEncoderHandler(com.streamaxia.android.handlers.EncoderHandler):0:0 -> a
+    11:11:com.streamaxia.android.SettingsResponse$VideoResolutionChangeResponse setOutputResolution(int,int):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(II)Lc/h;"}
+    12:12:void setRecordEventHandler(com.streamaxia.android.handlers.RecordHandler):0:0 -> a
+    13:13:void setRtmpHandler(com.streamaxia.android.handlers.RtmpHandler):0:0 -> a
+    14:14:void startPublish(java.lang.String):0:0 -> a
+    1:1:int getFramerate():0:0 -> b
+    2:2:boolean setFramerate(int):0:0 -> b
+    3:3:boolean startRecord(java.lang.String):0:0 -> b
+    1:1:int getKeyframeInterval():0:0 -> c
+    2:2:void setKeyframeInterval(int):0:0 -> c
+    1:1:com.streamaxia.android.utils.Size getPreviewResolution():0:0 -> d
+    2:2:void setVideoBitrate(int):0:0 -> d
+    boolean isAudioSoftEncode() -> e
+    boolean isLicenseExpired() -> f
+    boolean isSupportExpired() -> g
+    void pauseRecord() -> h
+    void resumeRecord() -> i
+    void startEncode() -> j
+    void stopEncode() -> k
+    void stopOnMainThread() -> l
+    void stopPublish() -> m
+    void stopRecord() -> n
+    void swithToHardEncoder() -> o
+    void swithToSoftEncoder() -> p
+com.streamaxia.android.streamer.RTMPStreamer$1 -> com.streamaxia.android.streamer.a$a:
+# {"id":"sourceFile","fileName":"RTMPStreamer.java"}
+    com.streamaxia.android.streamer.RTMPStreamer this$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/streamer/a;"}
+com.streamaxia.android.streamer.StreamaxiaStreamer -> com.streamaxia.android.streamer.StreamaxiaStreamer:
+# {"id":"sourceFile","fileName":"StreamaxiaStreamer.java"}
+    com.streamaxia.android.streamer.RTMPStreamer mRTMPStreamer -> mRTMPStreamer
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/streamaxia/android/streamer/a;"}
+com.streamaxia.android.utils.Orientation -> h.a:
+# {"id":"sourceFile","fileName":"Orientation.java"}
+    void <init>() -> <init>
+    1:1:int encoderRotation(int,int,android.content.Context):0:0 -> a
+    2:2:com.streamaxia.android.utils.Orientation$ScreenOrientation getScreenOrientation(android.content.Context):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroid/content/Context;)Lh/a$a;"}
+    3:3:int sensorOrientation(int,android.content.Context):0:0 -> a
+    1:1:com.streamaxia.android.utils.Orientation$ScreenOrientation getScreenRotationOnPhone(android.content.Context):0:0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroid/content/Context;)Lh/a$a;"}
+    2:2:int rotationForCamera(int,int,android.content.Context):0:0 -> b
+    com.streamaxia.android.utils.Orientation$ScreenOrientation getScreenRotationOnTablet(android.content.Context) -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroid/content/Context;)Lh/a$a;"}
+    boolean isTabletDevice(android.content.Context) -> d
+com.streamaxia.android.utils.Orientation$ScreenOrientation -> h.a$a:
+# {"id":"sourceFile","fileName":"Orientation.java"}
+    com.streamaxia.android.utils.Orientation$ScreenOrientation PORTRAIT -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lh/a$a;"}
+    com.streamaxia.android.utils.Orientation$ScreenOrientation LANDSCAPE -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lh/a$a;"}
+    com.streamaxia.android.utils.Orientation$ScreenOrientation REVERSE_LANDSCAPE -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lh/a$a;"}
+    com.streamaxia.android.utils.Orientation$ScreenOrientation[] $VALUES -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Lh/a$a;"}
+    void <clinit>() -> <clinit>
+    void <init>(java.lang.String,int) -> <init>
+    com.streamaxia.android.utils.Orientation$ScreenOrientation[] $values() -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lh/a$a;"}
+    com.streamaxia.android.utils.Orientation$ScreenOrientation valueOf(java.lang.String) -> valueOf
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;)Lh/a$a;"}
+    com.streamaxia.android.utils.Orientation$ScreenOrientation[] values() -> values
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()[Lh/a$a;"}
+com.streamaxia.android.utils.ScalingMode -> com.streamaxia.android.utils.ScalingMode:
+# {"id":"sourceFile","fileName":"ScalingMode.java"}
+com.streamaxia.android.utils.Size -> com.streamaxia.android.utils.Size:
+# {"id":"sourceFile","fileName":"Size.java"}
+com.streamaxia.publisher.BuildConfig -> i.a:
+# {"id":"sourceFile","fileName":"BuildConfig.java"}
+    java.util.Date BUILD_TIME -> a
+    void <clinit>() -> <clinit>
+libs.coremedia.iso.AbstractBoxParser -> libs.coremedia.iso.AbstractBoxParser:
+# {"id":"sourceFile","fileName":"AbstractBoxParser.java"}
+libs.coremedia.iso.BoxParser -> libs.coremedia.iso.BoxParser:
+# {"id":"sourceFile","fileName":"BoxParser.java"}
+libs.coremedia.iso.ChannelHelper -> libs.coremedia.iso.ChannelHelper:
+# {"id":"sourceFile","fileName":"ChannelHelper.java"}
+    1:1:int readFully(java.nio.channels.ReadableByteChannel,java.nio.ByteBuffer,int):0:0 -> readFully
+    2:2:java.nio.ByteBuffer readFully(java.nio.channels.ReadableByteChannel,long):0:0 -> readFully
+    3:3:void readFully(java.nio.channels.ReadableByteChannel,java.nio.ByteBuffer):0:0 -> readFully
+libs.coremedia.iso.Hex -> libs.coremedia.iso.Hex:
+# {"id":"sourceFile","fileName":"Hex.java"}
+    1:1:java.lang.String encodeHex(byte[]):0:0 -> encodeHex
+    2:2:java.lang.String encodeHex(byte[],int):0:0 -> encodeHex
+libs.coremedia.iso.IsoFile -> libs.coremedia.iso.IsoFile:
+# {"id":"sourceFile","fileName":"IsoFile.java"}
+    1:1:void <init>():0:0 -> <init>
+    2:2:void <init>(java.io.File):0:0 -> <init>
+    3:3:void <init>(java.nio.channels.ReadableByteChannel):0:0 -> <init>
+    4:4:void <init>(java.nio.channels.ReadableByteChannel,libs.coremedia.iso.BoxParser):0:0 -> <init>
+    1:1:void parse():0:0 -> parse
+    2:2:void parse(java.nio.channels.ReadableByteChannel,java.nio.ByteBuffer,long,libs.coremedia.iso.AbstractBoxParser):0:0 -> parse
+libs.coremedia.iso.IsoTypeReader -> libs.coremedia.iso.IsoTypeReader:
+# {"id":"sourceFile","fileName":"IsoTypeReader.java"}
+    1:1:java.lang.String readString(java.nio.ByteBuffer):0:0 -> readString
+    2:2:java.lang.String readString(java.nio.ByteBuffer,int):0:0 -> readString
+libs.coremedia.iso.IsoTypeWriter -> libs.coremedia.iso.IsoTypeWriter:
+# {"id":"sourceFile","fileName":"IsoTypeWriter.java"}
+libs.coremedia.iso.PropertyBoxParserImpl -> libs.coremedia.iso.PropertyBoxParserImpl:
+# {"id":"sourceFile","fileName":"PropertyBoxParserImpl.java"}
+    1:1:void <init>(java.util.Properties):0:0 -> <init>
+    2:2:void <init>(java.lang.String[]):0:0 -> <init>
+libs.coremedia.iso.PropertyBoxParserImpl$FourCcToBox -> libs.coremedia.iso.PropertyBoxParserImpl$FourCcToBox:
+# {"id":"sourceFile","fileName":"PropertyBoxParserImpl.java"}
+libs.coremedia.iso.Utf8 -> libs.coremedia.iso.Utf8:
+# {"id":"sourceFile","fileName":"Utf8.java"}
+    1:1:java.lang.String convert(byte[]):0:0 -> convert
+    2:2:byte[] convert(java.lang.String):0:0 -> convert
+libs.coremedia.iso.boxes.AbstractMediaHeaderBox -> libs.coremedia.iso.boxes.AbstractMediaHeaderBox:
+# {"id":"sourceFile","fileName":"AbstractMediaHeaderBox.java"}
+libs.coremedia.iso.boxes.Box -> libs.coremedia.iso.boxes.Box:
+# {"id":"sourceFile","fileName":"Box.java"}
+libs.coremedia.iso.boxes.ChunkOffsetBox -> libs.coremedia.iso.boxes.ChunkOffsetBox:
+# {"id":"sourceFile","fileName":"ChunkOffsetBox.java"}
+libs.coremedia.iso.boxes.CompositionTimeToSample -> libs.coremedia.iso.boxes.CompositionTimeToSample:
+# {"id":"sourceFile","fileName":"CompositionTimeToSample.java"}
+libs.coremedia.iso.boxes.CompositionTimeToSample$Entry -> libs.coremedia.iso.boxes.CompositionTimeToSample$Entry:
+# {"id":"sourceFile","fileName":"CompositionTimeToSample.java"}
+libs.coremedia.iso.boxes.ContainerBox -> libs.coremedia.iso.boxes.ContainerBox:
+# {"id":"sourceFile","fileName":"ContainerBox.java"}
+libs.coremedia.iso.boxes.DataEntryUrlBox -> libs.coremedia.iso.boxes.DataEntryUrlBox:
+# {"id":"sourceFile","fileName":"DataEntryUrlBox.java"}
+libs.coremedia.iso.boxes.DataInformationBox -> libs.coremedia.iso.boxes.DataInformationBox:
+# {"id":"sourceFile","fileName":"DataInformationBox.java"}
+libs.coremedia.iso.boxes.DataReferenceBox -> libs.coremedia.iso.boxes.DataReferenceBox:
+# {"id":"sourceFile","fileName":"DataReferenceBox.java"}
+libs.coremedia.iso.boxes.FileTypeBox -> libs.coremedia.iso.boxes.FileTypeBox:
+# {"id":"sourceFile","fileName":"FileTypeBox.java"}
+    1:1:void <init>():0:0 -> <init>
+    2:2:void <init>(java.lang.String,long,java.util.List):0:0 -> <init>
+libs.coremedia.iso.boxes.FullBox -> libs.coremedia.iso.boxes.FullBox:
+# {"id":"sourceFile","fileName":"FullBox.java"}
+libs.coremedia.iso.boxes.HandlerBox -> libs.coremedia.iso.boxes.HandlerBox:
+# {"id":"sourceFile","fileName":"HandlerBox.java"}
+libs.coremedia.iso.boxes.MediaBox -> libs.coremedia.iso.boxes.MediaBox:
+# {"id":"sourceFile","fileName":"MediaBox.java"}
+libs.coremedia.iso.boxes.MediaHeaderBox -> libs.coremedia.iso.boxes.MediaHeaderBox:
+# {"id":"sourceFile","fileName":"MediaHeaderBox.java"}
+libs.coremedia.iso.boxes.MediaInformationBox -> libs.coremedia.iso.boxes.MediaInformationBox:
+# {"id":"sourceFile","fileName":"MediaInformationBox.java"}
+libs.coremedia.iso.boxes.MovieBox -> libs.coremedia.iso.boxes.MovieBox:
+# {"id":"sourceFile","fileName":"MovieBox.java"}
+libs.coremedia.iso.boxes.MovieHeaderBox -> libs.coremedia.iso.boxes.MovieHeaderBox:
+# {"id":"sourceFile","fileName":"MovieHeaderBox.java"}
+    libs.googlecode.mp4parser.util.Matrix matrix -> matrix
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lp/d;"}
+    libs.googlecode.mp4parser.util.Matrix getMatrix() -> getMatrix
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lp/d;"}
+    void setMatrix(libs.googlecode.mp4parser.util.Matrix) -> setMatrix
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lp/d;)V"}
+libs.coremedia.iso.boxes.SampleDependencyTypeBox -> libs.coremedia.iso.boxes.SampleDependencyTypeBox:
+# {"id":"sourceFile","fileName":"SampleDependencyTypeBox.java"}
+libs.coremedia.iso.boxes.SampleDependencyTypeBox$Entry -> libs.coremedia.iso.boxes.SampleDependencyTypeBox$Entry:
+# {"id":"sourceFile","fileName":"SampleDependencyTypeBox.java"}
+libs.coremedia.iso.boxes.SampleDescriptionBox -> libs.coremedia.iso.boxes.SampleDescriptionBox:
+# {"id":"sourceFile","fileName":"SampleDescriptionBox.java"}
+libs.coremedia.iso.boxes.SampleSizeBox -> libs.coremedia.iso.boxes.SampleSizeBox:
+# {"id":"sourceFile","fileName":"SampleSizeBox.java"}
+libs.coremedia.iso.boxes.SampleTableBox -> libs.coremedia.iso.boxes.SampleTableBox:
+# {"id":"sourceFile","fileName":"SampleTableBox.java"}
+libs.coremedia.iso.boxes.SampleToChunkBox -> libs.coremedia.iso.boxes.SampleToChunkBox:
+# {"id":"sourceFile","fileName":"SampleToChunkBox.java"}
+libs.coremedia.iso.boxes.SampleToChunkBox$Entry -> libs.coremedia.iso.boxes.SampleToChunkBox$Entry:
+# {"id":"sourceFile","fileName":"SampleToChunkBox.java"}
+libs.coremedia.iso.boxes.SoundMediaHeaderBox -> libs.coremedia.iso.boxes.SoundMediaHeaderBox:
+# {"id":"sourceFile","fileName":"SoundMediaHeaderBox.java"}
+libs.coremedia.iso.boxes.StaticChunkOffsetBox -> libs.coremedia.iso.boxes.StaticChunkOffsetBox:
+# {"id":"sourceFile","fileName":"StaticChunkOffsetBox.java"}
+libs.coremedia.iso.boxes.SyncSampleBox -> libs.coremedia.iso.boxes.SyncSampleBox:
+# {"id":"sourceFile","fileName":"SyncSampleBox.java"}
+libs.coremedia.iso.boxes.TimeToSampleBox -> libs.coremedia.iso.boxes.TimeToSampleBox:
+# {"id":"sourceFile","fileName":"TimeToSampleBox.java"}
+libs.coremedia.iso.boxes.TimeToSampleBox$Entry -> libs.coremedia.iso.boxes.TimeToSampleBox$Entry:
+# {"id":"sourceFile","fileName":"TimeToSampleBox.java"}
+libs.coremedia.iso.boxes.TrackBox -> libs.coremedia.iso.boxes.TrackBox:
+# {"id":"sourceFile","fileName":"TrackBox.java"}
+libs.coremedia.iso.boxes.TrackHeaderBox -> libs.coremedia.iso.boxes.TrackHeaderBox:
+# {"id":"sourceFile","fileName":"TrackHeaderBox.java"}
+    libs.googlecode.mp4parser.util.Matrix matrix -> matrix
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lp/d;"}
+    libs.googlecode.mp4parser.util.Matrix getMatrix() -> getMatrix
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lp/d;"}
+    void setMatrix(libs.googlecode.mp4parser.util.Matrix) -> setMatrix
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lp/d;)V"}
+libs.coremedia.iso.boxes.UserBox -> libs.coremedia.iso.boxes.UserBox:
+# {"id":"sourceFile","fileName":"UserBox.java"}
+libs.coremedia.iso.boxes.VideoMediaHeaderBox -> libs.coremedia.iso.boxes.VideoMediaHeaderBox:
+# {"id":"sourceFile","fileName":"VideoMediaHeaderBox.java"}
+libs.coremedia.iso.boxes.h264.AvcConfigurationBox -> libs.coremedia.iso.boxes.h264.AvcConfigurationBox:
+# {"id":"sourceFile","fileName":"AvcConfigurationBox.java"}
+libs.coremedia.iso.boxes.h264.AvcConfigurationBox$AVCDecoderConfigurationRecord -> libs.coremedia.iso.boxes.h264.AvcConfigurationBox$AVCDecoderConfigurationRecord:
+# {"id":"sourceFile","fileName":"AvcConfigurationBox.java"}
+    1:1:void <init>():0:0 -> <init>
+    2:2:void <init>(java.nio.ByteBuffer):0:0 -> <init>
+libs.coremedia.iso.boxes.sampleentry.AudioSampleEntry -> libs.coremedia.iso.boxes.sampleentry.AudioSampleEntry:
+# {"id":"sourceFile","fileName":"AudioSampleEntry.java"}
+libs.coremedia.iso.boxes.sampleentry.SampleEntry -> libs.coremedia.iso.boxes.sampleentry.SampleEntry:
+# {"id":"sourceFile","fileName":"SampleEntry.java"}
+    1:1:java.util.List getBoxes():0:0 -> getBoxes
+    2:2:java.util.List getBoxes(java.lang.Class):0:0 -> getBoxes
+    3:3:java.util.List getBoxes(java.lang.Class,boolean):0:0 -> getBoxes
+libs.coremedia.iso.boxes.sampleentry.VisualSampleEntry -> libs.coremedia.iso.boxes.sampleentry.VisualSampleEntry:
+# {"id":"sourceFile","fileName":"VisualSampleEntry.java"}
+libs.googlecode.mp4parser.AbstractBox -> libs.googlecode.mp4parser.a:
+# {"id":"sourceFile","fileName":"AbstractBox.java"}
+    1:1:void <init>(java.lang.String):0:0 -> <init>
+    2:2:void <init>(java.lang.String,byte[]):0:0 -> <init>
+    1:1:void getHeader(java.nio.ByteBuffer):0:0 -> a
+    2:2:boolean isSmallBox():0:0 -> a
+    boolean verify(java.nio.ByteBuffer) -> b
+libs.googlecode.mp4parser.AbstractContainerBox -> libs.googlecode.mp4parser.b:
+# {"id":"sourceFile","fileName":"AbstractContainerBox.java"}
+    1:1:java.util.List getBoxes():0:0 -> getBoxes
+    2:2:java.util.List getBoxes(java.lang.Class):0:0 -> getBoxes
+    3:3:java.util.List getBoxes(java.lang.Class,boolean):0:0 -> getBoxes
+libs.googlecode.mp4parser.AbstractFullBox -> libs.googlecode.mp4parser.c:
+# {"id":"sourceFile","fileName":"AbstractFullBox.java"}
+libs.googlecode.mp4parser.FullContainerBox -> libs.googlecode.mp4parser.d:
+# {"id":"sourceFile","fileName":"FullContainerBox.java"}
+    1:1:java.util.List getBoxes():0:0 -> getBoxes
+    2:2:java.util.List getBoxes(java.lang.Class):0:0 -> getBoxes
+    3:3:java.util.List getBoxes(java.lang.Class,boolean):0:0 -> getBoxes
+libs.googlecode.mp4parser.authoring.DateHelper -> j.a:
+# {"id":"sourceFile","fileName":"DateHelper.java"}
+    1:1:long convert(java.util.Date):0:0 -> a
+    2:2:java.util.Date convert(long):0:0 -> a
+libs.googlecode.mp4parser.boxes.mp4.AbstractDescriptorBox -> k.a:
+# {"id":"sourceFile","fileName":"AbstractDescriptorBox.java"}
+    libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BaseDescriptor descriptor -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ll/b;"}
+    java.nio.ByteBuffer data -> e
+    java.util.logging.Logger log -> f
+    void <clinit>() -> <clinit>
+    void <init>(java.lang.String) -> <init>
+    void _parseDetails(java.nio.ByteBuffer) -> _parseDetails
+    void setDescriptor(libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BaseDescriptor) -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ll/b;)V"}
+    void setData(java.nio.ByteBuffer) -> c
+    void getContent(java.nio.ByteBuffer) -> getContent
+    long getContentSize() -> getContentSize
+libs.googlecode.mp4parser.boxes.mp4.ESDescriptorBox -> k.b:
+# {"id":"sourceFile","fileName":"ESDescriptorBox.java"}
+    void <init>() -> <init>
+    void setEsDescriptor(libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.ESDescriptor) -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ll/h;)V"}
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.AudioSpecificConfig -> l.a:
+# {"id":"sourceFile","fileName":"AudioSpecificConfig.java"}
+    int layer_length -> A
+    int aacSectionDataResilienceFlag -> B
+    int aacScalefactorDataResilienceFlag -> C
+    int aacSpectralDataResilienceFlag -> D
+    int extensionFlag3 -> E
+    boolean gaSpecificConfig -> F
+    int isBaseLayer -> G
+    int paraMode -> H
+    int paraExtensionFlag -> I
+    int hvxcVarMode -> J
+    int hvxcRateMode -> K
+    int erHvxcExtensionFlag -> L
+    int var_ScalableFlag -> M
+    int hilnQuantMode -> N
+    int hilnMaxNumLine -> O
+    int hilnSampleRateCode -> P
+    int hilnFrameLength -> Q
+    int hilnContMode -> R
+    int hilnEnhaLayer -> S
+    int hilnEnhaQuantMode -> T
+    boolean parametricSpecificConfig -> U
+    java.util.Map samplingFrequencyIndexMap -> V
+    java.util.Map audioObjectTypeMap -> W
+    byte[] configBytes -> e
+    int audioObjectType -> f
+    int samplingFrequencyIndex -> g
+    int samplingFrequency -> h
+    int channelConfiguration -> i
+    int extensionAudioObjectType -> j
+    int sbrPresentFlag -> k
+    int psPresentFlag -> l
+    int extensionSamplingFrequencyIndex -> m
+    int extensionSamplingFrequency -> n
+    int extensionChannelConfiguration -> o
+    int sacPayloadEmbedding -> p
+    int fillBits -> q
+    int epConfig -> r
+    int directMapping -> s
+    int syncExtensionType -> t
+    int frameLengthFlag -> u
+    int dependsOnCoreCoder -> v
+    int coreCoderDelay -> w
+    int extensionFlag -> x
+    int layerNr -> y
+    int numOfSubFrame -> z
+    void <clinit>() -> <clinit>
+    void <init>() -> <init>
+    1:1:int getAudioObjectType(libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BitReaderBuffer):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ll/c;)I"}
+    2:2:void parseDetail(java.nio.ByteBuffer):0:0 -> a
+    3:3:void parseErHvxcConfig(int,int,int,libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BitReaderBuffer):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(IIILl/c;)V"}
+    4:4:void setAudioObjectType(int):0:0 -> a
+    1:1:void parseGaSpecificConfig(int,int,int,libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BitReaderBuffer):0:0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(IIILl/c;)V"}
+    2:2:void setChannelConfiguration(int):0:0 -> b
+    1:1:void parseHilnConfig(int,int,int,libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BitReaderBuffer):0:0 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(IIILl/c;)V"}
+    2:2:void setSamplingFrequencyIndex(int):0:0 -> c
+    1:1:int gaSpecificConfigSize():0:0 -> d
+    2:2:void parseHilnEnexConfig(int,int,int,libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BitReaderBuffer):0:0 -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(IIILl/c;)V"}
+    1:1:void parseParaConfig(int,int,int,libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BitReaderBuffer):0:0 -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(IIILl/c;)V"}
+    2:2:java.nio.ByteBuffer serialize():0:0 -> e
+    boolean equals(java.lang.Object) -> equals
+    1:1:void parseParametricSpecificConfig(int,int,int,libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BitReaderBuffer):0:0 -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(IIILl/c;)V"}
+    2:2:int serializedSize():0:0 -> f
+    int hashCode() -> hashCode
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BaseDescriptor -> l.b:
+# {"id":"sourceFile","fileName":"BaseDescriptor.java"}
+    int tag -> a
+    int sizeOfInstance -> b
+    int sizeBytes -> c
+    boolean $assertionsDisabled -> d
+    void <clinit>() -> <clinit>
+    void <init>() -> <init>
+    1:1:int getSize():0:0 -> a
+    2:2:void parse(int,java.nio.ByteBuffer):0:0 -> a
+    void parseDetail(java.nio.ByteBuffer) -> a
+    int getSizeBytes() -> b
+    int getSizeOfInstance() -> c
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BitReaderBuffer -> l.c:
+# {"id":"sourceFile","fileName":"BitReaderBuffer.java"}
+    java.nio.ByteBuffer buffer -> a
+    int initialPos -> b
+    int position -> c
+    void <init>(java.nio.ByteBuffer) -> <init>
+    1:1:int readBits(int):0:0 -> a
+    2:2:int remainingBits():0:0 -> a
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BitWriterBuffer -> l.d:
+# {"id":"sourceFile","fileName":"BitWriterBuffer.java"}
+    java.nio.ByteBuffer buffer -> a
+    int initialPos -> b
+    int position -> c
+    boolean $assertionsDisabled -> d
+    void <clinit>() -> <clinit>
+    void <init>(java.nio.ByteBuffer) -> <init>
+    void writeBits(int,int) -> a
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.DecoderConfigDescriptor -> l.e:
+# {"id":"sourceFile","fileName":"DecoderConfigDescriptor.java"}
+    int objectTypeIndication -> e
+    int streamType -> f
+    int upStream -> g
+    int bufferSizeDB -> h
+    long maxBitRate -> i
+    long avgBitRate -> j
+    libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.AudioSpecificConfig audioSpecificInfo -> k
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ll/a;"}
+    java.util.List profileLevelIndicationDescriptors -> l
+    byte[] configDescriptorDeadBytes -> m
+    java.util.logging.Logger log -> n
+    void <clinit>() -> <clinit>
+    void <init>() -> <init>
+    1:1:void parseDetail(java.nio.ByteBuffer):0:0 -> a
+    2:2:void setAudioSpecificInfo(libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.AudioSpecificConfig):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ll/a;)V"}
+    3:3:void setAvgBitRate(long):0:0 -> a
+    4:4:void setBufferSizeDB(int):0:0 -> a
+    1:1:void setMaxBitRate(long):0:0 -> b
+    2:2:void setObjectTypeIndication(int):0:0 -> b
+    void setStreamType(int) -> c
+    java.nio.ByteBuffer serialize() -> d
+    int serializedSize() -> e
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.DecoderSpecificInfo -> l.f:
+# {"id":"sourceFile","fileName":"DecoderSpecificInfo.java"}
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.Descriptor -> l.g:
+# {"id":"sourceFile","fileName":"Descriptor.java"}
+    int objectTypeIndication() -> objectTypeIndication
+    int[] tags() -> tags
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.ESDescriptor -> l.h:
+# {"id":"sourceFile","fileName":"ESDescriptor.java"}
+    int esId -> e
+    int streamDependenceFlag -> f
+    int URLFlag -> g
+    int oCRstreamFlag -> h
+    int streamPriority -> i
+    int URLLength -> j
+    java.lang.String URLString -> k
+    int remoteODFlag -> l
+    int dependsOnEsId -> m
+    int oCREsId -> n
+    libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.DecoderConfigDescriptor decoderConfigDescriptor -> o
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ll/e;"}
+    libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.SLConfigDescriptor slConfigDescriptor -> p
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ll/n;"}
+    java.util.List otherDescriptors -> q
+    java.util.logging.Logger log -> r
+    void <clinit>() -> <clinit>
+    void <init>() -> <init>
+    1:1:void parseDetail(java.nio.ByteBuffer):0:0 -> a
+    2:2:void setDecoderConfigDescriptor(libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.DecoderConfigDescriptor):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ll/e;)V"}
+    3:3:void setEsId(int):0:0 -> a
+    4:4:void setSlConfigDescriptor(libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.SLConfigDescriptor):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ll/n;)V"}
+    java.nio.ByteBuffer serialize() -> d
+    int serializedSize() -> e
+    boolean equals(java.lang.Object) -> equals
+    int hashCode() -> hashCode
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.ExtensionDescriptor -> l.i:
+# {"id":"sourceFile","fileName":"ExtensionDescriptor.java"}
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.ExtensionProfileLevelDescriptor -> l.j:
+# {"id":"sourceFile","fileName":"ExtensionProfileLevelDescriptor.java"}
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.ObjectDescriptorBase -> l.k:
+# {"id":"sourceFile","fileName":"ObjectDescriptorBase.java"}
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.ObjectDescriptorFactory -> l.l:
+# {"id":"sourceFile","fileName":"ObjectDescriptorFactory.java"}
+    java.util.logging.Logger log -> a
+    java.util.Map descriptorRegistry -> b
+    void <clinit>() -> <clinit>
+    libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.BaseDescriptor createFrom(int,java.nio.ByteBuffer) -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(ILjava/nio/ByteBuffer;)Ll/b;"}
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.ProfileLevelIndicationDescriptor -> l.m:
+# {"id":"sourceFile","fileName":"ProfileLevelIndicationDescriptor.java"}
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.SLConfigDescriptor -> l.n:
+# {"id":"sourceFile","fileName":"SLConfigDescriptor.java"}
+    int predefined -> e
+    void <init>() -> <init>
+    1:1:void parseDetail(java.nio.ByteBuffer):0:0 -> a
+    2:2:void setPredefined(int):0:0 -> a
+    java.nio.ByteBuffer serialize() -> d
+    int serializedSize() -> e
+    boolean equals(java.lang.Object) -> equals
+    int hashCode() -> hashCode
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.boxes.mp4.objectdescriptors.UnknownDescriptor -> l.o:
+# {"id":"sourceFile","fileName":"UnknownDescriptor.java"}
+    java.nio.ByteBuffer data -> e
+    java.util.logging.Logger log -> f
+    void <clinit>() -> <clinit>
+    void <init>() -> <init>
+    void parseDetail(java.nio.ByteBuffer) -> a
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.h264.CharCache -> m.a:
+# {"id":"sourceFile","fileName":"CharCache.java"}
+    char[] cache -> a
+    int pos -> b
+    void <init>(int) -> <init>
+    1:1:void append(char):0:0 -> a
+    2:2:void clear():0:0 -> a
+    int length() -> b
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.h264.Debug -> m.b:
+# {"id":"sourceFile","fileName":"Debug.java"}
+    void println(java.lang.String) -> a
+libs.googlecode.mp4parser.h264.model.AspectRatio -> n.a:
+# {"id":"sourceFile","fileName":"AspectRatio.java"}
+    int value -> a
+    libs.googlecode.mp4parser.h264.model.AspectRatio Extended_SAR -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/a;"}
+    void <clinit>() -> <clinit>
+    void <init>(int) -> <init>
+    libs.googlecode.mp4parser.h264.model.AspectRatio fromValue(int) -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(I)Ln/a;"}
+libs.googlecode.mp4parser.h264.model.BitstreamElement -> n.b:
+# {"id":"sourceFile","fileName":"BitstreamElement.java"}
+    void <init>() -> <init>
+libs.googlecode.mp4parser.h264.model.ChromaFormat -> n.c:
+# {"id":"sourceFile","fileName":"ChromaFormat.java"}
+    int id -> a
+    int subWidth -> b
+    int subHeight -> c
+    libs.googlecode.mp4parser.h264.model.ChromaFormat MONOCHROME -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/c;"}
+    libs.googlecode.mp4parser.h264.model.ChromaFormat YUV_420 -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/c;"}
+    libs.googlecode.mp4parser.h264.model.ChromaFormat YUV_422 -> f
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/c;"}
+    libs.googlecode.mp4parser.h264.model.ChromaFormat YUV_444 -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/c;"}
+    void <clinit>() -> <clinit>
+    void <init>(int,int,int) -> <init>
+    libs.googlecode.mp4parser.h264.model.ChromaFormat fromId(int) -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(I)Ln/c;"}
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.h264.model.HRDParameters -> n.d:
+# {"id":"sourceFile","fileName":"HRDParameters.java"}
+    int cpb_cnt_minus1 -> a
+    int bit_rate_scale -> b
+    int cpb_size_scale -> c
+    int[] bit_rate_value_minus1 -> d
+    int[] cpb_size_value_minus1 -> e
+    boolean[] cbr_flag -> f
+    int initial_cpb_removal_delay_length_minus1 -> g
+    int cpb_removal_delay_length_minus1 -> h
+    int dpb_output_delay_length_minus1 -> i
+    int time_offset_length -> j
+    void <init>() -> <init>
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.h264.model.PictureParameterSet -> n.e:
+# {"id":"sourceFile","fileName":"PictureParameterSet.java"}
+    boolean entropy_coding_mode_flag -> a
+    int num_ref_idx_l0_active_minus1 -> b
+    int num_ref_idx_l1_active_minus1 -> c
+    int slice_group_change_rate_minus1 -> d
+    int pic_parameter_set_id -> e
+    int seq_parameter_set_id -> f
+    boolean pic_order_present_flag -> g
+    int num_slice_groups_minus1 -> h
+    int slice_group_map_type -> i
+    boolean weighted_pred_flag -> j
+    int weighted_bipred_idc -> k
+    int pic_init_qp_minus26 -> l
+    int pic_init_qs_minus26 -> m
+    int chroma_qp_index_offset -> n
+    boolean deblocking_filter_control_present_flag -> o
+    boolean constrained_intra_pred_flag -> p
+    boolean redundant_pic_cnt_present_flag -> q
+    int[] top_left -> r
+    int[] bottom_right -> s
+    int[] run_length_minus1 -> t
+    boolean slice_group_change_direction_flag -> u
+    int[] slice_group_id -> v
+    libs.googlecode.mp4parser.h264.model.PictureParameterSet$PPSExt extended -> w
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/e$a;"}
+    void <init>() -> <init>
+    1:1:libs.googlecode.mp4parser.h264.model.PictureParameterSet read(java.io.InputStream):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/io/InputStream;)Ln/e;"}
+    2:2:libs.googlecode.mp4parser.h264.model.PictureParameterSet read(byte[]):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"([B)Ln/e;"}
+    boolean equals(java.lang.Object) -> equals
+    int hashCode() -> hashCode
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.h264.model.PictureParameterSet$PPSExt -> n.e$a:
+# {"id":"sourceFile","fileName":"PictureParameterSet.java"}
+    boolean transform_8x8_mode_flag -> a
+    libs.googlecode.mp4parser.h264.model.ScalingMatrix scalindMatrix -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/g;"}
+    int second_chroma_qp_index_offset -> c
+    boolean[] pic_scaling_list_present_flag -> d
+    void <init>() -> <init>
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.h264.model.ScalingList -> n.f:
+# {"id":"sourceFile","fileName":"ScalingList.java"}
+    int[] scalingList -> a
+    boolean useDefaultScalingMatrixFlag -> b
+    void <init>() -> <init>
+    libs.googlecode.mp4parser.h264.model.ScalingList read(libs.googlecode.mp4parser.h264.read.CAVLCReader,int) -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lo/b;I)Ln/f;"}
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.h264.model.ScalingMatrix -> n.g:
+# {"id":"sourceFile","fileName":"ScalingMatrix.java"}
+    libs.googlecode.mp4parser.h264.model.ScalingList[] ScalingList4x4 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Ln/f;"}
+    libs.googlecode.mp4parser.h264.model.ScalingList[] ScalingList8x8 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"[Ln/f;"}
+    void <init>() -> <init>
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.h264.model.SeqParameterSet -> n.h:
+# {"id":"sourceFile","fileName":"SeqParameterSet.java"}
+    int num_ref_frames -> A
+    boolean gaps_in_frame_num_value_allowed_flag -> B
+    boolean frame_mbs_only_flag -> C
+    boolean frame_cropping_flag -> D
+    int frame_crop_left_offset -> E
+    int frame_crop_right_offset -> F
+    int frame_crop_top_offset -> G
+    int frame_crop_bottom_offset -> H
+    int[] offsetForRefFrame -> I
+    libs.googlecode.mp4parser.h264.model.VUIParameters vuiParams -> J
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/i;"}
+    libs.googlecode.mp4parser.h264.model.ScalingMatrix scalingMatrix -> K
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/g;"}
+    int num_ref_frames_in_pic_order_cnt_cycle -> L
+    int pic_order_cnt_type -> a
+    boolean field_pic_flag -> b
+    boolean delta_pic_order_always_zero_flag -> c
+    boolean weighted_pred_flag -> d
+    int weighted_bipred_idc -> e
+    boolean entropy_coding_mode_flag -> f
+    boolean mb_adaptive_frame_field_flag -> g
+    boolean direct_8x8_inference_flag -> h
+    libs.googlecode.mp4parser.h264.model.ChromaFormat chroma_format_idc -> i
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/c;"}
+    int log2_max_frame_num_minus4 -> j
+    int log2_max_pic_order_cnt_lsb_minus4 -> k
+    int pic_height_in_map_units_minus1 -> l
+    int pic_width_in_mbs_minus1 -> m
+    int bit_depth_luma_minus8 -> n
+    int bit_depth_chroma_minus8 -> o
+    boolean qpprime_y_zero_transform_bypass_flag -> p
+    int profile_idc -> q
+    boolean constraint_set_0_flag -> r
+    boolean constraint_set_1_flag -> s
+    boolean constraint_set_2_flag -> t
+    boolean constraint_set_3_flag -> u
+    int level_idc -> v
+    int seq_parameter_set_id -> w
+    boolean residual_color_transform_flag -> x
+    int offset_for_non_ref_pic -> y
+    int offset_for_top_to_bottom_field -> z
+    void <init>() -> <init>
+    1:1:libs.googlecode.mp4parser.h264.model.VUIParameters ReadVUIParameters(libs.googlecode.mp4parser.h264.read.CAVLCReader):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lo/b;)Ln/i;"}
+    2:2:libs.googlecode.mp4parser.h264.model.SeqParameterSet read(java.io.InputStream):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/io/InputStream;)Ln/h;"}
+    3:3:void readScalingListMatrix(libs.googlecode.mp4parser.h264.read.CAVLCReader,libs.googlecode.mp4parser.h264.model.SeqParameterSet):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lo/b;Ln/h;)V"}
+    libs.googlecode.mp4parser.h264.model.HRDParameters readHRDParameters(libs.googlecode.mp4parser.h264.read.CAVLCReader) -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lo/b;)Ln/d;"}
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.h264.model.VUIParameters -> n.i:
+# {"id":"sourceFile","fileName":"VUIParameters.java"}
+    boolean aspect_ratio_info_present_flag -> a
+    int sar_width -> b
+    int sar_height -> c
+    boolean overscan_info_present_flag -> d
+    boolean overscan_appropriate_flag -> e
+    boolean video_signal_type_present_flag -> f
+    int video_format -> g
+    boolean video_full_range_flag -> h
+    boolean colour_description_present_flag -> i
+    int colour_primaries -> j
+    int transfer_characteristics -> k
+    int matrix_coefficients -> l
+    boolean chroma_loc_info_present_flag -> m
+    int chroma_sample_loc_type_top_field -> n
+    int chroma_sample_loc_type_bottom_field -> o
+    boolean timing_info_present_flag -> p
+    int num_units_in_tick -> q
+    int time_scale -> r
+    boolean fixed_frame_rate_flag -> s
+    boolean low_delay_hrd_flag -> t
+    boolean pic_struct_present_flag -> u
+    libs.googlecode.mp4parser.h264.model.HRDParameters nalHRDParams -> v
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/d;"}
+    libs.googlecode.mp4parser.h264.model.HRDParameters vclHRDParams -> w
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/d;"}
+    libs.googlecode.mp4parser.h264.model.VUIParameters$BitstreamRestriction bitstreamRestriction -> x
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/i$a;"}
+    libs.googlecode.mp4parser.h264.model.AspectRatio aspect_ratio -> y
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ln/a;"}
+    void <init>() -> <init>
+    java.lang.String toString() -> toString
+libs.googlecode.mp4parser.h264.model.VUIParameters$BitstreamRestriction -> n.i$a:
+# {"id":"sourceFile","fileName":"VUIParameters.java"}
+    boolean motion_vectors_over_pic_boundaries_flag -> a
+    int max_bytes_per_pic_denom -> b
+    int max_bits_per_mb_denom -> c
+    int log2_max_mv_length_horizontal -> d
+    int log2_max_mv_length_vertical -> e
+    int num_reorder_frames -> f
+    int max_dec_frame_buffering -> g
+    void <init>() -> <init>
+libs.googlecode.mp4parser.h264.read.BitstreamReader -> o.a:
+# {"id":"sourceFile","fileName":"BitstreamReader.java"}
+    java.io.InputStream is -> a
+    int curByte -> b
+    int nextByte -> c
+    int nBit -> d
+    libs.googlecode.mp4parser.h264.CharCache debugBits -> e
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lm/a;"}
+    int bitsRead -> f
+    void <init>(java.io.InputStream) -> <init>
+    1:1:void advance():0:0 -> a
+    2:2:long readNBit(int):0:0 -> a
+    boolean moreRBSPData() -> b
+    int read1Bit() -> c
+    long readRemainingByte() -> d
+libs.googlecode.mp4parser.h264.read.CAVLCReader -> o.b:
+# {"id":"sourceFile","fileName":"CAVLCReader.java"}
+    void <init>(java.io.InputStream) -> <init>
+    1:1:boolean readBool(java.lang.String):0:0 -> a
+    2:2:long readNBit(int,java.lang.String):0:0 -> a
+    3:3:void trace(java.lang.String,java.lang.String):0:0 -> a
+    1:1:int readSE(java.lang.String):0:0 -> b
+    2:2:int readU(int,java.lang.String):0:0 -> b
+    int readUE(java.lang.String) -> c
+    void readTrailingBits() -> e
+    int readUE() -> f
+libs.googlecode.mp4parser.util.ByteBufferByteChannel -> p.a:
+# {"id":"sourceFile","fileName":"ByteBufferByteChannel.java"}
+    java.nio.ByteBuffer byteBuffer -> a
+    void <init>(java.nio.ByteBuffer) -> <init>
+    void close() -> close
+    boolean isOpen() -> isOpen
+    int read(java.nio.ByteBuffer) -> read
+    int write(java.nio.ByteBuffer) -> write
+libs.googlecode.mp4parser.util.CastUtils -> p.b:
+# {"id":"sourceFile","fileName":"CastUtils.java"}
+    int l2i(long) -> a
+libs.googlecode.mp4parser.util.Math -> p.c:
+# {"id":"sourceFile","fileName":"Math.java"}
+    long gcd(long,long) -> a
+libs.googlecode.mp4parser.util.Matrix -> p.d:
+# {"id":"sourceFile","fileName":"Matrix.java"}
+    double u -> a
+    double v -> b
+    double w -> c
+    double a -> d
+    double b -> e
+    double c -> f
+    double d -> g
+    double tx -> h
+    double ty -> i
+    libs.googlecode.mp4parser.util.Matrix ROTATE_0 -> j
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lp/d;"}
+    libs.googlecode.mp4parser.util.Matrix ROTATE_90 -> k
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lp/d;"}
+    libs.googlecode.mp4parser.util.Matrix ROTATE_180 -> l
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lp/d;"}
+    libs.googlecode.mp4parser.util.Matrix ROTATE_270 -> m
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lp/d;"}
+    void <clinit>() -> <clinit>
+    void <init>(double,double,double,double,double,double,double,double,double) -> <init>
+    1:1:libs.googlecode.mp4parser.util.Matrix fromByteBuffer(java.nio.ByteBuffer):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/nio/ByteBuffer;)Lp/d;"}
+    2:2:libs.googlecode.mp4parser.util.Matrix fromFileOrder(double,double,double,double,double,double,double,double,double):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(DDDDDDDDD)Lp/d;"}
+    void getContent(java.nio.ByteBuffer) -> b
+    boolean equals(java.lang.Object) -> equals
+    int hashCode() -> hashCode
+    java.lang.String toString() -> toString
+libs.license.IoUtils -> q.a:
+# {"id":"sourceFile","fileName":"IoUtils.java"}
+    1:1:java.io.IOException close(java.io.Closeable):0:0 -> a
+    2:2:byte[] getBytes(java.io.InputStream):0:0 -> a
+libs.license.License -> q.b:
+# {"id":"sourceFile","fileName":"License.java"}
+    java.util.Properties features -> a
+    java.util.Date defaultCreationDate -> b
+    java.util.Date buildDate -> c
+    java.text.DateFormat DATE_FORMAT -> d
+    void <clinit>() -> <clinit>
+    void <init>(java.util.Properties) -> <init>
+    1:1:java.util.Date getCreationDate():0:0 -> a
+    2:2:java.lang.String getFeature(java.lang.String):0:0 -> a
+    java.util.Date getExpirationDate() -> b
+    java.lang.String getPackageName() -> c
+    boolean isExpired() -> d
+    boolean isSupportExpired() -> e
+    java.lang.String toString() -> toString
+libs.license.LicenseException -> q.c:
+# {"id":"sourceFile","fileName":"LicenseException.java"}
+    1:1:void <init>():0:0 -> <init>
+    2:2:void <init>(java.lang.String):0:0 -> <init>
+    3:3:void <init>(java.lang.Throwable):0:0 -> <init>
+libs.license.LicenseManager -> q.d:
+# {"id":"sourceFile","fileName":"LicenseManager.java"}
+    libs.license.LicenseManager licenseManager -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lq/d;"}
+    void <clinit>() -> <clinit>
+    void <init>() -> <init>
+    1:1:libs.license.LicenseManager getInstance():0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"()Lq/d;"}
+    2:2:libs.license.License getLicense(android.content.Context):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroid/content/Context;)Lq/b;"}
+    3:3:libs.license.License loadLicense(java.io.InputStream,java.io.InputStream):0:0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/io/InputStream;Ljava/io/InputStream;)Lq/b;"}
+    4:4:java.security.PublicKey readPublicKey(java.io.InputStream):0:0 -> a
+    5:5:boolean verify(byte[],java.lang.String,java.security.PublicKey):0:0 -> a
+libs.license.LicenseNotFoundException -> q.e:
+# {"id":"sourceFile","fileName":"LicenseNotFoundException.java"}
+    void <init>() -> <init>
+libs.license.OrderedProperties -> q.f:
+# {"id":"sourceFile","fileName":"OrderedProperties.java"}
+    java.util.Map linkedMap -> a
+    void <init>() -> <init>
+    void clear() -> clear
+    boolean containsKey(java.lang.Object) -> containsKey
+    java.util.Enumeration elements() -> elements
+    java.util.Set entrySet() -> entrySet
+    java.lang.Object get(java.lang.Object) -> get
+    java.lang.String getProperty(java.lang.String) -> getProperty
+    java.util.Enumeration keys() -> keys
+    java.lang.Object put(java.lang.Object,java.lang.Object) -> put
+    java.lang.Object remove(java.lang.Object) -> remove
+    int size() -> size
+    java.lang.String toString() -> toString
+libs.license.PropertiesUtils -> q.g:
+# {"id":"sourceFile","fileName":"PropertiesUtils.java"}
+    java.util.Properties loadProperties(java.io.InputStream) -> a

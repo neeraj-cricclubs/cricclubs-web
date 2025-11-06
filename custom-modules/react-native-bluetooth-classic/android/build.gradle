@@ -1,0 +1,86 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+
+        maven {
+        // Try these paths (one should work):
+        // Option 1: Classic React Native structure
+        // url "$rootDir/../node_modules/react-native/android"
+        // Option 2: Monorepo or deeper structure
+        // url "$rootDir/../../../node_modules/react-native/android"
+        // // Option 3: Absolute path (if needed)
+        url "${rootProject.projectDir}/../../node_modules/react-native/android"
+    }
+    }
+
+    dependencies {
+       classpath 'com.android.tools.build:gradle:8.1.4' 
+    }
+}
+
+apply plugin: 'com.android.library'
+
+def getExtOrDefault(name, fallback) {
+  return rootProject.ext.has(name) ? rootProject.ext.get(name) : fallback
+}
+
+android {
+    namespace 'kjd.reactnative.bluetooth' // ✅ Use namespace directly
+
+    compileSdkVersion 34
+    buildToolsVersion "34.0.0"
+
+    defaultConfig {
+        minSdkVersion 21
+        targetSdkVersion 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
+        abortOnError false
+    }
+
+    sourceSets {
+        main {
+            java.srcDirs = ['src/main/java', 'src/main/tests']
+        }
+    }
+
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
+}
+
+repositories {
+    mavenCentral()
+    google()
+    maven {
+        url "$rootDir/../node_modules/react-native/android"
+    }
+}
+
+dependencies {
+    // implementation 'com.facebook.react:react-native'
+
+     implementation 'com.facebook.react:react-native:+'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.mockito:mockito-core:4.0.0'
+    testImplementation 'org.powermock:powermock-core:1.6.6'
+    testImplementation 'org.powermock:powermock-module-junit4:1.6.6'
+    testImplementation 'org.powermock:powermock-api-mockito:1.6.6'
+}

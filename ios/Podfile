@@ -1,0 +1,70 @@
+# Platform version
+platform :ios, '15'
+
+# Function to resolve script with node for hoisting
+def node_require(script)
+  require Pod::Executable.execute_command('node', ['-p',
+    "require.resolve('#{script}', {paths: [process.argv[1]]})", __dir__]).strip
+end
+
+# Resolve react_native_pods.rb with node to allow for hoisting
+node_require('react-native/scripts/react_native_pods.rb')
+node_require('react-native-permissions/scripts/setup.rb')
+
+# Define the target for your app
+target 'cricclubs' do
+  # Configuration for native modules
+  config = use_native_modules!
+  use_frameworks! :linkage => :static
+  $RNFirebaseAsStaticFramework = true
+
+
+  use_react_native!(
+    :path => config[:reactNativePath],
+    :app_path => "#{Pod::Config.instance.installation_root}/.."
+  )
+
+  pod 'react-native-orientation-locker', :path => '../node_modules/react-native-orientation-locker'
+  pod 'RNFileViewer', :path => '../node_modules/react-native-file-viewer'
+  pod 'FirebaseCoreInternal', :modular_headers => true
+  pod 'GoogleUtilities', :modular_headers => true
+  pod 'FirebaseCore', :modular_headers => true
+  pod 'Google-Mobile-Ads-SDK'
+  pod 'VungleAds'
+  pod 'GoogleMobileAdsMediationVungle'
+  # Uncomment the permissions you need
+  setup_permissions([
+    'Camera',
+    'LocationWhenInUse',
+    'LocationAlways',
+    'Microphone',
+    'MediaLibrary',
+    'PhotoLibrary'
+  ])
+
+  # Define the tests target
+  target 'cricclubsTests' do
+    inherit! :complete
+    # Pods for testing can be added here
+  end
+
+  # Post installation configuration
+  post_install do |installer|
+    react_native_post_install(
+      installer,
+      config[:reactNativePath],
+      :mac_catalyst_enabled => false,
+    )
+  end
+end
+
+target 'OneSignalNotificationServiceExtension' do
+  pod 'OneSignalXCFramework', '3.12.10'
+end
+
+# Additional configuration to check for frameworks if needed
+linkage = ENV['USE_FRAMEWORKS']
+if linkage != nil
+  Pod::UI.puts "Configuring Pod with #{linkage}ally linked Frameworks".green
+  use_frameworks! :linkage => linkage.to_sym
+end

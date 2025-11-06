@@ -1,0 +1,11 @@
+framework module StreamaxiaSDK {
+  umbrella header "StreamaxiaSDK.h"
+
+  export *
+  module * { export * }
+}
+
+module StreamaxiaSDK.Swift {
+    header "StreamaxiaSDK-Swift.h"
+    requires objc
+}
